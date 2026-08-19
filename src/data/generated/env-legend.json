@@ -1,0 +1,32 @@
+[
+  [
+    "verif",
+    "Verification program",
+    "#21526E"
+  ],
+  [
+    "list",
+    "Statewide list / manual",
+    "#6E9EBD"
+  ],
+  [
+    "dotqpl",
+    "DOT approved-list",
+    "#8B81B8"
+  ],
+  [
+    "local",
+    "County / municipal",
+    "#CBA96B"
+  ],
+  [
+    "recip",
+    "Reciprocity accepted",
+    "#74AC94"
+  ],
+  [
+    "none",
+    "Case-by-case",
+    "#EBEFF3"
+  ]
+]

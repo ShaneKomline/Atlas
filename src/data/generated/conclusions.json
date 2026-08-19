@@ -1,0 +1,47 @@
+[
+  {
+    "kicker": "Regulatory eligibility",
+    "status": "Approved Equal / Concurrence Req.",
+    "bg": "#E8F1F9",
+    "fg": "#1F6FB2",
+    "accent": "#1F6FB2",
+    "body": "No statewide TCEQ HDS list — acceptance rests with the TxDOT district as an approved equal. The WA Pretreatment GULD is citable evidence but carries NO automatic reciprocity (confirmed on the 23 Jul call). Local Houston/Harris acceptance does not transfer to this district.",
+    "foot": "Controlled register · district correspondence"
+  },
+  {
+    "kicker": "Treatment suitability",
+    "status": "Offer with Conditions",
+    "bg": "#FDF1DF",
+    "fg": "#B45309",
+    "accent": "#B45309",
+    "body": "The spec asks 80% TSS; the AS designation is 50% pretreatment. Supportable only with supplemental data or a revised basis of design. Outfall trash is covered by no Texas record (the full-capture cert is CA-only).",
+    "foot": "WA GULD · gaps: 80% basis + trash"
+  },
+  {
+    "kicker": "Preliminary sizing",
+    "status": "Technical Review Required",
+    "bg": "#F1EBFB",
+    "fg": "#6D28D9",
+    "accent": "#6D28D9",
+    "body": "WQF 4.1 cfs sits inside the AS range; AS-8 ≈ 4.8 cfs (margin 0.7). Quoted in cfs from certified tables, never gpm/ft². Head 1.45 ft excludes the filter line (min 2.1 ft). Illustrative output of rule TX-WQF-2.3.",
+    "foot": "Preliminary — not an engineering calc"
+  },
+  {
+    "kicker": "Commercial practicality",
+    "status": "Offer with Conditions",
+    "bg": "#FDF1DF",
+    "fg": "#B45309",
+    "accent": "#B45309",
+    "body": "Competitor is basis of design → approved-equal submittal cost and 3–4 week schedule risk. A TxDOT aquifer project was already passed this month when a record could not be confirmed in the bid window — speed matters.",
+    "foot": "Salesforce mirror · read-only"
+  },
+  {
+    "kicker": "Required review & next actions",
+    "status": "Technical Review Required",
+    "bg": "#F1EBFB",
+    "fg": "#6D28D9",
+    "accent": "#6D28D9",
+    "body": "Engineering signs the sizing basis and the 50%-vs-80% argument. Regulatory secures written district concurrence. Sales confirms whether trash capture can be excluded from scope.",
+    "foot": "Reviewers: Engineering · S. Decker"
+  }
+]

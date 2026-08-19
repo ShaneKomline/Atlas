@@ -1,0 +1,5535 @@
+{
+  "nextap": {
+    "meta": [
+      {
+        "k": "Origin",
+        "v": "Sales",
+        "w": "400"
+      },
+      {
+        "k": "Stage",
+        "v": "3 · Certify",
+        "w": "600"
+      },
+      {
+        "k": "Owner",
+        "v": "Stuart (lab)",
+        "w": "600"
+      },
+      {
+        "k": "Potential annual value",
+        "v": "$0.8–1.2M (est.)",
+        "w": "600"
+      },
+      {
+        "k": "Purpose / pain",
+        "v": "The current AP does not meet TP-removal standards across the country.",
+        "w": "400"
+      },
+      {
+        "k": "Expected outcome",
+        "v": "WADOE GULD Basic + Phosphorus at >60% TP removal @ 3.5 gpm/ft²",
+        "w": "400"
+      },
+      {
+        "k": "Next gate",
+        "v": "Field results → certify by 31 Dec 2026",
+        "w": "600"
+      },
+      {
+        "k": "Target completion",
+        "v": "31 Dec 2026 (final 3/2/27)",
+        "w": "400"
+      }
+    ],
+    "stages": [
+      {
+        "label": "Intake",
+        "num": "GATE 0",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Concept",
+        "num": "GATE 1",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Prototype",
+        "num": "GATE 2",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Certify",
+        "num": "GATE 3",
+        "bd": "#0E7490",
+        "fg": "#0F172A",
+        "numFg": "#0E7490",
+        "weight": "700"
+      },
+      {
+        "label": "Commercialize",
+        "num": "GATE 4",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      }
+    ],
+    "stageTitle": "Stage-gate position — E. Rominger model",
+    "panels": [
+      {
+        "title": "This week",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "Deliverables by next review",
+            "sub": "Bi-weekly Herrera call on new rain events; second field site (Bellingham, WA) grab-sampling for TP & TSS.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Medium",
+            "bg": "#FDF1DF",
+            "fg": "#B45309"
+          },
+          {
+            "title": "Primary risk",
+            "sub": "Storm-dependent: qualifying events drive the schedule. A dry season defers certification and every derivative market by a year.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Low",
+            "bg": "#EEF1F5",
+            "fg": "#475569"
+          }
+        ]
+      },
+      {
+        "title": "Markets this unlocks",
+        "span": "auto",
+        "hasTable": true,
+        "cols": [
+          {
+            "label": "Market",
+            "align": "left"
+          },
+          {
+            "label": "Authority",
+            "align": "left"
+          },
+          {
+            "label": "Link",
+            "align": "left"
+          }
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "MDE category expansion",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Maryland MDE",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "On the board →",
+                "sub": null,
+                "color": "#0E7490",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "initiative",
+              "ini": "mde"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "MN credit listing",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Minnesota PCA",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Tracked",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "CWS 65% TP (Tualatin)",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Clean Water Services",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "On the board →",
+                "sub": null,
+                "color": "#0E7490",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "initiative",
+              "ini": "ordot"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          }
+        ],
+        "hasList": false,
+        "items": []
+      },
+      {
+        "title": "Gate decision log — portfolio",
+        "span": "auto",
+        "foot": "Clean gate discipline: three programs killed or closed this year. Owner E. Rominger.",
+        "hasTable": true,
+        "cols": [
+          {
+            "label": "Date",
+            "align": "left"
+          },
+          {
+            "label": "Project",
+            "align": "left"
+          },
+          {
+            "label": "Gate",
+            "align": "left"
+          },
+          {
+            "label": "Decision",
+            "align": "left"
+          }
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "09 Jun 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AF O&M Testing",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 2",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Kill — site access denied",
+                "bg": "#FDECE4",
+                "fg": "#C2410C",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "05 May 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AF O&M Testing",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 2",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance",
+                "bg": "#E7F3ED",
+                "fg": "#0F7B4F",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "28 Apr 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "NJDEP Test Sediment",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 3",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance w/ conditions",
+                "bg": "#FDF1DF",
+                "fg": "#B45309",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "28 Apr 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "ETV (Soleno JV)",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 1",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance",
+                "bg": "#E7F3ED",
+                "fg": "#0F7B4F",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "17 Feb 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "XP Internals",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 4",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Kill",
+                "bg": "#EEF1F5",
+                "fg": "#475569",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "17 Feb 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AS Multi-Inlet",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 3",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance w/ conditions",
+                "bg": "#FDF1DF",
+                "fg": "#B45309",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          }
+        ],
+        "hasList": false,
+        "items": []
+      }
+    ]
+  },
+  "hds": {
+    "meta": [
+      {
+        "k": "Origin",
+        "v": "Sales",
+        "w": "400"
+      },
+      {
+        "k": "Stage",
+        "v": "2 · Prototype",
+        "w": "600"
+      },
+      {
+        "k": "Owner",
+        "v": "Reza (design)",
+        "w": "600"
+      },
+      {
+        "k": "Potential annual value",
+        "v": "$3.0M (est.)",
+        "w": "600"
+      },
+      {
+        "k": "Purpose / pain",
+        "v": "Current design runs ~40 gpm/ft² and needs higher throughput with lower internals cost.",
+        "w": "400"
+      },
+      {
+        "k": "Expected outcome",
+        "v": "Pass HDS protocol for NJDEP certification at ~60 gpm/ft²",
+        "w": "400"
+      },
+      {
+        "k": "Next gate",
+        "v": "Target Gate 2 → prototype, complete 01 Oct 2026",
+        "w": "600"
+      },
+      {
+        "k": "Target completion",
+        "v": "01 Oct 2026",
+        "w": "400"
+      }
+    ],
+    "stages": [
+      {
+        "label": "Intake",
+        "num": "GATE 0",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Concept",
+        "num": "GATE 1",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Prototype",
+        "num": "GATE 2",
+        "bd": "#0E7490",
+        "fg": "#0F172A",
+        "numFg": "#0E7490",
+        "weight": "700"
+      },
+      {
+        "label": "Certify",
+        "num": "GATE 3",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Commercialize",
+        "num": "GATE 4",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      }
+    ],
+    "stageTitle": "Stage-gate position — E. Rominger model",
+    "panels": [
+      {
+        "title": "This week",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "Deliverables by next review",
+            "sub": "Sinusoidal inclined-plate profile defined at system level; modified XP+ tested at 50% NJDEP; timescale-driven design logic.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Medium",
+            "bg": "#FDF1DF",
+            "fg": "#B45309"
+          },
+          {
+            "title": "Primary risk",
+            "sub": "Competitor geometries (ADS Arcadia, Contech Saturn) are patent-protected — flow physics informs requirements, never copies. New rapid-prototyping workflow for a legacy team.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Low",
+            "bg": "#EEF1F5",
+            "fg": "#475569"
+          }
+        ]
+      },
+      {
+        "title": "Markets this unlocks",
+        "span": "auto",
+        "hasTable": true,
+        "cols": [
+          {
+            "label": "Market",
+            "align": "left"
+          },
+          {
+            "label": "Authority",
+            "align": "left"
+          },
+          {
+            "label": "Link",
+            "align": "left"
+          }
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "Future NJDEP certification",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "NJDEP",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "On the board →",
+                "sub": null,
+                "color": "#0E7490",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "initiative",
+              "ini": "afre"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "NC NEST entry",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "NC DEQ",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "On the board →",
+                "sub": null,
+                "color": "#0E7490",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "initiative",
+              "ini": "nest"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "ODOT / IN DOT refresh",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "DOTs",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "On the board →",
+                "sub": null,
+                "color": "#0E7490",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "initiative",
+              "ini": "odot"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          }
+        ],
+        "hasList": false,
+        "items": []
+      },
+      {
+        "title": "Gate decision log — portfolio",
+        "span": "auto",
+        "foot": "Clean gate discipline: three programs killed or closed this year. Owner E. Rominger.",
+        "hasTable": true,
+        "cols": [
+          {
+            "label": "Date",
+            "align": "left"
+          },
+          {
+            "label": "Project",
+            "align": "left"
+          },
+          {
+            "label": "Gate",
+            "align": "left"
+          },
+          {
+            "label": "Decision",
+            "align": "left"
+          }
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "09 Jun 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AF O&M Testing",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 2",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Kill — site access denied",
+                "bg": "#FDECE4",
+                "fg": "#C2410C",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "05 May 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AF O&M Testing",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 2",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance",
+                "bg": "#E7F3ED",
+                "fg": "#0F7B4F",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "28 Apr 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "NJDEP Test Sediment",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 3",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance w/ conditions",
+                "bg": "#FDF1DF",
+                "fg": "#B45309",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "28 Apr 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "ETV (Soleno JV)",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 1",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance",
+                "bg": "#E7F3ED",
+                "fg": "#0F7B4F",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "17 Feb 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "XP Internals",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 4",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Kill",
+                "bg": "#EEF1F5",
+                "fg": "#475569",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "17 Feb 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AS Multi-Inlet",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 3",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance w/ conditions",
+                "bg": "#FDF1DF",
+                "fg": "#B45309",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          }
+        ],
+        "hasList": false,
+        "items": []
+      }
+    ]
+  },
+  "tpmedia": {
+    "meta": [
+      {
+        "k": "Origin",
+        "v": "Sales",
+        "w": "400"
+      },
+      {
+        "k": "Stage",
+        "v": "2 · Prototype",
+        "w": "600"
+      },
+      {
+        "k": "Owner",
+        "v": "Eric Rominger",
+        "w": "600"
+      },
+      {
+        "k": "Potential annual value",
+        "v": "$3.0M (w/ GULD) (est.)",
+        "w": "600"
+      },
+      {
+        "k": "Purpose / pain",
+        "v": "No media today removes total phosphorus effectively for AP or AF.",
+        "w": "400"
+      },
+      {
+        "k": "Expected outcome",
+        "v": ">60% TP removal for both AP & AF at target loading",
+        "w": "400"
+      },
+      {
+        "k": "Next gate",
+        "v": "2\" bench column tests → results",
+        "w": "600"
+      },
+      {
+        "k": "Target completion",
+        "v": "01 Mar 2027",
+        "w": "400"
+      }
+    ],
+    "stages": [
+      {
+        "label": "Intake",
+        "num": "GATE 0",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Concept",
+        "num": "GATE 1",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Prototype",
+        "num": "GATE 2",
+        "bd": "#0E7490",
+        "fg": "#0F172A",
+        "numFg": "#0E7490",
+        "weight": "700"
+      },
+      {
+        "label": "Certify",
+        "num": "GATE 3",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Commercialize",
+        "num": "GATE 4",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      }
+    ],
+    "stageTitle": "Stage-gate position — E. Rominger model",
+    "panels": [
+      {
+        "title": "This week",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "Deliverables by next review",
+            "sub": "Lab materials purchased; 2\" columns prepped; sourcing finer perlite; flange materials on order.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Medium",
+            "bg": "#FDF1DF",
+            "fg": "#B45309"
+          },
+          {
+            "title": "Primary risk",
+            "sub": "Two coating routes (wet-chem vs high-temp). Media longevity and FTO vs a competitor patent are open questions.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Low",
+            "bg": "#EEF1F5",
+            "fg": "#475569"
+          }
+        ]
+      },
+      {
+        "title": "Markets this unlocks",
+        "span": "auto",
+        "hasTable": true,
+        "cols": [
+          {
+            "label": "Market",
+            "align": "left"
+          },
+          {
+            "label": "Authority",
+            "align": "left"
+          },
+          {
+            "label": "Link",
+            "align": "left"
+          }
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "WA Phosphorus GULD",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "WA Ecology",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "On the board →",
+                "sub": null,
+                "color": "#0E7490",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "initiative",
+              "ini": "waphos"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "VT tier move",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "VT DEC",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "On the board →",
+                "sub": null,
+                "color": "#0E7490",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "initiative",
+              "ini": "vt"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "MDE / MN credits",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "multiple",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "On the board →",
+                "sub": null,
+                "color": "#0E7490",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "initiative",
+              "ini": "mde"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          }
+        ],
+        "hasList": false,
+        "items": []
+      },
+      {
+        "title": "Gate decision log — portfolio",
+        "span": "auto",
+        "foot": "Clean gate discipline: three programs killed or closed this year. Owner E. Rominger.",
+        "hasTable": true,
+        "cols": [
+          {
+            "label": "Date",
+            "align": "left"
+          },
+          {
+            "label": "Project",
+            "align": "left"
+          },
+          {
+            "label": "Gate",
+            "align": "left"
+          },
+          {
+            "label": "Decision",
+            "align": "left"
+          }
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "09 Jun 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AF O&M Testing",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 2",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Kill — site access denied",
+                "bg": "#FDECE4",
+                "fg": "#C2410C",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "05 May 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AF O&M Testing",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 2",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance",
+                "bg": "#E7F3ED",
+                "fg": "#0F7B4F",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "28 Apr 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "NJDEP Test Sediment",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 3",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance w/ conditions",
+                "bg": "#FDF1DF",
+                "fg": "#B45309",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "28 Apr 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "ETV (Soleno JV)",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 1",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance",
+                "bg": "#E7F3ED",
+                "fg": "#0F7B4F",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "17 Feb 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "XP Internals",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 4",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Kill",
+                "bg": "#EEF1F5",
+                "fg": "#475569",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "17 Feb 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AS Multi-Inlet",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 3",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance w/ conditions",
+                "bg": "#FDF1DF",
+                "fg": "#B45309",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          }
+        ],
+        "hasList": false,
+        "items": []
+      }
+    ]
+  },
+  "metals": {
+    "meta": [
+      {
+        "k": "Origin",
+        "v": "Sales",
+        "w": "400"
+      },
+      {
+        "k": "Stage",
+        "v": "1 · Concept",
+        "w": "600"
+      },
+      {
+        "k": "Owner",
+        "v": "Eric Rominger",
+        "w": "600"
+      },
+      {
+        "k": "Potential annual value",
+        "v": "$500K (w/ GULD) (est.)",
+        "w": "600"
+      },
+      {
+        "k": "Purpose / pain",
+        "v": "No media today removes soluble metals effectively.",
+        "w": "400"
+      },
+      {
+        "k": "Expected outcome",
+        "v": "Dissolved Cu >30% and dissolved Zn >60% removal at target loading",
+        "w": "400"
+      },
+      {
+        "k": "Next gate",
+        "v": "Concept → prototype decision",
+        "w": "600"
+      },
+      {
+        "k": "Target completion",
+        "v": "31 Dec 2027",
+        "w": "400"
+      }
+    ],
+    "stages": [
+      {
+        "label": "Intake",
+        "num": "GATE 0",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Concept",
+        "num": "GATE 1",
+        "bd": "#0E7490",
+        "fg": "#0F172A",
+        "numFg": "#0E7490",
+        "weight": "700"
+      },
+      {
+        "label": "Prototype",
+        "num": "GATE 2",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Certify",
+        "num": "GATE 3",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Commercialize",
+        "num": "GATE 4",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      }
+    ],
+    "stageTitle": "Stage-gate position — E. Rominger model",
+    "panels": [
+      {
+        "title": "This week",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "Deliverables by next review",
+            "sub": "Literature and candidate-media screening; define bench protocol.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Medium",
+            "bg": "#FDF1DF",
+            "fg": "#B45309"
+          },
+          {
+            "title": "Primary risk",
+            "sub": "No accepted protocol path yet; analytical costs volatile.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Low",
+            "bg": "#EEF1F5",
+            "fg": "#475569"
+          }
+        ]
+      },
+      {
+        "title": "Markets this unlocks",
+        "span": "auto",
+        "hasTable": true,
+        "cols": [
+          {
+            "label": "Market",
+            "align": "left"
+          },
+          {
+            "label": "Authority",
+            "align": "left"
+          },
+          {
+            "label": "Link",
+            "align": "left"
+          }
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "WA Metals GULD",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "WA Ecology",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Tracked",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "West-coast MS4 demand",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "multiple",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Tracked",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          }
+        ],
+        "hasList": false,
+        "items": []
+      },
+      {
+        "title": "Gate decision log — portfolio",
+        "span": "auto",
+        "foot": "Clean gate discipline: three programs killed or closed this year. Owner E. Rominger.",
+        "hasTable": true,
+        "cols": [
+          {
+            "label": "Date",
+            "align": "left"
+          },
+          {
+            "label": "Project",
+            "align": "left"
+          },
+          {
+            "label": "Gate",
+            "align": "left"
+          },
+          {
+            "label": "Decision",
+            "align": "left"
+          }
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "09 Jun 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AF O&M Testing",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 2",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Kill — site access denied",
+                "bg": "#FDECE4",
+                "fg": "#C2410C",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "05 May 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AF O&M Testing",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 2",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance",
+                "bg": "#E7F3ED",
+                "fg": "#0F7B4F",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "28 Apr 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "NJDEP Test Sediment",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 3",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance w/ conditions",
+                "bg": "#FDF1DF",
+                "fg": "#B45309",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "28 Apr 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "ETV (Soleno JV)",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 1",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance",
+                "bg": "#E7F3ED",
+                "fg": "#0F7B4F",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "17 Feb 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "XP Internals",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 4",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Kill",
+                "bg": "#EEF1F5",
+                "fg": "#475569",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "17 Feb 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AS Multi-Inlet",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 3",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance w/ conditions",
+                "bg": "#FDF1DF",
+                "fg": "#B45309",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          }
+        ],
+        "hasList": false,
+        "items": []
+      }
+    ]
+  },
+  "njap": {
+    "meta": [
+      {
+        "k": "Origin",
+        "v": "Sales",
+        "w": "400"
+      },
+      {
+        "k": "Stage",
+        "v": "2 · Prototype",
+        "w": "600"
+      },
+      {
+        "k": "Owner",
+        "v": "Stuart (lab)",
+        "w": "600"
+      },
+      {
+        "k": "Potential annual value",
+        "v": "$1.0M (oppty cost) (est.)",
+        "w": "600"
+      },
+      {
+        "k": "Purpose / pain",
+        "v": "Eliminate wicks, evaluate mulch-layer options, raise infiltration >9 gpm/ft².",
+        "w": "400"
+      },
+      {
+        "k": "Expected outcome",
+        "v": "NJDEP certification with MTFR >9 gpm/ft²",
+        "w": "400"
+      },
+      {
+        "k": "Next gate",
+        "v": "Gate 2 · redesign fab complete 17 Jul 26",
+        "w": "600"
+      },
+      {
+        "k": "Target completion",
+        "v": "17 Jul 2026",
+        "w": "400"
+      }
+    ],
+    "stages": [
+      {
+        "label": "Intake",
+        "num": "GATE 0",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Concept",
+        "num": "GATE 1",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Prototype",
+        "num": "GATE 2",
+        "bd": "#0E7490",
+        "fg": "#0F172A",
+        "numFg": "#0E7490",
+        "weight": "700"
+      },
+      {
+        "label": "Certify",
+        "num": "GATE 3",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Commercialize",
+        "num": "GATE 4",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      }
+    ],
+    "stageTitle": "Stage-gate position — E. Rominger model",
+    "panels": [
+      {
+        "title": "This week",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "Deliverables by next review",
+            "sub": "Revised AP sent to Jensen to fabricate lab unit; walnut-shell column SOP prepared for NJDEP.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Medium",
+            "bg": "#FDF1DF",
+            "fg": "#B45309"
+          },
+          {
+            "title": "Primary risk",
+            "sub": "Paused earlier pending NJDEP sediment compliance; now advancing behind the XP lab-test line.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Low",
+            "bg": "#EEF1F5",
+            "fg": "#475569"
+          }
+        ]
+      },
+      {
+        "title": "Markets this unlocks",
+        "span": "auto",
+        "hasTable": true,
+        "cols": [
+          {
+            "label": "Market",
+            "align": "left"
+          },
+          {
+            "label": "Authority",
+            "align": "left"
+          },
+          {
+            "label": "Link",
+            "align": "left"
+          }
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "NJDEP certification",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "NJDEP",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "On the board →",
+                "sub": null,
+                "color": "#0E7490",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "initiative",
+              "ini": "njap"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "Reciprocity chain",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "multiple",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "On the board →",
+                "sub": null,
+                "color": "#0E7490",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "initiative",
+              "ini": "dcdoee"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          }
+        ],
+        "hasList": false,
+        "items": []
+      },
+      {
+        "title": "Gate decision log — portfolio",
+        "span": "auto",
+        "foot": "Clean gate discipline: three programs killed or closed this year. Owner E. Rominger.",
+        "hasTable": true,
+        "cols": [
+          {
+            "label": "Date",
+            "align": "left"
+          },
+          {
+            "label": "Project",
+            "align": "left"
+          },
+          {
+            "label": "Gate",
+            "align": "left"
+          },
+          {
+            "label": "Decision",
+            "align": "left"
+          }
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "09 Jun 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AF O&M Testing",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 2",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Kill — site access denied",
+                "bg": "#FDECE4",
+                "fg": "#C2410C",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "05 May 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AF O&M Testing",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 2",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance",
+                "bg": "#E7F3ED",
+                "fg": "#0F7B4F",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "28 Apr 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "NJDEP Test Sediment",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 3",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance w/ conditions",
+                "bg": "#FDF1DF",
+                "fg": "#B45309",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "28 Apr 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "ETV (Soleno JV)",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 1",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance",
+                "bg": "#E7F3ED",
+                "fg": "#0F7B4F",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "17 Feb 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "XP Internals",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 4",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Kill",
+                "bg": "#EEF1F5",
+                "fg": "#475569",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "17 Feb 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AS Multi-Inlet",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 3",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance w/ conditions",
+                "bg": "#FDF1DF",
+                "fg": "#B45309",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          }
+        ],
+        "hasList": false,
+        "items": []
+      }
+    ]
+  },
+  "afre": {
+    "meta": [
+      {
+        "k": "Origin",
+        "v": "Sales",
+        "w": "400"
+      },
+      {
+        "k": "Stage",
+        "v": "2 · Prototype",
+        "w": "600"
+      },
+      {
+        "k": "Owner",
+        "v": "Eric Rominger",
+        "w": "600"
+      },
+      {
+        "k": "Potential annual value",
+        "v": "$250K (est.)",
+        "w": "600"
+      },
+      {
+        "k": "Purpose / pain",
+        "v": "AF is not competitive and must be online with improved performance.",
+        "w": "400"
+      },
+      {
+        "k": "Expected outcome",
+        "v": "Pass filter protocol for NJDEP certification at competitive gpm/ft²",
+        "w": "400"
+      },
+      {
+        "k": "Next gate",
+        "v": "Prototype → protocol run",
+        "w": "600"
+      },
+      {
+        "k": "Target completion",
+        "v": "01 Mar 2027",
+        "w": "400"
+      }
+    ],
+    "stages": [
+      {
+        "label": "Intake",
+        "num": "GATE 0",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Concept",
+        "num": "GATE 1",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Prototype",
+        "num": "GATE 2",
+        "bd": "#0E7490",
+        "fg": "#0F172A",
+        "numFg": "#0E7490",
+        "weight": "700"
+      },
+      {
+        "label": "Certify",
+        "num": "GATE 3",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Commercialize",
+        "num": "GATE 4",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      }
+    ],
+    "stageTitle": "Stage-gate position — E. Rominger model",
+    "panels": [
+      {
+        "title": "This week",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "Deliverables by next review",
+            "sub": "Design iterations toward an online configuration.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Medium",
+            "bg": "#FDF1DF",
+            "fg": "#B45309"
+          },
+          {
+            "title": "Primary risk",
+            "sub": "Loading-rate target still TBD pending bench results.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Low",
+            "bg": "#EEF1F5",
+            "fg": "#475569"
+          }
+        ]
+      },
+      {
+        "title": "Markets this unlocks",
+        "span": "auto",
+        "hasTable": true,
+        "cols": [
+          {
+            "label": "Market",
+            "align": "left"
+          },
+          {
+            "label": "Authority",
+            "align": "left"
+          },
+          {
+            "label": "Link",
+            "align": "left"
+          }
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "NJDEP online cert",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "NJDEP",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "On the board →",
+                "sub": null,
+                "color": "#0E7490",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "initiative",
+              "ini": "afre"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "Head-limited retrofit markets",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "multiple",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Tracked",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          }
+        ],
+        "hasList": false,
+        "items": []
+      },
+      {
+        "title": "Gate decision log — portfolio",
+        "span": "auto",
+        "foot": "Clean gate discipline: three programs killed or closed this year. Owner E. Rominger.",
+        "hasTable": true,
+        "cols": [
+          {
+            "label": "Date",
+            "align": "left"
+          },
+          {
+            "label": "Project",
+            "align": "left"
+          },
+          {
+            "label": "Gate",
+            "align": "left"
+          },
+          {
+            "label": "Decision",
+            "align": "left"
+          }
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "09 Jun 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AF O&M Testing",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 2",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Kill — site access denied",
+                "bg": "#FDECE4",
+                "fg": "#C2410C",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "05 May 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AF O&M Testing",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 2",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance",
+                "bg": "#E7F3ED",
+                "fg": "#0F7B4F",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "28 Apr 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "NJDEP Test Sediment",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 3",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance w/ conditions",
+                "bg": "#FDF1DF",
+                "fg": "#B45309",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "28 Apr 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "ETV (Soleno JV)",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 1",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance",
+                "bg": "#E7F3ED",
+                "fg": "#0F7B4F",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "17 Feb 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "XP Internals",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 4",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Kill",
+                "bg": "#EEF1F5",
+                "fg": "#475569",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "17 Feb 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AS Multi-Inlet",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 3",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance w/ conditions",
+                "bg": "#FDF1DF",
+                "fg": "#B45309",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          }
+        ],
+        "hasList": false,
+        "items": []
+      }
+    ]
+  },
+  "sediment": {
+    "meta": [
+      {
+        "k": "Origin",
+        "v": "Internal",
+        "w": "400"
+      },
+      {
+        "k": "Stage",
+        "v": "4 · Commercialize",
+        "w": "600"
+      },
+      {
+        "k": "Owner",
+        "v": "Stuart (lab)",
+        "w": "600"
+      },
+      {
+        "k": "Potential annual value",
+        "v": "Enables NJDEP testing (est.)",
+        "w": "600"
+      },
+      {
+        "k": "Purpose / pain",
+        "v": "Lacked a standardized sediment — repeatability risk for every NJDEP test.",
+        "w": "400"
+      },
+      {
+        "k": "Expected outcome",
+        "v": "Mix ratio (1–1000 µm), PSD d50 ~75 µm accepted by NJDEP",
+        "w": "400"
+      },
+      {
+        "k": "Next gate",
+        "v": "Gate 4 — final certification by 3rd-party lab",
+        "w": "600"
+      },
+      {
+        "k": "Target completion",
+        "v": "Complete 02 Jun 2026",
+        "w": "400"
+      }
+    ],
+    "stages": [
+      {
+        "label": "Intake",
+        "num": "GATE 0",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Concept",
+        "num": "GATE 1",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Prototype",
+        "num": "GATE 2",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Certify",
+        "num": "GATE 3",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Commercialize",
+        "num": "GATE 4",
+        "bd": "#0E7490",
+        "fg": "#0F172A",
+        "numFg": "#0E7490",
+        "weight": "700"
+      }
+    ],
+    "stageTitle": "Stage-gate position — E. Rominger model",
+    "panels": [
+      {
+        "title": "This week",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "Deliverables by next review",
+            "sub": "Blend modified @ 8 µm to meet spec; re-mixed; 3rd-party observer sampling to Geotesting for PSD analysis.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Medium",
+            "bg": "#FDF1DF",
+            "fg": "#B45309"
+          },
+          {
+            "title": "Primary risk",
+            "sub": "Closed. Underpins Next Gen HDS and every future NJDEP run.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Low",
+            "bg": "#EEF1F5",
+            "fg": "#475569"
+          }
+        ]
+      },
+      {
+        "title": "Markets this unlocks",
+        "span": "auto",
+        "hasTable": true,
+        "cols": [
+          {
+            "label": "Market",
+            "align": "left"
+          },
+          {
+            "label": "Authority",
+            "align": "left"
+          },
+          {
+            "label": "Link",
+            "align": "left"
+          }
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "Next Gen HDS",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "internal",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "On the board →",
+                "sub": null,
+                "color": "#0E7490",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "initiative",
+              "ini": "hds"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "All NJDEP submittals",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "NJDEP",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Tracked",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          }
+        ],
+        "hasList": false,
+        "items": []
+      },
+      {
+        "title": "Gate decision log — portfolio",
+        "span": "auto",
+        "foot": "Clean gate discipline: three programs killed or closed this year. Owner E. Rominger.",
+        "hasTable": true,
+        "cols": [
+          {
+            "label": "Date",
+            "align": "left"
+          },
+          {
+            "label": "Project",
+            "align": "left"
+          },
+          {
+            "label": "Gate",
+            "align": "left"
+          },
+          {
+            "label": "Decision",
+            "align": "left"
+          }
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "09 Jun 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AF O&M Testing",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 2",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Kill — site access denied",
+                "bg": "#FDECE4",
+                "fg": "#C2410C",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "05 May 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AF O&M Testing",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 2",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance",
+                "bg": "#E7F3ED",
+                "fg": "#0F7B4F",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "28 Apr 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "NJDEP Test Sediment",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 3",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance w/ conditions",
+                "bg": "#FDF1DF",
+                "fg": "#B45309",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "28 Apr 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "ETV (Soleno JV)",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 1",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance",
+                "bg": "#E7F3ED",
+                "fg": "#0F7B4F",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "17 Feb 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "XP Internals",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 4",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Kill",
+                "bg": "#EEF1F5",
+                "fg": "#475569",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "17 Feb 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AS Multi-Inlet",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 3",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance w/ conditions",
+                "bg": "#FDF1DF",
+                "fg": "#B45309",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          }
+        ],
+        "hasList": false,
+        "items": []
+      }
+    ]
+  },
+  "xpint": {
+    "meta": [
+      {
+        "k": "Origin",
+        "v": "Internal",
+        "w": "400"
+      },
+      {
+        "k": "Stage",
+        "v": "4 · Commercialize",
+        "w": "600"
+      },
+      {
+        "k": "Owner",
+        "v": "Design",
+        "w": "600"
+      },
+      {
+        "k": "Potential annual value",
+        "v": "$200K (est.)",
+        "w": "600"
+      },
+      {
+        "k": "Purpose / pain",
+        "v": "XP is too expensive to build despite holding certification.",
+        "w": "400"
+      },
+      {
+        "k": "Expected outcome",
+        "v": "Reduce labor + material cost >20%",
+        "w": "400"
+      },
+      {
+        "k": "Next gate",
+        "v": "Gate 4 — killed 17 Feb 2026",
+        "w": "600"
+      },
+      {
+        "k": "Target completion",
+        "v": "Closed 20 Feb 2026",
+        "w": "400"
+      }
+    ],
+    "stages": [
+      {
+        "label": "Intake",
+        "num": "GATE 0",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Concept",
+        "num": "GATE 1",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Prototype",
+        "num": "GATE 2",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Certify",
+        "num": "GATE 3",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Commercialize",
+        "num": "GATE 4",
+        "bd": "#0E7490",
+        "fg": "#0F172A",
+        "numFg": "#0E7490",
+        "weight": "700"
+      }
+    ],
+    "stageTitle": "Stage-gate position — E. Rominger model",
+    "panels": [
+      {
+        "title": "This week",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "Deliverables by next review",
+            "sub": "Value-engineering review completed.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Medium",
+            "bg": "#FDF1DF",
+            "fg": "#B45309"
+          },
+          {
+            "title": "Primary risk",
+            "sub": "Gate decision: Kill — target not reachable without disturbing the certified configuration. Clean gate discipline.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Low",
+            "bg": "#EEF1F5",
+            "fg": "#475569"
+          }
+        ]
+      },
+      {
+        "title": "Markets this unlocks",
+        "span": "auto",
+        "hasTable": true,
+        "cols": [
+          {
+            "label": "Market",
+            "align": "left"
+          },
+          {
+            "label": "Authority",
+            "align": "left"
+          },
+          {
+            "label": "Link",
+            "align": "left"
+          }
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "XP certification integrity",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "NJDEP",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "On the board →",
+                "sub": null,
+                "color": "#0E7490",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "initiative",
+              "ini": "xcxp"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          }
+        ],
+        "hasList": false,
+        "items": []
+      },
+      {
+        "title": "Gate decision log — portfolio",
+        "span": "auto",
+        "foot": "Clean gate discipline: three programs killed or closed this year. Owner E. Rominger.",
+        "hasTable": true,
+        "cols": [
+          {
+            "label": "Date",
+            "align": "left"
+          },
+          {
+            "label": "Project",
+            "align": "left"
+          },
+          {
+            "label": "Gate",
+            "align": "left"
+          },
+          {
+            "label": "Decision",
+            "align": "left"
+          }
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "09 Jun 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AF O&M Testing",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 2",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Kill — site access denied",
+                "bg": "#FDECE4",
+                "fg": "#C2410C",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "05 May 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AF O&M Testing",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 2",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance",
+                "bg": "#E7F3ED",
+                "fg": "#0F7B4F",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "28 Apr 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "NJDEP Test Sediment",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 3",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance w/ conditions",
+                "bg": "#FDF1DF",
+                "fg": "#B45309",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "28 Apr 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "ETV (Soleno JV)",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 1",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance",
+                "bg": "#E7F3ED",
+                "fg": "#0F7B4F",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "17 Feb 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "XP Internals",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 4",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Kill",
+                "bg": "#EEF1F5",
+                "fg": "#475569",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "17 Feb 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AS Multi-Inlet",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 3",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance w/ conditions",
+                "bg": "#FDF1DF",
+                "fg": "#B45309",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          }
+        ],
+        "hasList": false,
+        "items": []
+      }
+    ]
+  },
+  "multiinlet": {
+    "meta": [
+      {
+        "k": "Origin",
+        "v": "Sales",
+        "w": "400"
+      },
+      {
+        "k": "Stage",
+        "v": "4 · Commercialize",
+        "w": "600"
+      },
+      {
+        "k": "Owner",
+        "v": "Design",
+        "w": "600"
+      },
+      {
+        "k": "Potential annual value",
+        "v": "$250K (est.)",
+        "w": "600"
+      },
+      {
+        "k": "Purpose / pain",
+        "v": "Original AS baffle restrictions block multiple inlets.",
+        "w": "400"
+      },
+      {
+        "k": "Expected outcome",
+        "v": "Accept multiple inlets without performance loss",
+        "w": "400"
+      },
+      {
+        "k": "Next gate",
+        "v": "Gate 4 (final) — advanced w/ conditions",
+        "w": "600"
+      },
+      {
+        "k": "Target completion",
+        "v": "Complete 02 Mar 2026",
+        "w": "400"
+      }
+    ],
+    "stages": [
+      {
+        "label": "Intake",
+        "num": "GATE 0",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Concept",
+        "num": "GATE 1",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Prototype",
+        "num": "GATE 2",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Certify",
+        "num": "GATE 3",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Commercialize",
+        "num": "GATE 4",
+        "bd": "#0E7490",
+        "fg": "#0F172A",
+        "numFg": "#0E7490",
+        "weight": "700"
+      }
+    ],
+    "stageTitle": "Stage-gate position — E. Rominger model",
+    "panels": [
+      {
+        "title": "This week",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "Deliverables by next review",
+            "sub": "Redesign validated; CA trash design retained as a condition.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Medium",
+            "bg": "#FDF1DF",
+            "fg": "#B45309"
+          },
+          {
+            "title": "Primary risk",
+            "sub": "Closed with conditions. Broadens site fit for the existing AS line.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Low",
+            "bg": "#EEF1F5",
+            "fg": "#475569"
+          }
+        ]
+      },
+      {
+        "title": "Markets this unlocks",
+        "span": "auto",
+        "hasTable": true,
+        "cols": [
+          {
+            "label": "Market",
+            "align": "left"
+          },
+          {
+            "label": "Authority",
+            "align": "left"
+          },
+          {
+            "label": "Link",
+            "align": "left"
+          }
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "CA trash capture",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "CA SWRCB",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Tracked",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          }
+        ],
+        "hasList": false,
+        "items": []
+      },
+      {
+        "title": "Gate decision log — portfolio",
+        "span": "auto",
+        "foot": "Clean gate discipline: three programs killed or closed this year. Owner E. Rominger.",
+        "hasTable": true,
+        "cols": [
+          {
+            "label": "Date",
+            "align": "left"
+          },
+          {
+            "label": "Project",
+            "align": "left"
+          },
+          {
+            "label": "Gate",
+            "align": "left"
+          },
+          {
+            "label": "Decision",
+            "align": "left"
+          }
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "09 Jun 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AF O&M Testing",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 2",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Kill — site access denied",
+                "bg": "#FDECE4",
+                "fg": "#C2410C",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "05 May 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AF O&M Testing",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 2",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance",
+                "bg": "#E7F3ED",
+                "fg": "#0F7B4F",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "28 Apr 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "NJDEP Test Sediment",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 3",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance w/ conditions",
+                "bg": "#FDF1DF",
+                "fg": "#B45309",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "28 Apr 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "ETV (Soleno JV)",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 1",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance",
+                "bg": "#E7F3ED",
+                "fg": "#0F7B4F",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "17 Feb 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "XP Internals",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 4",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Kill",
+                "bg": "#EEF1F5",
+                "fg": "#475569",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "17 Feb 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AS Multi-Inlet",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 3",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance w/ conditions",
+                "bg": "#FDF1DF",
+                "fg": "#B45309",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          }
+        ],
+        "hasList": false,
+        "items": []
+      }
+    ]
+  },
+  "afom": {
+    "meta": [
+      {
+        "k": "Origin",
+        "v": "Regulatory",
+        "w": "400"
+      },
+      {
+        "k": "Stage",
+        "v": "2 · Prototype",
+        "w": "600"
+      },
+      {
+        "k": "Owner",
+        "v": "Eric Rominger",
+        "w": "600"
+      },
+      {
+        "k": "Potential annual value",
+        "v": "Required to keep GULD (est.)",
+        "w": "600"
+      },
+      {
+        "k": "Purpose / pain",
+        "v": "WADOE requires 2-yr maintenance field testing to maintain the AF GULD.",
+        "w": "400"
+      },
+      {
+        "k": "Expected outcome",
+        "v": "Satisfy WADOE O&M field verification",
+        "w": "400"
+      },
+      {
+        "k": "Next gate",
+        "v": "Gate 2 — KILLED 09 Jun 2026",
+        "w": "600"
+      },
+      {
+        "k": "Target completion",
+        "v": "Reopen required by 01 Dec 2027",
+        "w": "400"
+      }
+    ],
+    "stages": [
+      {
+        "label": "Intake",
+        "num": "GATE 0",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Concept",
+        "num": "GATE 1",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Prototype",
+        "num": "GATE 2",
+        "bd": "#0E7490",
+        "fg": "#0F172A",
+        "numFg": "#0E7490",
+        "weight": "700"
+      },
+      {
+        "label": "Certify",
+        "num": "GATE 3",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Commercialize",
+        "num": "GATE 4",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      }
+    ],
+    "stageTitle": "Stage-gate position — E. Rominger model",
+    "panels": [
+      {
+        "title": "This week",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "Deliverables by next review",
+            "sub": "Was progressing until site access was denied.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Medium",
+            "bg": "#FDF1DF",
+            "fg": "#B45309"
+          },
+          {
+            "title": "Primary risk",
+            "sub": "Pacific National Labs would not allow site access — paused awaiting a viable replacement install. The GULD obligation remains. Mine the 6,848-project install base for PNW sites.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "High",
+            "bg": "#FBE9E9",
+            "fg": "#B91C1C"
+          }
+        ]
+      },
+      {
+        "title": "Markets this unlocks",
+        "span": "auto",
+        "hasTable": true,
+        "cols": [
+          {
+            "label": "Market",
+            "align": "left"
+          },
+          {
+            "label": "Authority",
+            "align": "left"
+          },
+          {
+            "label": "Link",
+            "align": "left"
+          }
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "AF WA GULD",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "WA Ecology",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "On the board →",
+                "sub": null,
+                "color": "#0E7490",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "initiative",
+              "ini": "omtest"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "Higher-MTFR path",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "WA Ecology",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "On the board →",
+                "sub": null,
+                "color": "#0E7490",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "initiative",
+              "ini": "wamtfr"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          }
+        ],
+        "hasList": false,
+        "items": []
+      },
+      {
+        "title": "Gate decision log — portfolio",
+        "span": "auto",
+        "foot": "Clean gate discipline: three programs killed or closed this year. Owner E. Rominger.",
+        "hasTable": true,
+        "cols": [
+          {
+            "label": "Date",
+            "align": "left"
+          },
+          {
+            "label": "Project",
+            "align": "left"
+          },
+          {
+            "label": "Gate",
+            "align": "left"
+          },
+          {
+            "label": "Decision",
+            "align": "left"
+          }
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "09 Jun 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AF O&M Testing",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 2",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Kill — site access denied",
+                "bg": "#FDECE4",
+                "fg": "#C2410C",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "05 May 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AF O&M Testing",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 2",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance",
+                "bg": "#E7F3ED",
+                "fg": "#0F7B4F",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "28 Apr 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "NJDEP Test Sediment",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 3",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance w/ conditions",
+                "bg": "#FDF1DF",
+                "fg": "#B45309",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "28 Apr 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "ETV (Soleno JV)",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 1",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance",
+                "bg": "#E7F3ED",
+                "fg": "#0F7B4F",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "17 Feb 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "XP Internals",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 4",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Kill",
+                "bg": "#EEF1F5",
+                "fg": "#475569",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "17 Feb 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AS Multi-Inlet",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 3",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance w/ conditions",
+                "bg": "#FDF1DF",
+                "fg": "#B45309",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          }
+        ],
+        "hasList": false,
+        "items": []
+      }
+    ]
+  },
+  "apom": {
+    "meta": [
+      {
+        "k": "Origin",
+        "v": "Regulatory",
+        "w": "400"
+      },
+      {
+        "k": "Stage",
+        "v": "1 · Concept",
+        "w": "600"
+      },
+      {
+        "k": "Owner",
+        "v": "Eric Rominger",
+        "w": "600"
+      },
+      {
+        "k": "Potential annual value",
+        "v": "Required to keep GULD (est.)",
+        "w": "600"
+      },
+      {
+        "k": "Purpose / pain",
+        "v": "WADOE requires 2-yr maintenance field testing to maintain the AP GULD.",
+        "w": "400"
+      },
+      {
+        "k": "Expected outcome",
+        "v": "Satisfy WADOE O&M field verification for AP",
+        "w": "400"
+      },
+      {
+        "k": "Next gate",
+        "v": "Active — paused, waiting for an AP install",
+        "w": "600"
+      },
+      {
+        "k": "Target completion",
+        "v": "By 01 Jan 2028",
+        "w": "400"
+      }
+    ],
+    "stages": [
+      {
+        "label": "Intake",
+        "num": "GATE 0",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Concept",
+        "num": "GATE 1",
+        "bd": "#0E7490",
+        "fg": "#0F172A",
+        "numFg": "#0E7490",
+        "weight": "700"
+      },
+      {
+        "label": "Prototype",
+        "num": "GATE 2",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Certify",
+        "num": "GATE 3",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Commercialize",
+        "num": "GATE 4",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      }
+    ],
+    "stageTitle": "Stage-gate position — E. Rominger model",
+    "panels": [
+      {
+        "title": "This week",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "Deliverables by next review",
+            "sub": "Active but paused: needs a viable AP installation to host the 2-yr verification (status corrected in the 30 Jul review — was mislabeled inactive).",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Medium",
+            "bg": "#FDF1DF",
+            "fg": "#B45309"
+          },
+          {
+            "title": "Primary risk",
+            "sub": "Same site-access exposure as AF — line up a cooperative host early.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Low",
+            "bg": "#EEF1F5",
+            "fg": "#475569"
+          }
+        ]
+      },
+      {
+        "title": "Markets this unlocks",
+        "span": "auto",
+        "hasTable": true,
+        "cols": [
+          {
+            "label": "Market",
+            "align": "left"
+          },
+          {
+            "label": "Authority",
+            "align": "left"
+          },
+          {
+            "label": "Link",
+            "align": "left"
+          }
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "AP WA GULD",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "WA Ecology",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "On the board →",
+                "sub": null,
+                "color": "#0E7490",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "initiative",
+              "ini": "omtest"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          }
+        ],
+        "hasList": false,
+        "items": []
+      },
+      {
+        "title": "Gate decision log — portfolio",
+        "span": "auto",
+        "foot": "Clean gate discipline: three programs killed or closed this year. Owner E. Rominger.",
+        "hasTable": true,
+        "cols": [
+          {
+            "label": "Date",
+            "align": "left"
+          },
+          {
+            "label": "Project",
+            "align": "left"
+          },
+          {
+            "label": "Gate",
+            "align": "left"
+          },
+          {
+            "label": "Decision",
+            "align": "left"
+          }
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "09 Jun 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AF O&M Testing",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 2",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Kill — site access denied",
+                "bg": "#FDECE4",
+                "fg": "#C2410C",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "05 May 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AF O&M Testing",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 2",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance",
+                "bg": "#E7F3ED",
+                "fg": "#0F7B4F",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "28 Apr 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "NJDEP Test Sediment",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 3",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance w/ conditions",
+                "bg": "#FDF1DF",
+                "fg": "#B45309",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "28 Apr 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "ETV (Soleno JV)",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 1",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance",
+                "bg": "#E7F3ED",
+                "fg": "#0F7B4F",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "17 Feb 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "XP Internals",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 4",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Kill",
+                "bg": "#EEF1F5",
+                "fg": "#475569",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "17 Feb 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AS Multi-Inlet",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 3",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance w/ conditions",
+                "bg": "#FDF1DF",
+                "fg": "#B45309",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          }
+        ],
+        "hasList": false,
+        "items": []
+      }
+    ]
+  },
+  "etv": {
+    "meta": [
+      {
+        "k": "Origin",
+        "v": "Internal",
+        "w": "400"
+      },
+      {
+        "k": "Stage",
+        "v": "2 · Prototype",
+        "w": "600"
+      },
+      {
+        "k": "Owner",
+        "v": "Eric Rominger",
+        "w": "600"
+      },
+      {
+        "k": "Potential annual value",
+        "v": "$300K (est.)",
+        "w": "600"
+      },
+      {
+        "k": "Purpose / pain",
+        "v": "No ETV approval for Canadian markets; Soleno seeks a 50/50 test partner in Quebec.",
+        "w": "400"
+      },
+      {
+        "k": "Expected outcome",
+        "v": "Attain ETV approval for Canadian markets",
+        "w": "400"
+      },
+      {
+        "k": "Next gate",
+        "v": "Gate 2 — go/no-go on depth + performance",
+        "w": "600"
+      },
+      {
+        "k": "Target completion",
+        "v": "31 Dec 2026",
+        "w": "400"
+      }
+    ],
+    "stages": [
+      {
+        "label": "Intake",
+        "num": "GATE 0",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Concept",
+        "num": "GATE 1",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Prototype",
+        "num": "GATE 2",
+        "bd": "#0E7490",
+        "fg": "#0F172A",
+        "numFg": "#0E7490",
+        "weight": "700"
+      },
+      {
+        "label": "Certify",
+        "num": "GATE 3",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Commercialize",
+        "num": "GATE 4",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      }
+    ],
+    "stageTitle": "Stage-gate position — E. Rominger model",
+    "panels": [
+      {
+        "title": "This week",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "Deliverables by next review",
+            "sub": "Final design decision and go/no-go based on depth and expected performance.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Medium",
+            "bg": "#FDF1DF",
+            "fg": "#B45309"
+          },
+          {
+            "title": "Primary risk",
+            "sub": "Partner-dependent; shared cost lowers risk.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Low",
+            "bg": "#EEF1F5",
+            "fg": "#475569"
+          }
+        ]
+      },
+      {
+        "title": "Markets this unlocks",
+        "span": "auto",
+        "hasTable": true,
+        "cols": [
+          {
+            "label": "Market",
+            "align": "left"
+          },
+          {
+            "label": "Authority",
+            "align": "left"
+          },
+          {
+            "label": "Link",
+            "align": "left"
+          }
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "Canadian markets",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "ETV Canada",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "On the board →",
+                "sub": null,
+                "color": "#0E7490",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "initiative",
+              "ini": "etv"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          }
+        ],
+        "hasList": false,
+        "items": []
+      },
+      {
+        "title": "Gate decision log — portfolio",
+        "span": "auto",
+        "foot": "Clean gate discipline: three programs killed or closed this year. Owner E. Rominger.",
+        "hasTable": true,
+        "cols": [
+          {
+            "label": "Date",
+            "align": "left"
+          },
+          {
+            "label": "Project",
+            "align": "left"
+          },
+          {
+            "label": "Gate",
+            "align": "left"
+          },
+          {
+            "label": "Decision",
+            "align": "left"
+          }
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "09 Jun 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AF O&M Testing",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 2",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Kill — site access denied",
+                "bg": "#FDECE4",
+                "fg": "#C2410C",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "05 May 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AF O&M Testing",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 2",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance",
+                "bg": "#E7F3ED",
+                "fg": "#0F7B4F",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "28 Apr 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "NJDEP Test Sediment",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 3",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance w/ conditions",
+                "bg": "#FDF1DF",
+                "fg": "#B45309",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "28 Apr 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "ETV (Soleno JV)",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 1",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance",
+                "bg": "#E7F3ED",
+                "fg": "#0F7B4F",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "17 Feb 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "XP Internals",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 4",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Kill",
+                "bg": "#EEF1F5",
+                "fg": "#475569",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "17 Feb 2026",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AS Multi-Inlet",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Gate 3",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Advance w/ conditions",
+                "bg": "#FDF1DF",
+                "fg": "#B45309",
+                "align": "left",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          }
+        ],
+        "hasList": false,
+        "items": []
+      }
+    ]
+  }
+}

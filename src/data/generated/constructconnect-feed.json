@@ -1,0 +1,174 @@
+[
+  {
+    "id": "CC-2214807",
+    "title": "SH 121 Frontage Road Drainage Improvements",
+    "sub": "Frisco, TX · TxDOT Dallas district · bid date 20 Aug 2026",
+    "meta": "$1.24M · Bidding",
+    "rows": [
+      [
+        "Project name",
+        "SH 121 Frontage Road Drainage",
+        "High"
+      ],
+      [
+        "City",
+        "Frisco",
+        "High"
+      ],
+      [
+        "State",
+        "Texas",
+        "High"
+      ],
+      [
+        "Reviewing agency",
+        "TxDOT district",
+        "High"
+      ],
+      [
+        "Required TSS removal",
+        "80% net annual",
+        "Medium"
+      ],
+      [
+        "Water quality flow (cfs)",
+        "4.1 cfs",
+        "Medium"
+      ],
+      [
+        "Basis of design / named system",
+        "Competitor HDS named",
+        "Medium"
+      ],
+      [
+        "Estimated value",
+        "$1,240,000",
+        "High"
+      ]
+    ]
+  },
+  {
+    "id": "CC-2231118",
+    "title": "Loop 12 Interchange — Storm Drain Package B",
+    "sub": "Dallas, TX · TxDOT · bid date 3 Sep 2026",
+    "meta": "$3.1M · Design",
+    "rows": [
+      [
+        "Project name",
+        "Loop 12 Interchange — Storm Drain Pkg B",
+        "High"
+      ],
+      [
+        "City",
+        "Dallas",
+        "High"
+      ],
+      [
+        "State",
+        "Texas",
+        "High"
+      ],
+      [
+        "Reviewing agency",
+        "TxDOT district",
+        "High"
+      ],
+      [
+        "Required TSS removal",
+        "Not stated",
+        "Low"
+      ],
+      [
+        "Water quality flow (cfs)",
+        "Not stated",
+        "Low"
+      ],
+      [
+        "Estimated value",
+        "$3,100,000",
+        "High"
+      ]
+    ]
+  },
+  {
+    "id": "CC-2198450",
+    "title": "Cypress Creek Industrial Park — Phase 2",
+    "sub": "Harris County, TX · HCFCD review · bids 28 Aug 2026",
+    "meta": "$860K · Bidding",
+    "rows": [
+      [
+        "Project name",
+        "Cypress Creek Industrial Park Ph. 2",
+        "High"
+      ],
+      [
+        "City",
+        "Houston",
+        "Medium"
+      ],
+      [
+        "State",
+        "Texas",
+        "High"
+      ],
+      [
+        "Reviewing agency",
+        "Harris County / HCFCD",
+        "High"
+      ],
+      [
+        "Required TSS removal",
+        "80% (Harris Co. criteria)",
+        "Medium"
+      ],
+      [
+        "Trash / floatables requirement",
+        "Required at outfall",
+        "Medium"
+      ],
+      [
+        "Estimated value",
+        "$860,000",
+        "High"
+      ]
+    ]
+  },
+  {
+    "id": "CC-2207392",
+    "title": "Falls Church Mixed-Use — SWM Retrofit",
+    "sub": "Falls Church, VA · VA DEQ BMP Clearinghouse · design",
+    "meta": "$540K · Design",
+    "rows": [
+      [
+        "Project name",
+        "Falls Church Mixed-Use SWM Retrofit",
+        "High"
+      ],
+      [
+        "City",
+        "Falls Church",
+        "High"
+      ],
+      [
+        "State",
+        "Virginia",
+        "High"
+      ],
+      [
+        "Reviewing agency",
+        "VA DEQ / locality",
+        "High"
+      ],
+      [
+        "Required TSS removal",
+        "Phosphorus-driven (VA)",
+        "Medium"
+      ],
+      [
+        "Estimated value",
+        "$540,000",
+        "Medium"
+      ]
+    ]
+  }
+]

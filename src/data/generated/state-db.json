@@ -1,0 +1,1010 @@
+{
+  "TX": {
+    "name": "Texas",
+    "note": "No statewide HDS list at TCEQ — acceptance is program- and district-level. Local approvals (Harris County, Houston) do not transfer to other districts.",
+    "rows": [
+      [
+        "TCEQ — Edwards Aquifer",
+        "Aqua-Filter",
+        "Approved — pending addition to RG-348 addendum",
+        "14 Feb 2020 · —",
+        "research",
+        "Signed approval + sizing package (Feb 2020)",
+        "",
+        "MC-21: obtain written confirmation or republication"
+      ],
+      [
+        "Harris County",
+        "Aqua-Swirl · Aqua-Filter · Aqua-Guardian",
+        "SWQ Product In-Use / Approved (residential + commercial)",
+        "Feb 2018 · none",
+        "approved",
+        "County approval record",
+        "",
+        "Confirm current list posting"
+      ],
+      [
+        "City of Houston",
+        "Aqua-Swirl",
+        "SWQ Control approval",
+        "25 Jan 2018 · none",
+        "conditions",
+        "Email approval — informal",
+        "",
+        "Upgrade email to signed letter"
+      ]
+    ],
+    "comp": [
+      [
+        "Contech (CDS · StormFilter)",
+        "Long-standing presence in TCEQ Edwards Aquifer addendum listings and TxDOT districts."
+      ],
+      [
+        "ADS · Oldcastle",
+        "Active in Harris County and municipal reviews."
+      ],
+      [
+        "Check basis",
+        "Public list check 24 Jul 2026 — verify against the live addendum before quoting."
+      ]
+    ],
+    "opps": [
+      "tceq",
+      "houston"
+    ]
+  },
+  "OH": {
+    "name": "Ohio",
+    "note": "QPL listing removed 27 Nov 2023 — \"AquaShield is not the manufacturer\" (listed address was not an active production site). Reinstatement via Jensen as manufacturer of record is an administrative fix.",
+    "rows": [
+      [
+        "Ohio DOT",
+        "Aqua-Swirl PCS",
+        "Qualified Products List — removed",
+        "08 Nov 2005 · removed 27 Nov 2023",
+        "expired",
+        "QPL removal notice · items 001804–1807",
+        "",
+        "SS 995 reinstatement — Jensen manufacturer-of-record letter"
+      ],
+      [
+        "Ohio EPA / local MS4s",
+        "All families",
+        "Case-by-case, DOT precedent carries weight",
+        "— · —",
+        "pathway",
+        "Correspondence archive",
+        "",
+        "Follows QPL re-entry"
+      ]
+    ],
+    "comp": [
+      [
+        "Contech · Hydro International · Oldcastle",
+        "Remain on the ODOT QPL while we are off — every month unreinstated is default-spec territory."
+      ]
+    ],
+    "opps": [
+      "odot"
+    ]
+  },
+  "TN": {
+    "name": "Tennessee",
+    "note": "Home state (Chattanooga). Knoxville and Nashville accept via the NJDEP certification chain; Knox County reviews case-by-case.",
+    "rows": [
+      [
+        "City of Knoxville",
+        "Aqua-Swirl · Aqua-Filter",
+        "Approved via NJDEP certification (Policy 25)",
+        "Jan 2019 · none",
+        "approved",
+        "Policy 25 listing",
+        "",
+        "Confirm XP added under the 2025 certification"
+      ],
+      [
+        "Nashville Metro Water Services",
+        "Aqua-Swirl · Xcelerator · Aqua-Filter",
+        "Approval list",
+        "04 May 2020 · none",
+        "approved",
+        "Approval list entry",
+        "",
+        "XC → XP crosswalk refresh"
+      ],
+      [
+        "Knox County",
+        "Aqua-Swirl",
+        "Case-by-case",
+        "— · —",
+        "pathway",
+        "Correspondence archive",
+        "",
+        "—"
+      ]
+    ],
+    "comp": [
+      [
+        "Contech · ADS",
+        "Also recognized through NJDEP reciprocity; spec share contested county by county."
+      ]
+    ],
+    "opps": [
+      "xcxp"
+    ]
+  },
+  "IN": {
+    "name": "Indiana",
+    "note": "Indianapolis SQTU list anchors the region — Louisville keys off it. XC entries must be crosswalked to XP after the 2025 certification.",
+    "rows": [
+      [
+        "City of Indianapolis",
+        "Xcelerator",
+        "SQTU List (Rev. 14) approval letter",
+        "27 Sep 2019 · none",
+        "approved",
+        "SQTU approval letter",
+        "",
+        "XC → XP naming crosswalk"
+      ],
+      [
+        "City of Indianapolis",
+        "Aqua-Swirl",
+        "Recertification letter",
+        "12 Feb 2020 · none",
+        "approved",
+        "Recertification letter",
+        "",
+        "—"
+      ]
+    ],
+    "comp": [
+      [
+        "ADS",
+        "Strongest IN spec presence (351 specs FY YTD nationally); Hobart data-center win came against this backdrop."
+      ]
+    ],
+    "opps": [
+      "xcxp"
+    ]
+  },
+  "KY": {
+    "name": "Kentucky",
+    "note": "Louisville MSD accepts per the Indianapolis SQTU list — the cleanest municipal reciprocity chain we hold.",
+    "rows": [
+      [
+        "Louisville MSD",
+        "Aqua-Swirl",
+        "Accepted per Indianapolis SQTU list",
+        "— · none",
+        "reciprocity",
+        "SQTU cross-reference",
+        "",
+        "File XP crosswalk with MSD"
+      ]
+    ],
+    "comp": [
+      [
+        "Contech · Hydro International",
+        "Direct MSD listings — we ride the Indy chain instead."
+      ]
+    ],
+    "opps": [
+      "xcxp"
+    ]
+  },
+  "NJ": {
+    "name": "New Jersey",
+    "note": "The NJDEP certification is the hub of the reciprocity chain (DC, PA, TN, KY, IN). A protocol update triggers recertification across every derivative market.",
+    "rows": [
+      [
+        "NJDEP",
+        "Aqua-Filter",
+        "Non-GI lab certification — 80% TSS offline",
+        "12 Jul 2018 · rev 27 Sep 2023 (AF-11.19)",
+        "approved",
+        "NJDEP MTD certification page",
+        "https://dep.nj.gov/stormwater/stormwater-manufactured-treatment-devices/",
+        "Maintain; watch protocol updates"
+      ],
+      [
+        "NJDEP",
+        "Aqua-Swirl Xcelerator (XP)",
+        "HDS certification — 50% TSS online",
+        "26 Sep 2025 · none",
+        "approved",
+        "Certification letter (PDF)",
+        "https://dep.nj.gov/wp-content/uploads/stormwater/mtd-pdfs/aquashield-aqua-swirl-xcelerator-hds-cert-letter-final-09-26-2025-w-o_m.pdf",
+        "Anchor of the XC → XP crosswalk"
+      ],
+      [
+        "NJDEP",
+        "Aqua-Ponic",
+        "GI lab certification",
+        "21 Jan 2021 · rev 22 Apr 2026",
+        "approved",
+        "NJDEP MTD certification page",
+        "https://dep.nj.gov/stormwater/stormwater-manufactured-treatment-devices/",
+        "Filter protocol revision tracked"
+      ],
+      [
+        "NJDEP",
+        "Aqua-Swirl (legacy non-GI)",
+        "Certification — expired intentionally",
+        "15 Mar 2017 · exp 30 Jun 2022",
+        "expired",
+        "Historical record — retained",
+        "",
+        "Superseded by XP strategy"
+      ],
+      [
+        "NJCAT",
+        "Aqua-Swirl · XP",
+        "Verification reports",
+        "per report",
+        "approved",
+        "NJCAT verification database",
+        "http://www.njcat.org/verification-process/technology-verification-database.html",
+        "Cite in submittals"
+      ]
+    ],
+    "comp": [
+      [
+        "Contech CDS/Vortechs · StormTrap · HydroStorm",
+        "NJDEP-certified HDS peers at 50% TSS — parity class."
+      ],
+      [
+        "XP position",
+        "Highest-MTFR HDS basis on our comparison sheet (40.1 gpm/ft²)."
+      ]
+    ],
+    "opps": [
+      "dcdoee",
+      "njap",
+      "afre"
+    ]
+  },
+  "NY": {
+    "name": "New York",
+    "note": "NYSDEC treats MTDs by manual category (pretreatment / redevelopment); NYSDOT listing runs separately.",
+    "rows": [
+      [
+        "NYSDEC",
+        "Aqua-Swirl",
+        "Pretreatment per stormwater manual for MTDs",
+        "— · —",
+        "pathway",
+        "Manual reference",
+        "",
+        "—"
+      ],
+      [
+        "NYSDEC",
+        "Aqua-Filter",
+        "Redevelopment projects per stormwater manual",
+        "— · —",
+        "pathway",
+        "Manual reference",
+        "",
+        "—"
+      ],
+      [
+        "NYSDOT",
+        "Aqua-Swirl Concentrator",
+        "List 738-01 application",
+        "Jan 2026 · under review",
+        "pending",
+        "Application record",
+        "",
+        "Chase — claim correction filed"
+      ]
+    ],
+    "comp": [
+      [
+        "Contech · Hydro International",
+        "Hold NYSDOT 738-01 listings — the gap we are closing."
+      ]
+    ],
+    "opps": [
+      "nysdot"
+    ]
+  },
+  "WA": {
+    "name": "Washington",
+    "note": "TAPE is the strongest verification currency in the country. GULD conditions now include post-designation O&M field testing — the AF host-site loss puts that obligation at risk.",
+    "rows": [
+      [
+        "Dept. of Ecology (TAPE)",
+        "Aqua-Swirl",
+        "GULD — Pretreatment",
+        "rev Apr 2017 · none",
+        "approved",
+        "Ecology emerging technologies page",
+        "https://ecology.wa.gov/regulations-permits/guidance-technical-assistance/stormwater-permittee-guidance-resources/emerging-stormwater-treatment-technologies",
+        "—"
+      ],
+      [
+        "Dept. of Ecology (TAPE)",
+        "Aqua-Filter",
+        "GULD — Basic (TSS), perlite",
+        "Dec 2023 · none",
+        "conditions",
+        "Ecology emerging technologies page",
+        "https://ecology.wa.gov/regulations-permits/guidance-technical-assistance/stormwater-permittee-guidance-resources/emerging-stormwater-treatment-technologies",
+        "Higher-MTFR testing in progress; O&M field test required"
+      ],
+      [
+        "Dept. of Ecology (TAPE)",
+        "Aqua-Ponic",
+        "GULD — Basic (from PULD Jan 2021)",
+        "Sep 2025 · none",
+        "conditions",
+        "Ecology emerging technologies page",
+        "https://ecology.wa.gov/regulations-permits/guidance-technical-assistance/stormwater-permittee-guidance-resources/emerging-stormwater-treatment-technologies",
+        "O&M field verification on the calendar"
+      ]
+    ],
+    "comp": [
+      [
+        "Contech StormFilter · Jellyfish",
+        "Basic + Phosphorus (+ Metals) GULDs — the benchmark we chase with Next Gen AP."
+      ],
+      [
+        "Bio Clean (Kraken · MWS) · ADS BayFilter",
+        "Active GULD holders in the same categories."
+      ]
+    ],
+    "opps": [
+      "waphos",
+      "omtest",
+      "wamtfr"
+    ]
+  },
+  "VA": {
+    "name": "Virginia",
+    "note": "Phosphorus credits are the currency: AS/XC at 20% TP, AF/AP at 40% TP. The BMP Clearinghouse governs what plans may cite.",
+    "rows": [
+      [
+        "Virginia DEQ",
+        "Aqua-Swirl",
+        "Approval letter — 20% total phosphorus",
+        "20 Apr 2022 · none",
+        "approved",
+        "VA BMP Clearinghouse",
+        "https://www.deq.virginia.gov/water/stormwater/stormwater-construction/bmp-clearinghouse",
+        "—"
+      ],
+      [
+        "Virginia DEQ",
+        "Aqua-Filter",
+        "Approval letter — 40% total phosphorus",
+        "20 Apr 2022 · none",
+        "approved",
+        "VA BMP Clearinghouse",
+        "https://www.deq.virginia.gov/water/stormwater/stormwater-construction/bmp-clearinghouse",
+        "—"
+      ],
+      [
+        "Virginia DEQ",
+        "Aqua-Ponic",
+        "Approval letter — 40% total phosphorus",
+        "17 May 2022 · none",
+        "approved",
+        "VA BMP Clearinghouse",
+        "https://www.deq.virginia.gov/water/stormwater/stormwater-construction/bmp-clearinghouse",
+        "—"
+      ],
+      [
+        "Virginia DEQ",
+        "Xcelerator",
+        "Approval letter — 20% total phosphorus",
+        "17 May 2022 · none",
+        "approved",
+        "VA BMP Clearinghouse",
+        "https://www.deq.virginia.gov/water/stormwater/stormwater-construction/bmp-clearinghouse",
+        "Crosswalk to XP naming"
+      ],
+      [
+        "VDOT",
+        "Aqua-Swirl · Aqua-Filter",
+        "Approved products list",
+        "Oct 2017 · none",
+        "approved",
+        "APL record",
+        "",
+        "Verify age of listing"
+      ]
+    ],
+    "comp": [
+      [
+        "Filterra (Contech)",
+        "High-TP bioretention benchmark; holds the 65% class we cannot yet reach."
+      ],
+      [
+        "HDS peers",
+        "20% TP class — parity with Aqua-Swirl."
+      ]
+    ],
+    "opps": []
+  },
+  "MD": {
+    "name": "Maryland",
+    "note": "MDE limits Aqua-Ponic to redevelopment until the GULD record matures; Montgomery County runs its own letters with a 2027 expiry.",
+    "rows": [
+      [
+        "Maryland MDE",
+        "Aqua-Ponic",
+        "Limited to redevelopment",
+        "11 Jul 2022 · none",
+        "conditions",
+        "MDE letter",
+        "",
+        "Category expansion once GULD matures"
+      ],
+      [
+        "Montgomery County DPS",
+        "Aqua-Swirl · Aqua-Filter",
+        "Approval letters",
+        "26 Sep 2022 · exp 27 Dec 2027",
+        "approved",
+        "County approval letters",
+        "",
+        "Renewal prep on the compliance calendar"
+      ]
+    ],
+    "comp": [
+      [
+        "Contech · Hydro International",
+        "Broad MDE practice approvals — category breadth is their edge."
+      ]
+    ],
+    "opps": [
+      "mde",
+      "montg"
+    ]
+  },
+  "MI": {
+    "name": "Michigan",
+    "note": "The MDOT letter is 20 years old — verify against live practice before anyone cites it. Wayne County record includes a sizing chart.",
+    "rows": [
+      [
+        "Michigan DOT",
+        "Aqua-Swirl",
+        "Approval letter",
+        "06 Jan 2006 · —",
+        "research",
+        "MDOT letter (2006)",
+        "",
+        "Refresh / re-verify — 20 years old"
+      ],
+      [
+        "Wayne County",
+        "Aqua-Swirl",
+        "Approval letter with sizing chart",
+        "20 Jul 2018 · —",
+        "approved",
+        "County letter + sizing chart",
+        "",
+        "—"
+      ]
+    ],
+    "comp": [
+      [
+        "ADS · Contech",
+        "81 MI specs FY YTD industry-wide — active market worth re-entering cleanly."
+      ]
+    ],
+    "opps": [
+      "mi"
+    ]
+  },
+  "WI": {
+    "name": "Wisconsin",
+    "note": "The DSPS approval lapsed 26 Sep 2024. Renewal is a $125 fee plus forms — the single cheapest win on the board.",
+    "rows": [
+      [
+        "Wisconsin DSPS",
+        "Aqua-Swirl",
+        "Stormwater treatment device approval",
+        "26 Sep 2019 · EXPIRED 26 Sep 2024",
+        "expired",
+        "DSPS approval letter",
+        "",
+        "Renew — $125 fee + form"
+      ]
+    ],
+    "comp": [
+      [
+        "Contech · Hydro International",
+        "Hold current DSPS approvals; WI DNR TS-1010 governs sizing credit."
+      ]
+    ],
+    "opps": [
+      "wi"
+    ]
+  },
+  "CA": {
+    "name": "California",
+    "note": "The trash full-capture certification is the asset here; the list is crowded but the market is the largest spec pool in the country (346 FY YTD).",
+    "rows": [
+      [
+        "State Water Board",
+        "Aqua-Swirl",
+        "Trash full-capture (screen) — high flow",
+        "upd. Nov 2020 · none",
+        "approved",
+        "SWRCB full-capture list · vector control verified 03 Dec 2020",
+        "",
+        "—"
+      ],
+      [
+        "Lake Tahoe RPA",
+        "Aqua-Swirl · Aqua-Filter",
+        "BMP materials resource list",
+        "rev Oct 2016 · none",
+        "approved",
+        "RPA list",
+        "",
+        "—"
+      ]
+    ],
+    "comp": [
+      [
+        "CDS (Contech) et al.",
+        "Crowded full-capture roster — differentiate on capacity and maintenance interval."
+      ]
+    ],
+    "opps": []
+  },
+  "FL": {
+    "name": "Florida",
+    "note": "The 2019 nutrient-reduction acceptances were RESCINDED; re-approval is in progress. Pensacola reviews case-by-case meanwhile.",
+    "rows": [
+      [
+        "Florida DEP",
+        "Aqua-Swirl · Aqua-Filter",
+        "Nutrient reduction acceptance — rescinded",
+        "Apr 2019 · rescinded",
+        "denied",
+        "Acceptance letters (rescinded) — retained",
+        "",
+        "Re-approval application in progress"
+      ],
+      [
+        "City of Pensacola",
+        "Aqua-Swirl",
+        "Case-by-case",
+        "submitted Jan 2016 · —",
+        "pathway",
+        "Application record",
+        "",
+        "—"
+      ]
+    ],
+    "comp": [
+      [
+        "Contech · Oldcastle",
+        "Active FDEP acceptances — the rescission gap is costing spec share now."
+      ]
+    ],
+    "opps": [
+      "fldep"
+    ]
+  },
+  "CT": {
+    "name": "Connecticut",
+    "note": "CTDOT qualified-manufacturer listing covers both AS and the Xcelerator line.",
+    "rows": [
+      [
+        "Connecticut DOT",
+        "Aqua-Swirl · Xcelerator",
+        "Qualified HDS manufacturers",
+        "Dec 2021 · none",
+        "approved",
+        "CTDOT qualified list",
+        "",
+        "Swap XC naming to XP"
+      ]
+    ],
+    "comp": [
+      [
+        "Contech · Hydro International",
+        "Same qualified list — parity."
+      ]
+    ],
+    "opps": [
+      "xcxp"
+    ]
+  },
+  "AR": {
+    "name": "Arkansas",
+    "note": "Fayetteville letter stands; the rest of the state reviews case-by-case.",
+    "rows": [
+      [
+        "City of Fayetteville",
+        "Aqua-Swirl",
+        "Approval letter — 80% TSS",
+        "22 May 2017 · none",
+        "approved",
+        "City approval letter",
+        "",
+        "—"
+      ]
+    ],
+    "comp": [
+      [
+        "—",
+        "No structured competitor list maintained for AR."
+      ]
+    ],
+    "opps": []
+  },
+  "MO": {
+    "name": "Missouri",
+    "note": "St. Louis MSD: the AS RUL was removed when the legacy NJDEP cert expired — the XP crosswalk restores the family position.",
+    "rows": [
+      [
+        "St. Louis MSD",
+        "Xcelerator",
+        "Redevelopment Use Level (RUL) letter",
+        "07 Feb 2023 · none",
+        "approved",
+        "MSD RUL letter",
+        "",
+        "XC → XP crosswalk"
+      ],
+      [
+        "St. Louis MSD",
+        "Aqua-Filter",
+        "General Use Level (GUL) letter",
+        "26 Mar 2015 · none",
+        "approved",
+        "MSD GUL letter",
+        "",
+        "—"
+      ]
+    ],
+    "comp": [
+      [
+        "Contech",
+        "Holds both GUL and RUL classes at MSD."
+      ]
+    ],
+    "opps": [
+      "xcxp"
+    ]
+  },
+  "RI": {
+    "name": "Rhode Island",
+    "note": "RI DEM certification runs through Feb 2029 — maintain on the calendar.",
+    "rows": [
+      [
+        "RI DEM",
+        "Aqua-Swirl",
+        "Certification",
+        "through 15 Feb 2029",
+        "approved",
+        "DEM certification",
+        "",
+        "Calendar: renewal 2028"
+      ]
+    ],
+    "comp": [
+      [
+        "—",
+        "Small market; NJDEP reciprocity arguments carry weight."
+      ]
+    ],
+    "opps": []
+  },
+  "NC": {
+    "name": "North Carolina",
+    "note": "NCDOT provisional-use letters are rescinded — MTD approvals are case-by-case. The NEST cohort is the future pathway.",
+    "rows": [
+      [
+        "NCDOT",
+        "Aqua-Swirl",
+        "Provisional use — rescinded; case-by-case",
+        "08 Jul 2010 · rescinded",
+        "research",
+        "Historical letter — retained",
+        "",
+        "NEST cohort entry decision"
+      ]
+    ],
+    "comp": [
+      [
+        "Contech · ADS",
+        "Also waiting on NEST-era clarity; nobody holds a clean statewide listing."
+      ]
+    ],
+    "opps": [
+      "nest"
+    ]
+  },
+  "MA": {
+    "name": "Massachusetts",
+    "note": "MASTEP ratings (AS Rating 2, 2012; AF Rating 2, 2013) are historical — the program is inactive. Reviews cite NJDEP evidence.",
+    "rows": [
+      [
+        "MASTEP (inactive)",
+        "Aqua-Swirl · Aqua-Filter",
+        "Rating 2 — historical evidence",
+        "2012 / 2013 · program inactive",
+        "pending",
+        "MASTEP reports — retained",
+        "",
+        "Cite NJDEP certs in current reviews"
+      ]
+    ],
+    "comp": [
+      [
+        "Contech",
+        "Same situation — MASTEP history plus NJDEP citations."
+      ]
+    ],
+    "opps": []
+  },
+  "GA": {
+    "name": "Georgia",
+    "note": "Metro water district concurrence at 80% TSS opens the Atlanta metro. Next push: city-by-city Blue Book entries (Alpharetta first, per Skip Short) using WA Ecology data — John + Skip pursuing.",
+    "rows": [
+      [
+        "Metro North GA Water Planning District",
+        "Aqua-Swirl",
+        "Concurrence w/ PCSTAP — 80% TSS",
+        "18 Mar 2019 · none",
+        "approved",
+        "District concurrence",
+        "",
+        "—"
+      ]
+    ],
+    "comp": [
+      [
+        "ADS · Contech",
+        "76 GA specs FY YTD industry-wide; growth market for HDS."
+      ]
+    ],
+    "opps": []
+  },
+  "MN": {
+    "name": "Minnesota",
+    "note": "PCA credit flows from the WA GULD basis — 208 specs FY YTD makes MN a top-5 spec state.",
+    "rows": [
+      [
+        "Minnesota PCA",
+        "Aqua-Filter",
+        "Stormwater manual credit via WA GULD basis",
+        "per manual cycle",
+        "approved",
+        "PCA stormwater manual",
+        "",
+        "Add Aqua-Ponic once GULD record matures"
+      ]
+    ],
+    "comp": [
+      [
+        "Bolton & Menk (specifier)",
+        "38 specs FY YTD — key-account target, not a competitor."
+      ],
+      [
+        "Contech · ADS",
+        "Hold manual credits in the same classes."
+      ]
+    ],
+    "opps": []
+  },
+  "VT": {
+    "name": "Vermont",
+    "note": "WON — both products listed on the DEC Alternative Practices page as of 29 Jul 2026 (confirmed by Terry Purcell). Final approval remains project-specific via operational permits until VSMM rulemaking.",
+    "rows": [
+      [
+        "Vermont DEC",
+        "Aqua-Filter",
+        "Alt-STP — stand-alone Tier 2 practice (TP + TSS)",
+        "21 May 2026 · listed 29 Jul 2026",
+        "approved",
+        "Preliminary approval letter (PDF)",
+        "uploads/VT DEC Preliminary Approval Letter - AquaShield Aqua-Filter.pdf",
+        "Perlite-only media · offline · no bypass"
+      ],
+      [
+        "Vermont DEC",
+        "Aqua-Swirl XCelerator",
+        "Alt-STP — pretreatment, ≥50% TSS",
+        "29 May 2026 · listed 29 Jul 2026",
+        "approved",
+        "Preliminary approval letter (PDF)",
+        "uploads/VT DEC Preliminary Approval Letter - AquaShield Aqua-Swirl XCelerator.pdf",
+        "Size per Table 1 sizing chart"
+      ]
+    ],
+    "comp": [
+      [
+        "Contech Jellyfish",
+        "Holds treatment-tier standing."
+      ]
+    ],
+    "opps": [
+      "vt"
+    ]
+  },
+  "DC": {
+    "name": "District of Columbia",
+    "note": "DOEE Appendix S accepts NJDEP-certified devices — filing-ready on the current certs.",
+    "rows": [
+      [
+        "DC DOEE",
+        "Aqua-Filter · XP · Aqua-Ponic",
+        "Appendix S — filing ready on NJDEP certs",
+        "— · —",
+        "reciprocity",
+        "NJDEP certification letters",
+        "https://dep.nj.gov/stormwater/stormwater-manufactured-treatment-devices/",
+        "File Appendix S package"
+      ]
+    ],
+    "comp": [
+      [
+        "Contech · Hydro International",
+        "Already through Appendix S — we are filing behind them."
+      ]
+    ],
+    "opps": [
+      "dcdoee"
+    ]
+  },
+  "PA": {
+    "name": "Pennsylvania",
+    "note": "Philadelphia PWD recognizes NJDEP certifications; the rest of the state reviews by county.",
+    "rows": [
+      [
+        "Philadelphia PWD",
+        "Aqua-Filter · XP",
+        "Recognized via NJDEP certification",
+        "— · —",
+        "pathway",
+        "NJDEP certification letters",
+        "https://dep.nj.gov/stormwater/stormwater-manufactured-treatment-devices/",
+        "—"
+      ]
+    ],
+    "comp": [
+      [
+        "Contech",
+        "Same NJDEP-recognition route."
+      ]
+    ],
+    "opps": []
+  },
+  "OR": {
+    "name": "Oregon",
+    "note": "ODOT submission (May 2026) missed the July QPL cycle — chase in flight. Clean Water Services (Tualatin) requires 65% TP we cannot yet claim.",
+    "rows": [
+      [
+        "Oregon DOT",
+        "AS · AF · AP",
+        "QPL application — submitted",
+        "May 2026 · absent from Jul QPL",
+        "pending",
+        "Submission record",
+        "",
+        "Chase — due 31 Jul"
+      ],
+      [
+        "Clean Water Services (Tualatin)",
+        "Aqua-Filter",
+        "65% TP requirement — unmet",
+        "— · —",
+        "research",
+        "CWS program requirements",
+        "",
+        "Waits on TP media program"
+      ]
+    ],
+    "comp": [
+      [
+        "Contech Filterra",
+        "Holds CWS 65% standing — the benchmark for the TP program."
+      ]
+    ],
+    "opps": [
+      "ordot"
+    ]
+  },
+  "HI": {
+    "name": "Hawaii",
+    "note": "Honolulu and HDOT reviews reference mainland verifications case-by-case.",
+    "rows": [
+      [
+        "Honolulu / HDOT",
+        "Aqua-Swirl",
+        "Case-by-case, mainland evidence cited",
+        "— · —",
+        "pathway",
+        "Correspondence archive",
+        "",
+        "—"
+      ]
+    ],
+    "comp": [
+      [
+        "—",
+        "No structured list maintained."
+      ]
+    ],
+    "opps": []
+  },
+  "NH": {
+    "name": "New Hampshire",
+    "note": "No active record — reviews cite NJDEP evidence.",
+    "rows": [
+      [
+        "NHDES",
+        "All families",
+        "No active listing",
+        "— · —",
+        "research",
+        "—",
+        "",
+        "Market scan"
+      ]
+    ],
+    "comp": [
+      [
+        "—",
+        "—"
+      ]
+    ],
+    "opps": []
+  },
+  "SC": {
+    "name": "South Carolina",
+    "note": "No active record — NEST-adjacent market.",
+    "rows": [
+      [
+        "SCDOT / DHEC",
+        "All families",
+        "No active listing",
+        "— · —",
+        "research",
+        "—",
+        "",
+        "Watch NEST cohort"
+      ]
+    ],
+    "comp": [
+      [
+        "—",
+        "—"
+      ]
+    ],
+    "opps": [
+      "nest"
+    ]
+  },
+  "CO": {
+    "name": "Colorado",
+    "note": "Case-by-case MS4 reviews; no statewide list.",
+    "rows": [
+      [
+        "CO MS4s",
+        "Aqua-Swirl",
+        "Case-by-case",
+        "— · —",
+        "pathway",
+        "—",
+        "",
+        "—"
+      ]
+    ],
+    "comp": [
+      [
+        "—",
+        "—"
+      ]
+    ],
+    "opps": []
+  }
+}

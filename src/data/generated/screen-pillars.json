@@ -1,0 +1,13 @@
+{
+  "market": "reg",
+  "registries": "reg",
+  "opps": "reg",
+  "initiative": "reg",
+  "decisions": "reg",
+  "wizard": "reg",
+  "result": "reg",
+  "answers": "reg",
+  "lab": "lab",
+  "prog": "lab",
+  "products": "lab"
+}

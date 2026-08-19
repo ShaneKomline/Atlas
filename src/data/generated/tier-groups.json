@@ -1,0 +1,347 @@
+[
+  {
+    "label": "Tier 1 · Low-hanging fruit",
+    "desc": "Administrative only — forms, letters, fees. Weeks, not months.",
+    "bg": "#E7F3ED",
+    "fg": "#0F7B4F",
+    "count": "5 opportunities",
+    "cards": [
+      {
+        "title": "Ohio DOT — SS 995 QPL reinstatement",
+        "sub": "Ohio DOT · Aqua-Swirl PCS (Jensen mfr of record)",
+        "next": "Jensen manufacturer-of-record letter — C. Loading signature",
+        "owner": "S. Decker",
+        "due": "15 Aug 2026",
+        "value": "$3.4M",
+        "status": "Expired / Removed",
+        "sbg": "#FDECE4",
+        "sfg": "#C2410C",
+        "onClick": {
+          "nav": "initiative",
+          "ini": "odot"
+        }
+      },
+      {
+        "title": "Wisconsin DSPS renewal",
+        "sub": "WI DSPS · Aqua-Swirl",
+        "next": "Renewal form + $125 fee",
+        "owner": "S. Decker",
+        "due": "08 Aug 2026",
+        "value": "$380K",
+        "status": "Expired / Removed",
+        "sbg": "#FDECE4",
+        "sfg": "#C2410C",
+        "onClick": {
+          "nav": "initiative",
+          "ini": "wi"
+        }
+      },
+      {
+        "title": "DC DOEE Appendix S filings",
+        "sub": "DC DOEE · AF, XP, AP on NJDEP certs",
+        "next": "File Appendix S package — documents ready",
+        "owner": "S. Decker",
+        "due": "05 Aug 2026",
+        "value": "$450K",
+        "status": "Reciprocity Candidate",
+        "sbg": "#F1EBFB",
+        "sfg": "#6D28D9",
+        "onClick": {
+          "nav": "initiative",
+          "ini": "dcdoee"
+        }
+      },
+      {
+        "title": "XC → XP crosswalk refresh",
+        "sub": "Indianapolis · St. Louis MSD · CTDOT · Nashville · Louisville",
+        "next": "Submit naming crosswalk citing XP cert (26 Sep 2025)",
+        "owner": "S. Decker",
+        "due": "22 Aug 2026",
+        "value": "Protects 15% of pipeline",
+        "status": "Approved w/ Conditions",
+        "sbg": "#FDF1DF",
+        "sfg": "#B45309",
+        "onClick": {
+          "nav": "initiative",
+          "ini": "xcxp"
+        }
+      },
+      {
+        "title": "Montgomery County renewal prep",
+        "sub": "Montgomery County DPS · AS + AF",
+        "next": "Calendar + refresh letters ahead of 27 Dec 2027 expiry",
+        "owner": "Zac Cavitt",
+        "due": "Q4 2026",
+        "value": "Defends MD position",
+        "status": "Approved / Listed",
+        "sbg": "#E7F3ED",
+        "sfg": "#0F7B4F",
+        "onClick": {
+          "nav": "initiative",
+          "ini": "montg"
+        }
+      }
+    ]
+  },
+  {
+    "label": "Tier 2 · Agency engagement",
+    "desc": "Package assembly and follow-through with existing evidence. No new data.",
+    "bg": "#E8F1F9",
+    "fg": "#1F6FB2",
+    "count": "5 opportunities",
+    "cards": [
+      {
+        "title": "TCEQ Edwards Aquifer confirmation (MC-21)",
+        "sub": "TCEQ · Aqua-Filter",
+        "next": "Follow up with agency contact — confirmation package sent 22 Jul",
+        "owner": "S. Decker",
+        "due": "29 Jul 2026",
+        "value": "29 open quotes",
+        "status": "Research / Disputed",
+        "sbg": "#E5F3F5",
+        "sfg": "#0E7490",
+        "onClick": {
+          "nav": "initiative",
+          "ini": "tceq"
+        }
+      },
+      {
+        "title": "Oregon DOT submission chase",
+        "sub": "Oregon DOT · AS, AF, AP",
+        "next": "Status call — absent from July QPL publication",
+        "owner": "S. Decker",
+        "due": "31 Jul 2026",
+        "value": "$520K",
+        "status": "Pending / Submitted",
+        "sbg": "#EEF1F5",
+        "sfg": "#475569",
+        "onClick": {
+          "nav": "initiative",
+          "ini": "ordot"
+        }
+      },
+      {
+        "title": "NYSDOT List 738-01 application",
+        "sub": "NYSDOT · Aqua-Swirl Concentrator",
+        "next": "Confirm review queue position after claim correction",
+        "owner": "S. Decker",
+        "due": "08 Aug 2026",
+        "value": "$780K",
+        "status": "Pending / Submitted",
+        "sbg": "#EEF1F5",
+        "sfg": "#475569",
+        "onClick": {
+          "nav": "initiative",
+          "ini": "nysdot"
+        }
+      },
+      {
+        "title": "Houston approval — formalize",
+        "sub": "City of Houston · Aqua-Swirl",
+        "next": "Request signed letter to replace 2018 email approval",
+        "owner": "Zac Cavitt",
+        "due": "15 Aug 2026",
+        "value": "Defends TX metro",
+        "status": "Approved w/ Conditions",
+        "sbg": "#FDF1DF",
+        "sfg": "#B45309",
+        "onClick": {
+          "nav": "initiative",
+          "ini": "houston"
+        }
+      },
+      {
+        "title": "Michigan DOT record refresh",
+        "sub": "MDOT · Aqua-Swirl",
+        "next": "Verify 2006 letter against current MDOT practice",
+        "owner": "Unassigned",
+        "due": "Sep 2026",
+        "value": "$300K",
+        "status": "Research / Disputed",
+        "sbg": "#E5F3F5",
+        "sfg": "#0E7490",
+        "onClick": {
+          "nav": "initiative",
+          "ini": "mi"
+        }
+      }
+    ]
+  },
+  {
+    "label": "Tier 3 · Data package needed",
+    "desc": "Existing or in-flight data must be assembled, reformatted or supplemented.",
+    "bg": "#FDF1DF",
+    "fg": "#B45309",
+    "count": "4 opportunities",
+    "cards": [
+      {
+        "title": "Florida DEP re-approval",
+        "sub": "FDEP · Aqua-Swirl + Aqua-Filter",
+        "next": "Assemble re-application with current verification data",
+        "owner": "S. Decker",
+        "due": "Oct 2026",
+        "value": "$900K",
+        "status": "Rescinded / Unsupported",
+        "sbg": "#FBE9E9",
+        "sfg": "#B91C1C",
+        "onClick": {
+          "nav": "initiative",
+          "ini": "fldep"
+        }
+      },
+      {
+        "title": "MDE category expansion — Aqua-Ponic",
+        "sub": "Maryland MDE · Aqua-Ponic",
+        "next": "Package the matured GULD record for MDE review",
+        "owner": "S. Decker",
+        "due": "Q4 2026",
+        "value": "$700K",
+        "status": "Approved w/ Conditions",
+        "sbg": "#FDF1DF",
+        "sfg": "#B45309",
+        "onClick": {
+          "nav": "initiative",
+          "ini": "mde"
+        }
+      },
+      {
+        "title": "AF higher-MTFR data package",
+        "sub": "WA Ecology · Aqua-Filter",
+        "next": "Assemble TAPE data package when in-flight testing completes",
+        "owner": "Stuart",
+        "due": "Q1 2027",
+        "value": "Bigger units per site",
+        "status": "Approved w/ Conditions",
+        "sbg": "#FDF1DF",
+        "sfg": "#B45309",
+        "onClick": {
+          "nav": "initiative",
+          "ini": "wamtfr"
+        }
+      },
+      {
+        "title": "Vermont Alt-STP listing — WON 29 Jul",
+        "sub": "VT DEC · Aqua-Filter (Tier 2) + XCelerator (pretreat)",
+        "next": "Media data package to move from project-specific to tier listing",
+        "owner": "S. Decker",
+        "due": "Nov 2026",
+        "value": "$320K",
+        "status": "Approved / Listed",
+        "sbg": "#E7F3ED",
+        "sfg": "#0F7B4F",
+        "onClick": {
+          "nav": "initiative",
+          "ini": "vt"
+        }
+      }
+    ]
+  },
+  {
+    "label": "Tier 4 · Lab testing required",
+    "desc": "New bench or protocol lab work before submission.",
+    "bg": "#FDECE4",
+    "fg": "#C2410C",
+    "count": "3 opportunities",
+    "cards": [
+      {
+        "title": "NJDEP recertification — AP redesign",
+        "sub": "NJDEP · Aqua-Ponic (no wicks, >9 gpm/ft²)",
+        "next": "Jensen fabricating lab-test unit; walnut-shell column SOP",
+        "owner": "Stuart",
+        "due": "Gate 2 · complete 17 Jul 26 → cert path",
+        "value": "$1.0M opportunity cost",
+        "status": "Pending / Submitted",
+        "sbg": "#EEF1F5",
+        "sfg": "#475569",
+        "onClick": {
+          "nav": "initiative",
+          "ini": "njap"
+        }
+      },
+      {
+        "title": "NJDEP certification — Aqua-Filter redesign",
+        "sub": "NJDEP · online configuration",
+        "next": "Prototype testing toward filter-protocol run",
+        "owner": "Eric Rominger",
+        "due": "Mar 2027",
+        "value": "$250K",
+        "status": "Pending / Submitted",
+        "sbg": "#EEF1F5",
+        "sfg": "#475569",
+        "onClick": {
+          "nav": "initiative",
+          "ini": "afre"
+        }
+      },
+      {
+        "title": "ETV verification — Canada (Soleno JV)",
+        "sub": "ETV Canada · 50/50 with Soleno, Quebec",
+        "next": "Go/no-go on depth + expected performance at Gate 2",
+        "owner": "Eric Rominger",
+        "due": "01 Oct 2026",
+        "value": "$300K",
+        "status": "Pending / Submitted",
+        "sbg": "#EEF1F5",
+        "sfg": "#475569",
+        "onClick": {
+          "nav": "initiative",
+          "ini": "etv"
+        }
+      }
+    ]
+  },
+  {
+    "label": "Tier 5 · Field program · multi-year",
+    "desc": "Field verification or monitoring campaigns. Budget and seasons.",
+    "bg": "#FBE9E9",
+    "fg": "#B91C1C",
+    "count": "3 opportunities",
+    "cards": [
+      {
+        "title": "WA GULD Basic + Phosphorus — Next Gen AP",
+        "sub": "WA Ecology TAPE · Aqua-Ponic next gen",
+        "next": "Bellingham site sampling; certify by 31 Dec 2026",
+        "owner": "Stuart",
+        "due": "Field season 2026",
+        "value": "$0.8–1.2M / yr",
+        "status": "Pending / Submitted",
+        "sbg": "#EEF1F5",
+        "sfg": "#475569",
+        "onClick": {
+          "nav": "initiative",
+          "ini": "waphos"
+        }
+      },
+      {
+        "title": "WADOE O&M field testing — AF + AP",
+        "sub": "WA Ecology · GULD maintenance obligations",
+        "next": "REOPEN: find new AF host site — prior host denied access (9 Jun)",
+        "owner": "Eric Rominger",
+        "due": "AF by 12/1/27 · AP by 1/1/28",
+        "value": "Defends both GULDs",
+        "status": "At Risk",
+        "sbg": "#FDECE4",
+        "sfg": "#C2410C",
+        "onClick": {
+          "nav": "initiative",
+          "ini": "omtest"
+        }
+      },
+      {
+        "title": "North Carolina NEST cohort entry",
+        "sub": "NC DEQ · next-gen HDS",
+        "next": "Entry decision — needs two monitored sites + 15 months",
+        "owner": "S. Decker",
+        "due": "Decision 15 Sep 2026",
+        "value": "$1.6M",
+        "status": "Research / Disputed",
+        "sbg": "#E5F3F5",
+        "sfg": "#0E7490",
+        "onClick": {
+          "nav": "initiative",
+          "ini": "nest"
+        }
+      }
+    ]
+  }
+]

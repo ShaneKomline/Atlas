@@ -1,0 +1,63 @@
+{
+  "title": "Qualification Memo — P-2416",
+  "sub": "Generated 24 Jul 2026 · draft · requires reviewer signature before release",
+  "width": "820px",
+  "blocks": [
+    {
+      "h": "AQUASHIELD ATLAS — INTERNAL QUALIFICATION MEMO",
+      "tt": "uppercase",
+      "p": "Project: SH 121 Frontage Road Drainage Improvements (P-2416 — fictional demo)\nReviewing authority: TxDOT district\nPrepared by: Atlas screening · inputs confirmed by Shane Decker\nStatus: DRAFT — preliminary internal recommendation"
+    },
+    {
+      "h": "1. Recommended path",
+      "p": "Offer Aqua-Swirl AS-8 (online) as an approved equal, subject to written district concurrence, presenting the WA Ecology Pretreatment GULD with supplemental data against the 80% spec. Exclude outfall trash capture from scope unless a screening component is added under separate review."
+    },
+    {
+      "h": "2. Regulatory basis",
+      "p": "TCEQ maintains no statewide HDS list; district acceptance governs. The WA Pretreatment GULD (Aqua-Swirl) is the controlling performance evidence and carries no automatic Texas reciprocity. Harris/Houston acceptance does not bind this district."
+    },
+    {
+      "h": "3. Preliminary sizing (illustrative)",
+      "p": "WQF 4.1 cfs (Rational Method). AS-8 ≈ 4.8 cfs from the certified table, quoted in cfs. Margin 0.7 cfs. Head 1.45 ft excludes the filter line. Not an engineering calculation."
+    },
+    {
+      "h": "4. Alternatives considered",
+      "p": "Xcelerator XP — certification is 50% TSS with no Texas precedent; adds naming risk.\nAqua-Filter — head 1.45 ft below 2.1 ft minimum; TX record disputed (MC-21).\nAqua-Ponic — no Texas record; footprint exceeds the site limit."
+    },
+    {
+      "h": "5. Open questions",
+      "p": "District acceptance of 50% designation + supplemental data vs the 80% spec? Trash exclusion? 0.7 cfs margin acceptable to the EOR?"
+    },
+    {
+      "h": "6. Governing sources",
+      "p": "WA Pretreatment GULD (verified 23 Jul 2026) · district correspondence (14 Jul 2026) · controlled register (2026-07-24) · rule TX-WQF-2.3."
+    },
+    {
+      "h": "7. Required reviewers",
+      "p": "Engineering — sizing basis and configuration.\nShane Decker — Regulatory (concurrence strategy and claim scope)."
+    },
+    {
+      "h": "Guardrail",
+      "p": "Preliminary internal recommendation produced with AI-assisted extraction. Not an approval, certification or engineering determination; not for external release until both reviewers sign."
+    }
+  ],
+  "actions": [
+    {
+      "label": "Close",
+      "onClick": {
+        "set": {
+          "modal": null
+        }
+      }
+    },
+    {
+      "label": "Download PDF",
+      "kind": "primary",
+      "onClick": {
+        "set": {
+          "modal": null
+        }
+      }
+    }
+  ]
+}

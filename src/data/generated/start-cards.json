@@ -1,0 +1,27 @@
+[
+  {
+    "icon": "▤",
+    "title": "Screen a project",
+    "sub": "Intake → five conclusions in minutes",
+    "onClick": {
+      "nav": "wizard",
+      "step": 1
+    }
+  },
+  {
+    "icon": "◎",
+    "title": "Open the opportunity board",
+    "sub": "20 graded approval opportunities",
+    "onClick": {
+      "nav": "opps"
+    }
+  },
+  {
+    "icon": "⚗",
+    "title": "See the R&D pipeline",
+    "sub": "11 active stage-gated programs",
+    "onClick": {
+      "nav": "lab"
+    }
+  }
+]

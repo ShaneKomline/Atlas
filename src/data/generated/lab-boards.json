@@ -1,0 +1,494 @@
+{
+  "existing": {
+    "tabs": [
+      {
+        "label": "Existing products",
+        "count": "· 5",
+        "onClick": {
+          "set": {
+            "labTab": "existing"
+          }
+        },
+        "bd": "#0E7490",
+        "bg": "#0E7490",
+        "fg": "#FFFFFF"
+      },
+      {
+        "label": "New development",
+        "count": "· 7",
+        "onClick": {
+          "set": {
+            "labTab": "newdev"
+          }
+        },
+        "bd": "#D8E0E8",
+        "bg": "#FFFFFF",
+        "fg": "#334155"
+      }
+    ],
+    "cards": [
+      {
+        "name": "NJDEP Test Sediment",
+        "pain": "Lacked a standardized sediment — repeatability risk for every NJDEP test.",
+        "badge": "Complete",
+        "sbg": "#E7F3ED",
+        "sfg": "#0F7B4F",
+        "chips": [
+          {
+            "bg": "#0F7B4F",
+            "label": "Gate 0"
+          },
+          {
+            "bg": "#2FB3C4",
+            "label": "Gate 1"
+          },
+          {
+            "bg": "#1F6FB2",
+            "label": "Gate 2"
+          },
+          {
+            "bg": "#6D28D9",
+            "label": "Gate 3"
+          },
+          {
+            "bg": "#B45309",
+            "label": "Gate 4"
+          }
+        ],
+        "stage": "4 · Commercialize",
+        "owner": "Stuart (lab)",
+        "value": "Enables NJDEP testing",
+        "onClick": {
+          "nav": "prog",
+          "prog": "sediment"
+        }
+      },
+      {
+        "name": "XP Internals Cost-Down",
+        "pain": "XP is too expensive to build despite holding certification.",
+        "badge": "Closed",
+        "sbg": "#EEF1F5",
+        "sfg": "#475569",
+        "chips": [
+          {
+            "bg": "#0F7B4F",
+            "label": "Gate 0"
+          },
+          {
+            "bg": "#2FB3C4",
+            "label": "Gate 1"
+          },
+          {
+            "bg": "#1F6FB2",
+            "label": "Gate 2"
+          },
+          {
+            "bg": "#6D28D9",
+            "label": "Gate 3"
+          },
+          {
+            "bg": "#B45309",
+            "label": "Gate 4"
+          }
+        ],
+        "stage": "4 · Commercialize",
+        "owner": "Design",
+        "value": "$200K",
+        "onClick": {
+          "nav": "prog",
+          "prog": "xpint"
+        }
+      },
+      {
+        "name": "Aqua-Swirl Multi-Inlet",
+        "pain": "Original AS baffle restrictions block multiple inlets.",
+        "badge": "Complete",
+        "sbg": "#E7F3ED",
+        "sfg": "#0F7B4F",
+        "chips": [
+          {
+            "bg": "#0F7B4F",
+            "label": "Gate 0"
+          },
+          {
+            "bg": "#2FB3C4",
+            "label": "Gate 1"
+          },
+          {
+            "bg": "#1F6FB2",
+            "label": "Gate 2"
+          },
+          {
+            "bg": "#6D28D9",
+            "label": "Gate 3"
+          },
+          {
+            "bg": "#B45309",
+            "label": "Gate 4"
+          }
+        ],
+        "stage": "4 · Commercialize",
+        "owner": "Design",
+        "value": "$250K",
+        "onClick": {
+          "nav": "prog",
+          "prog": "multiinlet"
+        }
+      },
+      {
+        "name": "AF O&M Field Testing",
+        "pain": "WADOE requires 2-yr maintenance field testing to maintain the AF GULD.",
+        "badge": "At Risk",
+        "sbg": "#FDECE4",
+        "sfg": "#C2410C",
+        "chips": [
+          {
+            "bg": "#0F7B4F",
+            "label": "Gate 0"
+          },
+          {
+            "bg": "#2FB3C4",
+            "label": "Gate 1"
+          },
+          {
+            "bg": "#1F6FB2",
+            "label": "Gate 2"
+          },
+          {
+            "bg": "#E2E8F0",
+            "label": "Gate 3"
+          },
+          {
+            "bg": "#E2E8F0",
+            "label": "Gate 4"
+          }
+        ],
+        "stage": "2 · Prototype",
+        "owner": "Eric Rominger",
+        "value": "Required to keep GULD",
+        "onClick": {
+          "nav": "prog",
+          "prog": "afom"
+        }
+      },
+      {
+        "name": "AP O&M Field Testing",
+        "pain": "WADOE requires 2-yr maintenance field testing to maintain the AP GULD.",
+        "badge": "Paused",
+        "sbg": "#EEF1F5",
+        "sfg": "#475569",
+        "chips": [
+          {
+            "bg": "#0F7B4F",
+            "label": "Gate 0"
+          },
+          {
+            "bg": "#2FB3C4",
+            "label": "Gate 1"
+          },
+          {
+            "bg": "#E2E8F0",
+            "label": "Gate 2"
+          },
+          {
+            "bg": "#E2E8F0",
+            "label": "Gate 3"
+          },
+          {
+            "bg": "#E2E8F0",
+            "label": "Gate 4"
+          }
+        ],
+        "stage": "1 · Concept",
+        "owner": "Eric Rominger",
+        "value": "Required to keep GULD",
+        "onClick": {
+          "nav": "prog",
+          "prog": "apom"
+        }
+      }
+    ]
+  },
+  "newdev": {
+    "tabs": [
+      {
+        "label": "Existing products",
+        "count": "· 5",
+        "onClick": {
+          "set": {
+            "labTab": "existing"
+          }
+        },
+        "bd": "#D8E0E8",
+        "bg": "#FFFFFF",
+        "fg": "#334155"
+      },
+      {
+        "label": "New development",
+        "count": "· 7",
+        "onClick": {
+          "set": {
+            "labTab": "newdev"
+          }
+        },
+        "bd": "#0E7490",
+        "bg": "#0E7490",
+        "fg": "#FFFFFF"
+      }
+    ],
+    "cards": [
+      {
+        "name": "Next Gen Aqua-Ponic",
+        "pain": "The current AP does not meet TP-removal standards across the country.",
+        "badge": "Certify",
+        "sbg": "#E7F3ED",
+        "sfg": "#0F7B4F",
+        "chips": [
+          {
+            "bg": "#0F7B4F",
+            "label": "Gate 0"
+          },
+          {
+            "bg": "#2FB3C4",
+            "label": "Gate 1"
+          },
+          {
+            "bg": "#1F6FB2",
+            "label": "Gate 2"
+          },
+          {
+            "bg": "#6D28D9",
+            "label": "Gate 3"
+          },
+          {
+            "bg": "#E2E8F0",
+            "label": "Gate 4"
+          }
+        ],
+        "stage": "3 · Certify",
+        "owner": "Stuart (lab)",
+        "value": "$0.8–1.2M",
+        "onClick": {
+          "nav": "prog",
+          "prog": "nextap"
+        }
+      },
+      {
+        "name": "Next Gen HDS",
+        "pain": "Current design runs ~40 gpm/ft² and needs higher throughput with lower internals cost.",
+        "badge": "Prototype",
+        "sbg": "#EEF1F5",
+        "sfg": "#475569",
+        "chips": [
+          {
+            "bg": "#0F7B4F",
+            "label": "Gate 0"
+          },
+          {
+            "bg": "#2FB3C4",
+            "label": "Gate 1"
+          },
+          {
+            "bg": "#1F6FB2",
+            "label": "Gate 2"
+          },
+          {
+            "bg": "#E2E8F0",
+            "label": "Gate 3"
+          },
+          {
+            "bg": "#E2E8F0",
+            "label": "Gate 4"
+          }
+        ],
+        "stage": "2 · Prototype",
+        "owner": "Reza (design)",
+        "value": "$3.0M",
+        "onClick": {
+          "nav": "prog",
+          "prog": "hds"
+        }
+      },
+      {
+        "name": "TP Media Blends",
+        "pain": "No media today removes total phosphorus effectively for AP or AF.",
+        "badge": "Prototype",
+        "sbg": "#EEF1F5",
+        "sfg": "#475569",
+        "chips": [
+          {
+            "bg": "#0F7B4F",
+            "label": "Gate 0"
+          },
+          {
+            "bg": "#2FB3C4",
+            "label": "Gate 1"
+          },
+          {
+            "bg": "#1F6FB2",
+            "label": "Gate 2"
+          },
+          {
+            "bg": "#E2E8F0",
+            "label": "Gate 3"
+          },
+          {
+            "bg": "#E2E8F0",
+            "label": "Gate 4"
+          }
+        ],
+        "stage": "2 · Prototype",
+        "owner": "Eric Rominger",
+        "value": "$3.0M (w/ GULD)",
+        "onClick": {
+          "nav": "prog",
+          "prog": "tpmedia"
+        }
+      },
+      {
+        "name": "Metals Media Blends",
+        "pain": "No media today removes soluble metals effectively.",
+        "badge": "Concept",
+        "sbg": "#EEF1F5",
+        "sfg": "#475569",
+        "chips": [
+          {
+            "bg": "#0F7B4F",
+            "label": "Gate 0"
+          },
+          {
+            "bg": "#2FB3C4",
+            "label": "Gate 1"
+          },
+          {
+            "bg": "#E2E8F0",
+            "label": "Gate 2"
+          },
+          {
+            "bg": "#E2E8F0",
+            "label": "Gate 3"
+          },
+          {
+            "bg": "#E2E8F0",
+            "label": "Gate 4"
+          }
+        ],
+        "stage": "1 · Concept",
+        "owner": "Eric Rominger",
+        "value": "$500K (w/ GULD)",
+        "onClick": {
+          "nav": "prog",
+          "prog": "metals"
+        }
+      },
+      {
+        "name": "NJDEP AP Redesign",
+        "pain": "Eliminate wicks, evaluate mulch-layer options, raise infiltration >9 gpm/ft².",
+        "badge": "Prototype",
+        "sbg": "#EEF1F5",
+        "sfg": "#475569",
+        "chips": [
+          {
+            "bg": "#0F7B4F",
+            "label": "Gate 0"
+          },
+          {
+            "bg": "#2FB3C4",
+            "label": "Gate 1"
+          },
+          {
+            "bg": "#1F6FB2",
+            "label": "Gate 2"
+          },
+          {
+            "bg": "#E2E8F0",
+            "label": "Gate 3"
+          },
+          {
+            "bg": "#E2E8F0",
+            "label": "Gate 4"
+          }
+        ],
+        "stage": "2 · Prototype",
+        "owner": "Stuart (lab)",
+        "value": "$1.0M (oppty cost)",
+        "onClick": {
+          "nav": "prog",
+          "prog": "njap"
+        }
+      },
+      {
+        "name": "Aqua-Filter Redesign",
+        "pain": "AF is not competitive and must be online with improved performance.",
+        "badge": "Prototype",
+        "sbg": "#EEF1F5",
+        "sfg": "#475569",
+        "chips": [
+          {
+            "bg": "#0F7B4F",
+            "label": "Gate 0"
+          },
+          {
+            "bg": "#2FB3C4",
+            "label": "Gate 1"
+          },
+          {
+            "bg": "#1F6FB2",
+            "label": "Gate 2"
+          },
+          {
+            "bg": "#E2E8F0",
+            "label": "Gate 3"
+          },
+          {
+            "bg": "#E2E8F0",
+            "label": "Gate 4"
+          }
+        ],
+        "stage": "2 · Prototype",
+        "owner": "Eric Rominger",
+        "value": "$250K",
+        "onClick": {
+          "nav": "prog",
+          "prog": "afre"
+        }
+      },
+      {
+        "name": "ETV Testing (Soleno JV)",
+        "pain": "No ETV approval for Canadian markets; Soleno seeks a 50/50 test partner in Quebec.",
+        "badge": "Prototype",
+        "sbg": "#EEF1F5",
+        "sfg": "#475569",
+        "chips": [
+          {
+            "bg": "#0F7B4F",
+            "label": "Gate 0"
+          },
+          {
+            "bg": "#2FB3C4",
+            "label": "Gate 1"
+          },
+          {
+            "bg": "#1F6FB2",
+            "label": "Gate 2"
+          },
+          {
+            "bg": "#E2E8F0",
+            "label": "Gate 3"
+          },
+          {
+            "bg": "#E2E8F0",
+            "label": "Gate 4"
+          }
+        ],
+        "stage": "2 · Prototype",
+        "owner": "Eric Rominger",
+        "value": "$300K",
+        "onClick": {
+          "nav": "prog",
+          "prog": "etv"
+        }
+      }
+    ]
+  }
+}

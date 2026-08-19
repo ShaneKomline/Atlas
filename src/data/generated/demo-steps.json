@@ -1,0 +1,114 @@
+[
+  [
+    "command",
+    "all",
+    "The one-sentence pitch",
+    "Our stormwater products can only be sold where a government reviewer has approved them — and every state, county and highway department keeps its own list. Today that knowledge lives in spreadsheets and people’s heads. Atlas puts it in one governed system.",
+    "One trustworthy answer to \"can we sell this here?\" — instead of asking around."
+  ],
+  [
+    "command",
+    "reg",
+    "Two halves of one job",
+    "The toggle you just saw splits the work: REGULATORY = keeping and winning approvals. LAB & R&D = the testing that earns them. Everything in the demo belongs to one of these two.",
+    "Leadership sees both halves — and how lab spending turns into market access."
+  ],
+  [
+    "market",
+    "reg",
+    "The map — read it in 5 seconds",
+    "Color = WHO decides in that state (a state agency, the highway department, or individual counties). Dot = where WE stand: green good, red needs action, purple in review. Hover any state and Atlas explains it. Texas is open below: two local yeses, one disputed record — the truth is never a simple statewide yes/no, and Atlas shows that honestly.",
+    "A new BDM or executive gets the national picture without knowing any regulation."
+  ],
+  [
+    "registries",
+    "reg",
+    "All 38 official lists, watched automatically",
+    "Every agency publishes its approved-products list on its own website — California’s trash-capture tables, New Jersey’s certifications, Ohio DOT’s list, county pages. This directory links to every one, shows whether Komline AND each competitor is on it, and a robot re-checks each page on schedule. When a list changes, it flags a human — it never edits records itself. Every row now carries its approval date, and the newest win is here: Vermont listed both products on 29 Jul.",
+    "Nobody finds out from a lost bid that we quietly fell off a list."
+  ],
+  [
+    "opps",
+    "reg",
+    "The money list, easiest first",
+    "Every approval we could win or fix, graded 1–5 by difficulty with dollars attached. Tier 1 is pure paperwork — the Wisconsin renewal is a $125 fee blocking a whole state. Each card has an owner, a next action and a due date.",
+    "Turns \"regulatory\" from a cost center into a ranked revenue backlog."
+  ],
+  [
+    "initiative",
+    "reg",
+    "One example: Ohio, $3.4M",
+    "Ohio’s highway department removed us from its approved list in 2023 over a paperwork technicality — who counts as the \"manufacturer\". This page is the fix: the plan, the checklist, who signs what, and the $3.4M of stalled projects behind it.",
+    "Big problems become tracked projects with owners — not hallway worries."
+  ],
+  [
+    "wizard",
+    "reg",
+    "Screening a project takes minutes",
+    "A salesperson gets a project lead and needs to know: can we play, with which product, at what size? Three ways in — drop the spec PDF, paste a link (ConstructConnect or an agency page) for AI to read, or import from the ConstructConnect feed directly.",
+    "Answers in minutes without emailing the regulatory team — and no re-typing."
+  ],
+  [
+    "wizard4",
+    "reg",
+    "AI drafts — a person approves",
+    "Everything the AI read from the document lands here as a DRAFT, with its source and a confidence level. A human confirms each value before the analysis runs. AI never has approval authority in Atlas.",
+    "Speed of AI, accountability of a person — auditors and lawyers stay happy."
+  ],
+  [
+    "result",
+    "reg",
+    "Five honest answers, not one vague \"yes\"",
+    "The screening returns five separate conclusions: are we eligible here, does the product fit the job, what size, is it worth it commercially, and what still needs human review. Blending those into one \"approved\" is how companies get burned.",
+    "Sales gets a straight answer; the company never overpromises."
+  ],
+  [
+    "memo",
+    "reg",
+    "The output is a document",
+    "One click turns the screening into a qualification memo — recommended path, alternatives, sources, and the named reviewers who must sign before it leaves the building.",
+    "The work product is reusable and defensible, not a verbal \"should be fine\"."
+  ],
+  [
+    "lab",
+    "lab",
+    "Lab work, part 1 — protect what we have",
+    "Approvals expire and carry conditions; testing keeps them alive. This board is the live lab pipeline defending existing certifications — including a field-test site that just fell through in Washington. That risk is on the board, not in someone’s head.",
+    "No certification quietly lapses because a test slipped."
+  ],
+  [
+    "labnew",
+    "lab",
+    "Lab work, part 2 — build what opens markets",
+    "New development, staged like a product pipeline: a higher-capacity separator, new filter media targeting phosphorus. Each card shows its stage, owner — and the annual revenue the approval would unlock.",
+    "R&D priorities are set by market access value, not gut feel."
+  ],
+  [
+    "prog",
+    "lab",
+    "One program, money attached",
+    "Next Gen AP is in the Certify stage: passing Washington State’s testing program would unlock $0.8–1.2M a year across several states that accept its results. Field sites, gate history and the target markets are all on one page.",
+    "A clear line from a lab budget request to the markets it opens."
+  ],
+  [
+    "meetings",
+    "all",
+    "Meetings stop evaporating",
+    "Calls with regulators auto-transcribe; AI drafts the summary and action items; a person confirms them into the record. A verbal \"you’re fine\" from an official never changes an approval status by itself.",
+    "Commitments and deadlines from calls survive — with the recording as proof."
+  ],
+  [
+    "data",
+    "all",
+    "Clean data is the foundation",
+    "Atlas was seeded by auditing the old spreadsheets: 23 corrections so far, each with before/after and the source document. Records still in dispute automatically warn Sales not to quote them.",
+    "Decisions run on verified records, not on whichever spreadsheet is newest."
+  ],
+  [
+    "reports",
+    "all",
+    "The scorecard for leadership",
+    "A 90-day view of what we control — corrections closed, filings submitted, confirmations obtained — ahead of what follows: approvals won, markets opened, revenue released. That’s the whole story: regulatory work + lab work = markets. End of tour; every screen stays live for questions.",
+    "One monthly page that shows the machine is working."
+  ]
+]

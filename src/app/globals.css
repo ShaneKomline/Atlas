@@ -1,0 +1,141 @@
+@import "tailwindcss";
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   Design tokens — handoff §3. These are the single source of truth for color,
+   type and spacing; components reference the tokens, never raw hex.
+   ───────────────────────────────────────────────────────────────────────────── */
+@theme {
+  /* Navy — sidebar and dark panels */
+  --color-navy-900: #0b2239;
+  --color-navy-800: #0f2c47;
+  --color-navy-700: #16344f;
+  --color-navy-600: #1d446a;
+
+  /* Teal — primary action */
+  --color-teal-600: #0e7490;
+  --color-teal-700: #0c6076;
+  --color-cyan-400: #2fb3c4;
+
+  /* Blue — secondary accent */
+  --color-blue-600: #1f6fb2;
+  --color-blue-400: #4e9ad6;
+
+  /* Ink — text ramp */
+  --color-ink-900: #0f172a;
+  --color-ink-700: #1e293b;
+  --color-ink-600: #334155;
+  --color-ink-500: #475569;
+  --color-ink-400: #64748b;
+  --color-ink-300: #7c8b9c;
+
+  /* Lines and surfaces */
+  --color-line-200: #e2e8f0;
+  --color-line-100: #edf1f5;
+  --color-line-050: #f1f5f9;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f7fafc;
+  --color-surface-hover: #f4f8fb;
+
+  /* Info chips / connector chips */
+  --color-info-bg: #f1f7fb;
+  --color-info-bd: #cfe0ee;
+  --color-info-fg: #134e70;
+
+  /* Status — badges and map dots */
+  --color-status-approved: #0f7b4f;
+  --color-status-conditions: #b45309;
+  --color-status-denied: #b91c1c;
+  --color-status-pending: #6d28d9;
+  --color-status-research: #475569;
+
+  /* Map choropleth — approval environment (who decides) */
+  --color-env-verif: #21526e;
+  --color-env-list: #6e9ebd;
+  --color-env-dotqpl: #8b81b8;
+  --color-env-local: #cba96b;
+  --color-env-recip: #74ac94;
+  --color-env-none: #ebeff3;
+
+  /* Map dots — Komline standing */
+  --color-standing-ok: #0f7b4f;
+  --color-standing-cond: #b45309;
+  --color-standing-risk: #b91c1c;
+  --color-standing-pend: #6d28d9;
+
+  /* Type — system UI stack, no web fonts (§3) */
+  --font-sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-kicker: 0.625rem;      /* 10px  · uppercase eyebrow */
+  --text-badge: 0.65625rem;     /* 10.5px */
+  --text-thead: 0.65625rem;     /* 10.5px · table header */
+  --text-meta: 0.71875rem;      /* 11.5px · panel sub, foot */
+  --text-cell: 0.75rem;         /* 12px  · table cell */
+  --text-body: 0.78125rem;      /* 12.5px · body, nav item */
+  --text-panel: 0.84375rem;     /* 13.5px · panel title */
+  --text-drawer: 1rem;          /* 16px  · drawer title */
+  --text-title: 1.25rem;        /* 20px  · screen title */
+  --text-metric: 1.625rem;      /* 26px  · big metric */
+
+  /* Radius (§3) */
+  --radius-badge: 4px;
+  --radius-btn: 5px;
+  --radius-chip: 6px;
+  --radius-panel: 7px;
+  --radius-card: 8px;
+  --radius-pill: 12px;
+
+  /* Elevation — overlays only; cards are border-only (§3) */
+  --shadow-drawer: -8px 0 32px rgb(11 34 57 / 0.18);
+  --shadow-modal: 0 24px 64px rgb(11 34 57 / 0.28);
+  --shadow-tooltip: 0 8px 24px rgb(11 34 57 / 0.35);
+
+  /* Layout */
+  --spacing-sidebar: 232px;
+  --spacing-topbar: 52px;
+  --spacing-drawer: 420px;
+}
+
+/* Panel top-rule accent (§3) */
+@utility panel-rule {
+  background-image: linear-gradient(90deg, #2fb3c4, #1f6fb2);
+}
+
+@layer base {
+  html {
+    /* The prototype's type scale is set in px against a 16px root. */
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--color-surface-alt);
+    color: var(--color-ink-700);
+    font-family: var(--font-sans);
+    font-size: var(--text-body);
+    line-height: 1.6;
+    text-wrap: pretty;
+  }
+
+  /* §8 — the prototype ships no focus rings; make them a base guarantee. */
+  :focus-visible {
+    outline: 2px solid var(--color-teal-600);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+
+  /* Transitions: 0.2s on fill-opacity/color; no decorative animation (§3). */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Wide content scrolls inside its own container; the page never scrolls
+   horizontally (§8 responsive rules). */
+@utility table-scroll {
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+}

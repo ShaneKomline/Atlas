@@ -1,0 +1,74 @@
+[
+  {
+    "kicker": "Configuration",
+    "title": "Aqua-Filter (offline)",
+    "sub": "Swirl concentrator + perlite media · AF-11.19",
+    "kickerFg": "#0E7490",
+    "bg": "#F4FAFB",
+    "bd": "#CFE7EA",
+    "more": true,
+    "onClick": {
+      "drawer": true
+    }
+  },
+  {
+    "kicker": "Protocols",
+    "title": "NJDEP lab · TAPE field",
+    "sub": "Two independent bases",
+    "kickerFg": "#1F6FB2",
+    "bg": "#F4F8FB",
+    "bd": "#D3E2EE",
+    "more": true,
+    "onClick": {
+      "drawer": true
+    }
+  },
+  {
+    "kicker": "Certifications",
+    "title": "NJDEP 2023 · WA GULD 2023",
+    "sub": "Controlling designations",
+    "kickerFg": "#1F6FB2",
+    "bg": "#F4F8FB",
+    "bd": "#D3E2EE",
+    "more": true,
+    "onClick": {
+      "drawer": true
+    }
+  },
+  {
+    "kicker": "Claims in force",
+    "title": "80% TSS · 40% TP (VA)",
+    "sub": "Bounded by source",
+    "kickerFg": "#0F7B4F",
+    "bg": "#F4FAF7",
+    "bd": "#CDE6DA",
+    "more": true,
+    "onClick": {
+      "drawer": true
+    }
+  },
+  {
+    "kicker": "Approvals",
+    "title": "12+ jurisdictions",
+    "sub": "NJ, WA, VA, MD, PA, MN, MO, TN…",
+    "kickerFg": "#B45309",
+    "bg": "#FFFBF3",
+    "bd": "#F0DFC0",
+    "more": true,
+    "onClick": {
+      "drawer": true
+    }
+  },
+  {
+    "kicker": "Commercial",
+    "title": "29 TX quotes + chain",
+    "sub": "Fictional demo values",
+    "kickerFg": "#6D28D9",
+    "bg": "#FAF7FE",
+    "bd": "#E2D8F5",
+    "more": false,
+    "onClick": {
+      "drawer": true
+    }
+  }
+]

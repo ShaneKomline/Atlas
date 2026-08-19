@@ -1,0 +1,58 @@
+[
+  {
+    "label": "Project & commercial",
+    "num": 1,
+    "onClick": {
+      "set": {
+        "step": 1
+      }
+    },
+    "bd": "#0E7490",
+    "bg": "#F4FAFB",
+    "fg": "#0F172A",
+    "numFg": "#0E7490",
+    "weight": "700"
+  },
+  {
+    "label": "Regulatory & treatment",
+    "num": 2,
+    "onClick": {
+      "set": {
+        "step": 2
+      }
+    },
+    "bd": "transparent",
+    "bg": "#FFFFFF",
+    "fg": "#64748B",
+    "numFg": "#94A3B8",
+    "weight": "500"
+  },
+  {
+    "label": "Hydraulic & design",
+    "num": 3,
+    "onClick": {
+      "set": {
+        "step": 3
+      }
+    },
+    "bd": "transparent",
+    "bg": "#FFFFFF",
+    "fg": "#64748B",
+    "numFg": "#94A3B8",
+    "weight": "500"
+  },
+  {
+    "label": "Documents & review",
+    "num": 4,
+    "onClick": {
+      "set": {
+        "step": 4
+      }
+    },
+    "bd": "transparent",
+    "bg": "#FFFFFF",
+    "fg": "#64748B",
+    "numFg": "#94A3B8",
+    "weight": "500"
+  }
+]

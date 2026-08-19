@@ -1,0 +1,37 @@
+[
+  {
+    "id": "shane",
+    "label": "Shane Decker",
+    "scope": "Director, Stormwater Technology"
+  },
+  {
+    "id": "sales",
+    "label": "Sales / Business Development",
+    "scope": "Commercial view"
+  },
+  {
+    "id": "eng",
+    "label": "Engineering Reviewer",
+    "scope": "Technical approval authority"
+  },
+  {
+    "id": "rnd",
+    "label": "R&D / Laboratory",
+    "scope": "Stage-gate owner view"
+  },
+  {
+    "id": "exec",
+    "label": "Executive Viewer",
+    "scope": "Portfolio oversight"
+  },
+  {
+    "id": "admin",
+    "label": "Administrator",
+    "scope": "Configuration & audit"
+  },
+  {
+    "id": "read",
+    "label": "Read Only User",
+    "scope": "View only"
+  }
+]

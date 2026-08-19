@@ -1,0 +1,774 @@
+[
+  {
+    "id": "tape",
+    "short": "WA TAPE",
+    "name": "Washington Dept. of Ecology — TAPE",
+    "list": "Emerging stormwater treatment technologies (GULD / CULD / PULD)",
+    "juris": "Washington (statewide)",
+    "st": "WA",
+    "type": "verif",
+    "url": "https://ecology.wa.gov/regulations-permits/guidance-technical-assistance/stormwater-permittee-guidance-resources/emerging-stormwater-treatment-technologies",
+    "urlLabel": "ecology.wa.gov",
+    "kom": "conditions",
+    "checked": "24 Jul 2026",
+    "komNote": "AS GULD Pretreatment · AF GULD Basic (Dec 2023) · AP GULD Basic (Sep 2025). Conditions: O&M field testing due AF 12/1/27, AP 1/1/28; higher-MTFR AF testing in flight.",
+    "also": "Contech · Hydro Intl · Bio Clean · ADS · Oldcastle",
+    "docs": [
+      [
+        "GULD use designations (Ecology)",
+        "https://ecology.wa.gov/regulations-permits/guidance-technical-assistance/stormwater-permittee-guidance-resources/emerging-stormwater-treatment-technologies"
+      ]
+    ],
+    "governs": "The strongest verification currency in the country; many western states and RIDEM accept TAPE designations by reciprocity."
+  },
+  {
+    "id": "njdep",
+    "short": "NJDEP MTD",
+    "name": "New Jersey DEP — certified MTDs",
+    "list": "Manufactured treatment device certifications",
+    "juris": "New Jersey (statewide + reciprocity hub)",
+    "st": "NJ",
+    "type": "verif",
+    "url": "https://dep.nj.gov/stormwater/stormwater-manufactured-treatment-devices/",
+    "urlLabel": "dep.nj.gov",
+    "kom": "approved",
+    "checked": "24 Jul 2026",
+    "komNote": "AF non-GI 80% TSS (rev 2023) · XP HDS 50% TSS online (26 Sep 2025) · AP GI (rev Apr 2026). Hub of the DC / PA / TN / KY / IN chain.",
+    "also": "Contech CDS/Vortechs · StormTrap · HydroStorm · ADS Barracuda",
+    "docs": [
+      [
+        "XP certification letter (PDF)",
+        "https://dep.nj.gov/wp-content/uploads/stormwater/mtd-pdfs/aquashield-aqua-swirl-xcelerator-hds-cert-letter-final-09-26-2025-w-o_m.pdf"
+      ],
+      [
+        "NJDEP MTD page",
+        "https://dep.nj.gov/stormwater/stormwater-manufactured-treatment-devices/"
+      ]
+    ],
+    "governs": "Certification list cited by DOEE Appendix S, Philadelphia PWD, Indianapolis, Knoxville and Louisville reviews."
+  },
+  {
+    "id": "njcat",
+    "short": "NJCAT",
+    "name": "NJCAT — verification database",
+    "list": "Technology verification reports",
+    "juris": "New Jersey (national reference)",
+    "st": "NJ",
+    "type": "verif",
+    "url": "http://www.njcat.org/verification-process/technology-verification-database.html",
+    "urlLabel": "njcat.org",
+    "kom": "approved",
+    "checked": "24 Jul 2026",
+    "komNote": "Aqua-Swirl and XP verification reports on file — the lab evidence behind the NJDEP certs.",
+    "also": "All major MTD manufacturers",
+    "docs": [
+      [
+        "Verification database",
+        "http://www.njcat.org/verification-process/technology-verification-database.html"
+      ]
+    ],
+    "governs": "The test-report library reviewers pull when they want the data behind a certification."
+  },
+  {
+    "id": "casqa",
+    "short": "CASQA trash tables",
+    "name": "CA State Water Board — certified full capture",
+    "list": "Certified trash full capture systems (tables hosted by CASQA)",
+    "juris": "California (statewide)",
+    "st": "CA",
+    "type": "trash",
+    "url": "https://www.casqa.org/resources/water-quality-priorities/trash/certified-trash-full-capture-systems-available-to-the-public",
+    "urlLabel": "casqa.org",
+    "kom": "approved",
+    "checked": "24 Jul 2026",
+    "komNote": "Aqua-Swirl certified 08/04/2017, table updated 01/06/2023 — vector control verified Dec 2020.",
+    "also": "Contech CDS · Bio Clean · Oldcastle · (one peer system decertified 05 Jun 2025)",
+    "docs": [
+      [
+        "Certified systems tables (CASQA)",
+        "https://www.casqa.org/resources/water-quality-priorities/trash/certified-trash-full-capture-systems-available-to-the-public"
+      ],
+      [
+        "SWRCB trash implementation",
+        "https://www.waterboards.ca.gov/water_issues/programs/stormwater/trash_implementation.html"
+      ]
+    ],
+    "governs": "Statewide trash amendments: MS4s may only credit certified full-capture systems."
+  },
+  {
+    "id": "caltrans",
+    "short": "Caltrans",
+    "name": "Caltrans",
+    "list": "Approved BMPs / trash treatment guidance",
+    "juris": "California (state highways)",
+    "st": "CA",
+    "type": "dotqpl",
+    "url": "https://dot.ca.gov",
+    "urlLabel": "dot.ca.gov",
+    "kom": "pathway",
+    "checked": "18 Jul 2026",
+    "komNote": "Project-by-project via full-capture certification; no standing device list held.",
+    "also": "Contech · Oldcastle",
+    "docs": [],
+    "governs": "Highway projects follow Caltrans BMP guidance; trash capture rides the SWRCB certification."
+  },
+  {
+    "id": "vabmp",
+    "short": "VA BMP Clearinghouse",
+    "name": "Virginia DEQ — BMP Clearinghouse",
+    "list": "Approved proprietary BMPs with phosphorus credits",
+    "juris": "Virginia (statewide)",
+    "st": "VA",
+    "type": "list",
+    "url": "https://www.deq.virginia.gov/water/stormwater/stormwater-construction/bmp-clearinghouse",
+    "urlLabel": "deq.virginia.gov",
+    "kom": "approved",
+    "checked": "24 Jul 2026",
+    "komNote": "Four approval letters (2022): AS + XC at 20% TP, AF + AP at 40% TP. Fairfax and other counties key off this list.",
+    "also": "Filterra (65% TP) · Contech · Hydro Intl · Oldcastle",
+    "docs": [
+      [
+        "Clearinghouse page",
+        "https://www.deq.virginia.gov/water/stormwater/stormwater-construction/bmp-clearinghouse"
+      ]
+    ],
+    "governs": "What Virginia plans may cite for phosphorus credit; localities layer their own acceptance on top."
+  },
+  {
+    "id": "fairfax",
+    "short": "Fairfax County",
+    "name": "Fairfax County — Land Development Services",
+    "list": "MTDs approved for use in Fairfax County",
+    "juris": "Fairfax County, VA",
+    "st": "VA",
+    "type": "local",
+    "url": "https://www.fairfaxcounty.gov/landdevelopment/manufactured-treatment-devices-approved-use-fairfax-county",
+    "urlLabel": "fairfaxcounty.gov",
+    "kom": "approved",
+    "checked": "23 Jul 2026",
+    "komNote": "Rides the DEQ Clearinghouse approvals per PFM 6-0402.3B; county page lists accepted MTDs by name.",
+    "also": "Contech · Hydro Intl · Oldcastle",
+    "docs": [
+      [
+        "County MTD page",
+        "https://www.fairfaxcounty.gov/landdevelopment/manufactured-treatment-devices-approved-use-fairfax-county"
+      ],
+      [
+        "DEQ Clearinghouse",
+        "https://www.deq.virginia.gov/water/stormwater/stormwater-construction/bmp-clearinghouse"
+      ]
+    ],
+    "governs": "County acceptance of proprietary devices for site plans — one of the busiest review desks in the mid-Atlantic."
+  },
+  {
+    "id": "vdot",
+    "short": "VDOT APL",
+    "name": "Virginia DOT",
+    "list": "Approved products list",
+    "juris": "Virginia (state highways)",
+    "st": "VA",
+    "type": "dotqpl",
+    "url": "https://www.virginiadot.org",
+    "urlLabel": "virginiadot.org",
+    "kom": "approved",
+    "checked": "20 Jul 2026",
+    "komNote": "AS + AF listed Oct 2017 — verify listing age before quoting.",
+    "also": "Contech · ADS",
+    "docs": [],
+    "governs": "Device acceptance on VDOT rights-of-way."
+  },
+  {
+    "id": "ridem",
+    "short": "RIDEM",
+    "name": "Rhode Island DEM — Office of Water Resources",
+    "list": "Approved stormwater manufactured treatment devices",
+    "juris": "Rhode Island (statewide)",
+    "st": "RI",
+    "type": "list",
+    "url": "https://dem.ri.gov/environmental-protection-bureau/water-resources",
+    "urlLabel": "dem.ri.gov",
+    "kom": "approved",
+    "checked": "22 Jul 2026",
+    "komNote": "Aqua-Swirl certification runs through 15 Feb 2029. RIDEM rule 250-RICR-150-10-8.39 accepts TAPE and TARP results by reciprocity.",
+    "also": "Contech CDS / Stormceptor · Hydro Intl HydroStorm",
+    "docs": [
+      [
+        "DEM water resources",
+        "https://dem.ri.gov/environmental-protection-bureau/water-resources"
+      ]
+    ],
+    "governs": "Statewide MTD approvals with published certification letters per device."
+  },
+  {
+    "id": "mnman",
+    "short": "MN Stormwater Manual",
+    "name": "Minnesota PCA",
+    "list": "Stormwater manual — MTD credits",
+    "juris": "Minnesota (statewide)",
+    "st": "MN",
+    "type": "list",
+    "url": "https://stormwater.pca.state.mn.us/index.php?title=Main_Page",
+    "urlLabel": "stormwater.pca.state.mn.us",
+    "kom": "approved",
+    "checked": "21 Jul 2026",
+    "komNote": "AF credited via the WA GULD basis; AP to be added once the GULD record matures.",
+    "also": "Contech · ADS · Bio Clean",
+    "docs": [
+      [
+        "MN stormwater manual",
+        "https://stormwater.pca.state.mn.us/index.php?title=Main_Page"
+      ]
+    ],
+    "governs": "Manual credit is what MS4 reviewers accept; top-5 spec state (208 FY YTD)."
+  },
+  {
+    "id": "dsps",
+    "short": "WI DSPS",
+    "name": "Wisconsin DSPS",
+    "list": "Stormwater treatment device product approvals",
+    "juris": "Wisconsin (statewide)",
+    "st": "WI",
+    "type": "list",
+    "url": "https://dsps.wi.gov",
+    "urlLabel": "dsps.wi.gov",
+    "kom": "expired",
+    "checked": "24 Jul 2026",
+    "komNote": "AS approval EXPIRED 26 Sep 2024 — renewal is a $125 fee plus forms; Tier-1 opportunity open.",
+    "also": "Contech · Hydro Intl (current)",
+    "docs": [],
+    "governs": "Plumbing-products approval that WI reviewers require; WI DNR TS-1010 governs sizing credit."
+  },
+  {
+    "id": "fdep",
+    "short": "FDEP",
+    "name": "Florida DEP",
+    "list": "Stormwater treatment acceptances",
+    "juris": "Florida (statewide)",
+    "st": "FL",
+    "type": "list",
+    "url": "https://floridadep.gov",
+    "urlLabel": "floridadep.gov",
+    "kom": "denied",
+    "checked": "24 Jul 2026",
+    "komNote": "2019 nutrient-reduction acceptances RESCINDED; re-application in progress citing current NJDEP/TAPE record.",
+    "also": "Contech · Oldcastle (active)",
+    "docs": [],
+    "governs": "Statewide acceptance under the 2024 stormwater rule update; districts review sizing."
+  },
+  {
+    "id": "vtdec",
+    "short": "VT DEC Alt-STP",
+    "name": "Vermont DEC",
+    "list": "Alternative Stormwater Treatment Practices (Alt-STP list)",
+    "juris": "Vermont (statewide)",
+    "st": "VT",
+    "type": "list",
+    "url": "https://dec.vermont.gov/watershed/stormwater/permit-information-applications-fees/Alt-STPs",
+    "urlLabel": "dec.vermont.gov",
+    "kom": "approved",
+    "checked": "30 Jul 2026",
+    "komNote": "LISTED 29 Jul 2026 — confirmed by phone with Terry Purcell (DEC Stormwater Program): Aqua-Filter under Stormwater Treatment Practices as a stand-alone Tier 2 practice (TP + TSS; perlite-only media, offline, no bypass); Aqua-Swirl XCelerator under Pre-Treatment Practices (≥50% TSS). Letters dated 21 + 29 May 2026. Final approval remains project-specific via operational permits until VSMM rulemaking.",
+    "also": "Contech Jellyfish (tier standing)",
+    "docs": [
+      [
+        "Aqua-Filter approval letter (PDF)",
+        "uploads/VT DEC Preliminary Approval Letter - AquaShield Aqua-Filter.pdf"
+      ],
+      [
+        "XCelerator approval letter (PDF)",
+        "uploads/VT DEC Preliminary Approval Letter - AquaShield Aqua-Swirl XCelerator.pdf"
+      ],
+      [
+        "Alt-STP list (DEC)",
+        "https://dec.vermont.gov/watershed/stormwater/permit-information-applications-fees/Alt-STPs"
+      ]
+    ],
+    "governs": "Alt-STP listing is what designers may cite under the 2017 VSMM; projects still permit individually until rulemaking incorporates the practice."
+  },
+  {
+    "id": "mde",
+    "short": "MD MDE",
+    "name": "Maryland MDE",
+    "list": "Stormwater design manual — practice acceptance",
+    "juris": "Maryland (statewide)",
+    "st": "MD",
+    "type": "list",
+    "url": "https://mde.maryland.gov",
+    "urlLabel": "mde.maryland.gov",
+    "kom": "conditions",
+    "checked": "23 Jul 2026",
+    "komNote": "AP limited to redevelopment (11 Jul 2022) until the GULD record matures — expansion package queued.",
+    "also": "Contech · Hydro Intl (broad practice approvals)",
+    "docs": [],
+    "governs": "MDE manual acceptance governs ESD sizing credit statewide; counties add letters on top."
+  },
+  {
+    "id": "montg",
+    "short": "Montgomery Co.",
+    "name": "Montgomery County DPS",
+    "list": "Water resources — approved device letters",
+    "juris": "Montgomery County, MD",
+    "st": "MD",
+    "type": "local",
+    "url": "https://www.montgomerycountymd.gov/DPS/Process/ld/Stormwater-Management-Concept.html",
+    "urlLabel": "montgomerycountymd.gov",
+    "kom": "approved",
+    "checked": "23 Jul 2026",
+    "komNote": "AS + AF approval letters (26 Sep 2022) — expire 27 Dec 2027; renewal prep is a Tier-1 card.",
+    "also": "Contech · Hydro Intl",
+    "docs": [],
+    "governs": "County letters govern acceptance in DPS plan review."
+  },
+  {
+    "id": "ncman",
+    "short": "NC DEQ manual",
+    "name": "North Carolina DEQ",
+    "list": "Stormwater design manual · SCM credit doc (NEST)",
+    "juris": "North Carolina (statewide)",
+    "st": "NC",
+    "type": "list",
+    "url": "https://www.deq.nc.gov/about/divisions/energy-mineral-and-land-resources/stormwater/stormwater-program/stormwater-design-manual",
+    "urlLabel": "deq.nc.gov",
+    "kom": "research",
+    "checked": "24 Jul 2026",
+    "komNote": "No statewide MTD listing; NEST (two monitored sites, one in NC) is the emerging pathway — cohort decision 15 Sep 2026.",
+    "also": "No manufacturer holds a clean statewide listing",
+    "docs": [
+      [
+        "Design manual + NEST",
+        "https://www.deq.nc.gov/about/divisions/energy-mineral-and-land-resources/stormwater/stormwater-program/stormwater-design-manual"
+      ]
+    ],
+    "governs": "NEST grants blanket approval for new technologies once monitoring completes."
+  },
+  {
+    "id": "nysdec",
+    "short": "NYS DEC manual",
+    "name": "New York State DEC",
+    "list": "Stormwater management design manual",
+    "juris": "New York (statewide)",
+    "st": "NY",
+    "type": "list",
+    "url": "https://dec.ny.gov/environmental-protection/water/water-quality/stormwater",
+    "urlLabel": "dec.ny.gov",
+    "kom": "pathway",
+    "checked": "21 Jul 2026",
+    "komNote": "AS accepted as pretreatment; AF on redevelopment projects — per manual categories, not a device list.",
+    "also": "Category-based: all majors argue the same clauses",
+    "docs": [
+      [
+        "DEC stormwater",
+        "https://dec.ny.gov/environmental-protection/water/water-quality/stormwater"
+      ]
+    ],
+    "governs": "Manual categories decide what role an MTD may play in a NY SWPPP."
+  },
+  {
+    "id": "nysdot",
+    "short": "NYSDOT 738-01",
+    "name": "New York State DOT",
+    "list": "Approved list 738-01 (water quality units)",
+    "juris": "New York (state highways)",
+    "st": "NY",
+    "type": "dotqpl",
+    "url": "https://www.dot.ny.gov/main/business-center/engineering/approved-lists",
+    "urlLabel": "dot.ny.gov",
+    "kom": "pending",
+    "checked": "24 Jul 2026",
+    "komNote": "Aqua-Swirl Concentrator application under review since Jan 2026 — claim correction reset the clock; chase active.",
+    "also": "Contech · Hydro Intl (listed)",
+    "docs": [],
+    "governs": "Listing controls device use on NYSDOT projects."
+  },
+  {
+    "id": "padep",
+    "short": "PA DEP",
+    "name": "Pennsylvania DEP",
+    "list": "Stormwater BMP manual",
+    "juris": "Pennsylvania (statewide + county reviews)",
+    "st": "PA",
+    "type": "list",
+    "url": "https://www.dep.pa.gov/Business/Water/CleanWater/StormwaterMgmt/Pages/default.aspx",
+    "urlLabel": "dep.pa.gov",
+    "kom": "pathway",
+    "checked": "20 Jul 2026",
+    "komNote": "County conservation districts review case-by-case; Philadelphia PWD recognizes NJDEP certifications.",
+    "also": "Contech (same NJDEP route)",
+    "docs": [
+      [
+        "NJDEP certs (cited)",
+        "https://dep.nj.gov/stormwater/stormwater-manufactured-treatment-devices/"
+      ]
+    ],
+    "governs": "Manual guidance plus district discretion; no statewide proprietary list."
+  },
+  {
+    "id": "doee",
+    "short": "DC DOEE App. S",
+    "name": "District DOEE",
+    "list": "Stormwater guidebook — Appendix S (proprietary practices)",
+    "juris": "Washington, DC",
+    "st": "DC",
+    "type": "list",
+    "url": "https://doee.dc.gov/publication/stormwater-management-guidebook",
+    "urlLabel": "doee.dc.gov",
+    "kom": "reciprocity",
+    "checked": "24 Jul 2026",
+    "komNote": "Appendix S accepts NJDEP-certified devices — AF, XP and AP packages are assembled; filing is a Tier-1 card.",
+    "also": "Contech · Hydro Intl (already through)",
+    "docs": [
+      [
+        "Stormwater guidebook",
+        "https://doee.dc.gov/publication/stormwater-management-guidebook"
+      ],
+      [
+        "NJDEP certs",
+        "https://dep.nj.gov/stormwater/stormwater-manufactured-treatment-devices/"
+      ]
+    ],
+    "governs": "Appendix S listing is required before DC plan reviewers accept a proprietary practice."
+  },
+  {
+    "id": "mngwpd",
+    "short": "MNGWPD",
+    "name": "Metro North Georgia Water Planning District",
+    "list": "PCSTAP concurrences (80% TSS)",
+    "juris": "Atlanta metro (15 GA counties)",
+    "st": "GA",
+    "type": "list",
+    "url": "https://northgeorgiawater.org",
+    "urlLabel": "northgeorgiawater.org",
+    "kom": "approved",
+    "checked": "19 Jul 2026",
+    "komNote": "AS concurrence at 80% TSS (18 Mar 2019) — opens the Atlanta metro spec pool. Blue Book push (per Skip Short): below the 14–15 storm bar for further concurrences, approach cities directly — Alpharetta first — with the WA Ecology data; cities can add products to the Blue Book independently. John + Skip pursuing.",
+    "also": "ADS · Contech",
+    "docs": [],
+    "governs": "District concurrence is what metro-Atlanta reviewers check before accepting an MTD; individual cities can also list products in the Blue Book directly."
+  },
+  {
+    "id": "tceq",
+    "short": "TCEQ Edwards Aquifer",
+    "name": "TCEQ — Edwards Aquifer program",
+    "list": "RG-348 technical guidance + approved measures",
+    "juris": "Texas (Edwards Aquifer zones)",
+    "st": "TX",
+    "type": "list",
+    "url": "https://www.tceq.texas.gov/permitting/eapp",
+    "urlLabel": "tceq.texas.gov",
+    "kom": "research",
+    "checked": "24 Jul 2026",
+    "komNote": "DISPUTED: signed Feb 2020 AF approval on file, but absent from the live addendum — do-not-represent guardrail active (MC-21). Contact shift: Don Vandertulip retired; Neri Valdez is now the primary reviewer — could reset the conversation, but expect slower turnaround.",
+    "also": "Contech (listed in addendum)",
+    "docs": [
+      [
+        "Edwards Aquifer program",
+        "https://www.tceq.texas.gov/permitting/eapp"
+      ]
+    ],
+    "governs": "Aquifer-zone projects may only use measures the program recognizes."
+  },
+  {
+    "id": "txdot",
+    "short": "TxDOT districts",
+    "name": "Texas DOT",
+    "list": "District-level acceptance (no statewide list)",
+    "juris": "Texas (25 districts)",
+    "st": "TX",
+    "type": "dotqpl",
+    "url": "https://www.txdot.gov",
+    "urlLabel": "txdot.gov",
+    "kom": "pathway",
+    "checked": "18 Jul 2026",
+    "komNote": "Acceptance is district-by-district; approved-equal submittals carry the WA/NJ evidence.",
+    "also": "Contech (basis-of-design incumbent in several districts)",
+    "docs": [],
+    "governs": "Each district engineer decides; no central QPL for HDS."
+  },
+  {
+    "id": "harris",
+    "short": "Harris County",
+    "name": "Harris County Engineering",
+    "list": "SWQ product in-use / approved list",
+    "juris": "Harris County, TX",
+    "st": "TX",
+    "type": "local",
+    "url": "https://www.eng.hctx.net",
+    "urlLabel": "eng.hctx.net",
+    "kom": "approved",
+    "checked": "22 Jul 2026",
+    "komNote": "AS · AF · Aqua-Guardian approved for residential + commercial since Feb 2018.",
+    "also": "ADS · Oldcastle · Contech",
+    "docs": [],
+    "governs": "County SWQ acceptance for the Houston metro’s unincorporated areas."
+  },
+  {
+    "id": "houston",
+    "short": "City of Houston",
+    "name": "City of Houston",
+    "list": "SWQ control approvals",
+    "juris": "Houston, TX",
+    "st": "TX",
+    "type": "local",
+    "url": "https://www.houstontx.gov",
+    "urlLabel": "houstontx.gov",
+    "kom": "conditions",
+    "checked": "22 Jul 2026",
+    "komNote": "AS approval rests on a 2018 email — upgrade to a signed letter is an open Tier-2 card.",
+    "also": "Contech",
+    "docs": [],
+    "governs": "City plan review acceptance inside Houston limits."
+  },
+  {
+    "id": "indy",
+    "short": "Indianapolis SQU",
+    "name": "City of Indianapolis",
+    "list": "Stormwater quality unit (SQU) selection guide",
+    "juris": "Indianapolis / Marion County, IN",
+    "st": "IN",
+    "type": "local",
+    "url": "https://www.indy.gov/activity/public-works-specifications-and-manuals",
+    "urlLabel": "indy.gov",
+    "kom": "approved",
+    "checked": "22 Jul 2026",
+    "komNote": "Aqua-Swirl Xcelerator on Table 1 with flow-rate schedule; guide honors only CURRENT NJDEP certs — the XP crosswalk keeps us listed.",
+    "also": "Contech Cascade · Bio Clean SciCloneX · Hydro First Defense Optimum",
+    "docs": [
+      [
+        "Specs & manuals (current guide)",
+        "https://www.indy.gov/activity/public-works-specifications-and-manuals"
+      ]
+    ],
+    "governs": "The regional anchor list — Louisville MSD accepts per this guide."
+  },
+  {
+    "id": "lmsd",
+    "short": "Louisville MSD",
+    "name": "Louisville MSD",
+    "list": "Accepts per Indianapolis SQU guide",
+    "juris": "Louisville, KY",
+    "st": "KY",
+    "type": "local",
+    "url": "https://louisvillemsd.org",
+    "urlLabel": "louisvillemsd.org",
+    "kom": "reciprocity",
+    "checked": "22 Jul 2026",
+    "komNote": "Cleanest municipal reciprocity chain we hold — file the XP crosswalk with MSD.",
+    "also": "Contech · Hydro Intl (direct listings)",
+    "docs": [
+      [
+        "Indy SQU guide (controlling)",
+        "https://www.indy.gov/activity/public-works-specifications-and-manuals"
+      ]
+    ],
+    "governs": "MSD reviews cite the Indy table for HDS acceptance."
+  },
+  {
+    "id": "msdstl",
+    "short": "St. Louis MSD",
+    "name": "St. Louis MSD (Project Clear)",
+    "list": "GUL / RUL device letters",
+    "juris": "St. Louis metro, MO",
+    "st": "MO",
+    "type": "local",
+    "url": "https://msdprojectclear.org",
+    "urlLabel": "msdprojectclear.org",
+    "kom": "approved",
+    "checked": "21 Jul 2026",
+    "komNote": "XC RUL letter (Feb 2023) + AF GUL letter (2015); XC → XP crosswalk queued.",
+    "also": "Contech (GUL + RUL)",
+    "docs": [],
+    "governs": "MSD letters control device use across the metro."
+  },
+  {
+    "id": "nash",
+    "short": "Nashville MWS",
+    "name": "Nashville Metro Water Services",
+    "list": "Approved MTD list",
+    "juris": "Nashville, TN",
+    "st": "TN",
+    "type": "local",
+    "url": "https://www.nashville.gov",
+    "urlLabel": "nashville.gov",
+    "kom": "approved",
+    "checked": "21 Jul 2026",
+    "komNote": "AS · XC · AF listed since May 2020; XC → XP naming refresh queued.",
+    "also": "Contech · ADS",
+    "docs": [],
+    "governs": "Metro list for Davidson County reviews."
+  },
+  {
+    "id": "knox",
+    "short": "Knoxville",
+    "name": "City of Knoxville",
+    "list": "Policy 25 — MTDs via NJDEP certification",
+    "juris": "Knoxville, TN",
+    "st": "TN",
+    "type": "local",
+    "url": "https://knoxvilletn.gov",
+    "urlLabel": "knoxvilletn.gov",
+    "kom": "approved",
+    "checked": "21 Jul 2026",
+    "komNote": "AS + AF accepted via NJDEP chain since Jan 2019; confirm XP under the 2025 cert.",
+    "also": "Contech · ADS (same chain)",
+    "docs": [
+      [
+        "NJDEP certs (controlling)",
+        "https://dep.nj.gov/stormwater/stormwater-manufactured-treatment-devices/"
+      ]
+    ],
+    "governs": "Policy 25 keys acceptance to current NJDEP certification."
+  },
+  {
+    "id": "wayne",
+    "short": "Wayne County",
+    "name": "Wayne County",
+    "list": "Device approval letters + sizing charts",
+    "juris": "Wayne County, MI",
+    "st": "MI",
+    "type": "local",
+    "url": "https://www.waynecounty.com",
+    "urlLabel": "waynecounty.com",
+    "kom": "approved",
+    "checked": "19 Jul 2026",
+    "komNote": "AS letter with sizing chart (20 Jul 2018).",
+    "also": "ADS · Contech",
+    "docs": [],
+    "governs": "County letter governs metro-Detroit reviews."
+  },
+  {
+    "id": "mdot",
+    "short": "Michigan DOT",
+    "name": "Michigan DOT",
+    "list": "Device approval letters",
+    "juris": "Michigan (state highways)",
+    "st": "MI",
+    "type": "dotqpl",
+    "url": "https://www.michigan.gov/mdot",
+    "urlLabel": "michigan.gov/mdot",
+    "kom": "research",
+    "checked": "19 Jul 2026",
+    "komNote": "AS letter dated 06 Jan 2006 — 20 years old; verify against current practice before anyone cites it.",
+    "also": "—",
+    "docs": [],
+    "governs": "Letters, not a published QPL — age matters."
+  },
+  {
+    "id": "odotoh",
+    "short": "Ohio DOT QPL",
+    "name": "Ohio DOT",
+    "list": "Qualified products list (SS 995)",
+    "juris": "Ohio (state highways)",
+    "st": "OH",
+    "type": "dotqpl",
+    "url": "https://www.transportation.ohio.gov",
+    "urlLabel": "transportation.ohio.gov",
+    "kom": "expired",
+    "checked": "24 Jul 2026",
+    "komNote": "REMOVED 27 Nov 2023 (items 001804–1807) over manufacturer of record — Jensen letter in signature loop; reinstatement is the #1 board card ($3.4M).",
+    "also": "Contech · Hydro Intl · Oldcastle (still listed)",
+    "docs": [],
+    "governs": "QPL listing is the gate for ODOT and most Ohio municipal work."
+  },
+  {
+    "id": "ctdot",
+    "short": "CTDOT",
+    "name": "Connecticut DOT",
+    "list": "Qualified HDS manufacturers",
+    "juris": "Connecticut (statewide practice)",
+    "st": "CT",
+    "type": "dotqpl",
+    "url": "https://portal.ct.gov/dot",
+    "urlLabel": "portal.ct.gov/dot",
+    "kom": "approved",
+    "checked": "20 Jul 2026",
+    "komNote": "AS + Xcelerator qualified (Dec 2021); swap XC naming to XP.",
+    "also": "Contech · Hydro Intl",
+    "docs": [],
+    "governs": "DOT qualification doubles as the de-facto state list."
+  },
+  {
+    "id": "ordot",
+    "short": "Oregon DOT QPL",
+    "name": "Oregon DOT",
+    "list": "Qualified products list",
+    "juris": "Oregon (state highways)",
+    "st": "OR",
+    "type": "dotqpl",
+    "url": "https://www.oregon.gov/odot",
+    "urlLabel": "oregon.gov/odot",
+    "kom": "pending",
+    "checked": "24 Jul 2026",
+    "komNote": "May 2026 submission absent from the July QPL — status chase due 31 Jul. Watcher flagged the publication.",
+    "also": "Contech (listed)",
+    "docs": [],
+    "governs": "QPL gate for ODOT work; CWS (Tualatin) adds a 65% TP bar separately."
+  },
+  {
+    "id": "cws",
+    "short": "Clean Water Services",
+    "name": "Clean Water Services (Tualatin)",
+    "list": "Approved treatment technologies (65% TP)",
+    "juris": "Washington County, OR",
+    "st": "OR",
+    "type": "local",
+    "url": "https://cleanwaterservices.org",
+    "urlLabel": "cleanwaterservices.org",
+    "kom": "research",
+    "checked": "18 Jul 2026",
+    "komNote": "65% TP requirement unmet today — waits on the TP media program (Next Gen AP).",
+    "also": "Contech Filterra (holds standing)",
+    "docs": [],
+    "governs": "District list for one of the strictest phosphorus programs in the west."
+  },
+  {
+    "id": "ncdot",
+    "short": "NCDOT",
+    "name": "North Carolina DOT",
+    "list": "Provisional-use letters (rescinded program)",
+    "juris": "North Carolina (state highways)",
+    "st": "NC",
+    "type": "dotqpl",
+    "url": "https://connect.ncdot.gov",
+    "urlLabel": "connect.ncdot.gov",
+    "kom": "research",
+    "checked": "20 Jul 2026",
+    "komNote": "2010 provisional letter rescinded; case-by-case until NEST-era clarity.",
+    "also": "Contech · ADS (same limbo)",
+    "docs": [],
+    "governs": "No active device list — reviews are project-specific."
+  },
+  {
+    "id": "occa",
+    "short": "Orange County (CA)",
+    "name": "OC Public Works",
+    "list": "WQMP — accepted proprietary BMPs",
+    "juris": "Orange County, CA",
+    "st": "CA",
+    "type": "local",
+    "url": "https://ocpublicworks.com",
+    "urlLabel": "ocpublicworks.com",
+    "kom": "research",
+    "checked": "17 Jul 2026",
+    "komNote": "No standing record — market scan open; trash certification carries weight here.",
+    "also": "Contech · Bio Clean · Oldcastle",
+    "docs": [],
+    "governs": "WQMP review acceptance for one of the largest CA county programs."
+  },
+  {
+    "id": "trpa",
+    "short": "Lake Tahoe TRPA",
+    "name": "Tahoe Regional Planning Agency",
+    "list": "BMP materials resource list",
+    "juris": "Lake Tahoe basin (CA/NV)",
+    "st": "CA",
+    "type": "local",
+    "url": "https://www.trpa.gov",
+    "urlLabel": "trpa.gov",
+    "kom": "approved",
+    "checked": "16 Jul 2026",
+    "komNote": "AS + AF on the resource list (rev Oct 2016).",
+    "also": "Contech",
+    "docs": [],
+    "governs": "Basin-specific acceptance for a sensitive watershed."
+  }
+]

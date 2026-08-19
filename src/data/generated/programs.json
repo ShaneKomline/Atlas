@@ -1,0 +1,357 @@
+{
+  "nextap": {
+    "key": "nextap",
+    "kind": "newdev",
+    "name": "Next Gen Aqua-Ponic",
+    "short": "Next Gen AP",
+    "origin": "Sales",
+    "stage": "3 · Certify",
+    "stageIdx": 3,
+    "owner": "Stuart (lab)",
+    "value": "$0.8–1.2M",
+    "pain": "The current AP does not meet TP-removal standards across the country.",
+    "outcome": "WADOE GULD Basic + Phosphorus at >60% TP removal @ 3.5 gpm/ft²",
+    "gate": "Field results → certify by 31 Dec 2026",
+    "complete": "31 Dec 2026 (final 3/2/27)",
+    "badge": "Certify",
+    "deliver": "Bi-weekly Herrera call on new rain events; second field site (Bellingham, WA) grab-sampling for TP & TSS.",
+    "risk": "Storm-dependent: qualifying events drive the schedule. A dry season defers certification and every derivative market by a year.",
+    "links": [
+      [
+        "MDE category expansion",
+        "Maryland MDE",
+        "mde"
+      ],
+      [
+        "MN credit listing",
+        "Minnesota PCA",
+        null
+      ],
+      [
+        "CWS 65% TP (Tualatin)",
+        "Clean Water Services",
+        "ordot"
+      ]
+    ]
+  },
+  "hds": {
+    "key": "hds",
+    "kind": "newdev",
+    "name": "Next Gen HDS",
+    "short": "Next Gen HDS",
+    "origin": "Sales",
+    "stage": "2 · Prototype",
+    "stageIdx": 2,
+    "owner": "Reza (design)",
+    "value": "$3.0M",
+    "pain": "Current design runs ~40 gpm/ft² and needs higher throughput with lower internals cost.",
+    "outcome": "Pass HDS protocol for NJDEP certification at ~60 gpm/ft²",
+    "gate": "Target Gate 2 → prototype, complete 01 Oct 2026",
+    "complete": "01 Oct 2026",
+    "badge": "Prototype",
+    "deliver": "Sinusoidal inclined-plate profile defined at system level; modified XP+ tested at 50% NJDEP; timescale-driven design logic.",
+    "risk": "Competitor geometries (ADS Arcadia, Contech Saturn) are patent-protected — flow physics informs requirements, never copies. New rapid-prototyping workflow for a legacy team.",
+    "links": [
+      [
+        "Future NJDEP certification",
+        "NJDEP",
+        "afre"
+      ],
+      [
+        "NC NEST entry",
+        "NC DEQ",
+        "nest"
+      ],
+      [
+        "ODOT / IN DOT refresh",
+        "DOTs",
+        "odot"
+      ]
+    ]
+  },
+  "tpmedia": {
+    "key": "tpmedia",
+    "kind": "newdev",
+    "name": "TP Media Blends",
+    "short": "TP Media",
+    "origin": "Sales",
+    "stage": "2 · Prototype",
+    "stageIdx": 2,
+    "owner": "Eric Rominger",
+    "value": "$3.0M (w/ GULD)",
+    "pain": "No media today removes total phosphorus effectively for AP or AF.",
+    "outcome": ">60% TP removal for both AP & AF at target loading",
+    "gate": "2\" bench column tests → results",
+    "complete": "01 Mar 2027",
+    "badge": "Prototype",
+    "deliver": "Lab materials purchased; 2\" columns prepped; sourcing finer perlite; flange materials on order.",
+    "risk": "Two coating routes (wet-chem vs high-temp). Media longevity and FTO vs a competitor patent are open questions.",
+    "links": [
+      [
+        "WA Phosphorus GULD",
+        "WA Ecology",
+        "waphos"
+      ],
+      [
+        "VT tier move",
+        "VT DEC",
+        "vt"
+      ],
+      [
+        "MDE / MN credits",
+        "multiple",
+        "mde"
+      ]
+    ]
+  },
+  "metals": {
+    "key": "metals",
+    "kind": "newdev",
+    "name": "Metals Media Blends",
+    "short": "Metals Media",
+    "origin": "Sales",
+    "stage": "1 · Concept",
+    "stageIdx": 1,
+    "owner": "Eric Rominger",
+    "value": "$500K (w/ GULD)",
+    "pain": "No media today removes soluble metals effectively.",
+    "outcome": "Dissolved Cu >30% and dissolved Zn >60% removal at target loading",
+    "gate": "Concept → prototype decision",
+    "complete": "31 Dec 2027",
+    "badge": "Concept",
+    "deliver": "Literature and candidate-media screening; define bench protocol.",
+    "risk": "No accepted protocol path yet; analytical costs volatile.",
+    "links": [
+      [
+        "WA Metals GULD",
+        "WA Ecology",
+        null
+      ],
+      [
+        "West-coast MS4 demand",
+        "multiple",
+        null
+      ]
+    ]
+  },
+  "njap": {
+    "key": "njap",
+    "kind": "newdev",
+    "name": "NJDEP AP Redesign",
+    "short": "NJDEP AP Redesign",
+    "origin": "Sales",
+    "stage": "2 · Prototype",
+    "stageIdx": 2,
+    "owner": "Stuart (lab)",
+    "value": "$1.0M (oppty cost)",
+    "pain": "Eliminate wicks, evaluate mulch-layer options, raise infiltration >9 gpm/ft².",
+    "outcome": "NJDEP certification with MTFR >9 gpm/ft²",
+    "gate": "Gate 2 · redesign fab complete 17 Jul 26",
+    "complete": "17 Jul 2026",
+    "badge": "Prototype",
+    "deliver": "Revised AP sent to Jensen to fabricate lab unit; walnut-shell column SOP prepared for NJDEP.",
+    "risk": "Paused earlier pending NJDEP sediment compliance; now advancing behind the XP lab-test line.",
+    "links": [
+      [
+        "NJDEP certification",
+        "NJDEP",
+        "njap"
+      ],
+      [
+        "Reciprocity chain",
+        "multiple",
+        "dcdoee"
+      ]
+    ]
+  },
+  "afre": {
+    "key": "afre",
+    "kind": "newdev",
+    "name": "Aqua-Filter Redesign",
+    "short": "AF Redesign",
+    "origin": "Sales",
+    "stage": "2 · Prototype",
+    "stageIdx": 2,
+    "owner": "Eric Rominger",
+    "value": "$250K",
+    "pain": "AF is not competitive and must be online with improved performance.",
+    "outcome": "Pass filter protocol for NJDEP certification at competitive gpm/ft²",
+    "gate": "Prototype → protocol run",
+    "complete": "01 Mar 2027",
+    "badge": "Prototype",
+    "deliver": "Design iterations toward an online configuration.",
+    "risk": "Loading-rate target still TBD pending bench results.",
+    "links": [
+      [
+        "NJDEP online cert",
+        "NJDEP",
+        "afre"
+      ],
+      [
+        "Head-limited retrofit markets",
+        "multiple",
+        null
+      ]
+    ]
+  },
+  "sediment": {
+    "key": "sediment",
+    "kind": "existing",
+    "name": "NJDEP Test Sediment",
+    "short": "NJDEP Sediment",
+    "origin": "Internal",
+    "stage": "4 · Commercialize",
+    "stageIdx": 4,
+    "owner": "Stuart (lab)",
+    "value": "Enables NJDEP testing",
+    "pain": "Lacked a standardized sediment — repeatability risk for every NJDEP test.",
+    "outcome": "Mix ratio (1–1000 µm), PSD d50 ~75 µm accepted by NJDEP",
+    "gate": "Gate 4 — final certification by 3rd-party lab",
+    "complete": "Complete 02 Jun 2026",
+    "badge": "Complete",
+    "deliver": "Blend modified @ 8 µm to meet spec; re-mixed; 3rd-party observer sampling to Geotesting for PSD analysis.",
+    "risk": "Closed. Underpins Next Gen HDS and every future NJDEP run.",
+    "links": [
+      [
+        "Next Gen HDS",
+        "internal",
+        "hds"
+      ],
+      [
+        "All NJDEP submittals",
+        "NJDEP",
+        null
+      ]
+    ]
+  },
+  "xpint": {
+    "key": "xpint",
+    "kind": "existing",
+    "name": "XP Internals Cost-Down",
+    "short": "XP Internals",
+    "origin": "Internal",
+    "stage": "4 · Commercialize",
+    "stageIdx": 4,
+    "owner": "Design",
+    "value": "$200K",
+    "pain": "XP is too expensive to build despite holding certification.",
+    "outcome": "Reduce labor + material cost >20%",
+    "gate": "Gate 4 — killed 17 Feb 2026",
+    "complete": "Closed 20 Feb 2026",
+    "badge": "Closed",
+    "deliver": "Value-engineering review completed.",
+    "risk": "Gate decision: Kill — target not reachable without disturbing the certified configuration. Clean gate discipline.",
+    "links": [
+      [
+        "XP certification integrity",
+        "NJDEP",
+        "xcxp"
+      ]
+    ]
+  },
+  "multiinlet": {
+    "key": "multiinlet",
+    "kind": "existing",
+    "name": "Aqua-Swirl Multi-Inlet",
+    "short": "AS Multi-Inlet",
+    "origin": "Sales",
+    "stage": "4 · Commercialize",
+    "stageIdx": 4,
+    "owner": "Design",
+    "value": "$250K",
+    "pain": "Original AS baffle restrictions block multiple inlets.",
+    "outcome": "Accept multiple inlets without performance loss",
+    "gate": "Gate 4 (final) — advanced w/ conditions",
+    "complete": "Complete 02 Mar 2026",
+    "badge": "Complete",
+    "deliver": "Redesign validated; CA trash design retained as a condition.",
+    "risk": "Closed with conditions. Broadens site fit for the existing AS line.",
+    "links": [
+      [
+        "CA trash capture",
+        "CA SWRCB",
+        null
+      ]
+    ]
+  },
+  "afom": {
+    "key": "afom",
+    "kind": "existing",
+    "name": "AF O&M Field Testing",
+    "short": "AF O&M",
+    "origin": "Regulatory",
+    "stage": "2 · Prototype",
+    "stageIdx": 2,
+    "owner": "Eric Rominger",
+    "value": "Required to keep GULD",
+    "pain": "WADOE requires 2-yr maintenance field testing to maintain the AF GULD.",
+    "outcome": "Satisfy WADOE O&M field verification",
+    "gate": "Gate 2 — KILLED 09 Jun 2026",
+    "complete": "Reopen required by 01 Dec 2027",
+    "badge": "At Risk",
+    "deliver": "Was progressing until site access was denied.",
+    "risk": "Pacific National Labs would not allow site access — paused awaiting a viable replacement install. The GULD obligation remains. Mine the 6,848-project install base for PNW sites.",
+    "links": [
+      [
+        "AF WA GULD",
+        "WA Ecology",
+        "omtest"
+      ],
+      [
+        "Higher-MTFR path",
+        "WA Ecology",
+        "wamtfr"
+      ]
+    ]
+  },
+  "apom": {
+    "key": "apom",
+    "kind": "existing",
+    "name": "AP O&M Field Testing",
+    "short": "AP O&M",
+    "origin": "Regulatory",
+    "stage": "1 · Concept",
+    "stageIdx": 1,
+    "owner": "Eric Rominger",
+    "value": "Required to keep GULD",
+    "pain": "WADOE requires 2-yr maintenance field testing to maintain the AP GULD.",
+    "outcome": "Satisfy WADOE O&M field verification for AP",
+    "gate": "Active — paused, waiting for an AP install",
+    "complete": "By 01 Jan 2028",
+    "badge": "Paused",
+    "deliver": "Active but paused: needs a viable AP installation to host the 2-yr verification (status corrected in the 30 Jul review — was mislabeled inactive).",
+    "risk": "Same site-access exposure as AF — line up a cooperative host early.",
+    "links": [
+      [
+        "AP WA GULD",
+        "WA Ecology",
+        "omtest"
+      ]
+    ]
+  },
+  "etv": {
+    "key": "etv",
+    "kind": "newdev",
+    "name": "ETV Testing (Soleno JV)",
+    "short": "ETV Canada",
+    "origin": "Internal",
+    "stage": "2 · Prototype",
+    "stageIdx": 2,
+    "owner": "Eric Rominger",
+    "value": "$300K",
+    "pain": "No ETV approval for Canadian markets; Soleno seeks a 50/50 test partner in Quebec.",
+    "outcome": "Attain ETV approval for Canadian markets",
+    "gate": "Gate 2 — go/no-go on depth + performance",
+    "complete": "31 Dec 2026",
+    "badge": "Prototype",
+    "deliver": "Final design decision and go/no-go based on depth and expected performance.",
+    "risk": "Partner-dependent; shared cost lowers risk.",
+    "links": [
+      [
+        "Canadian markets",
+        "ETV Canada",
+        "etv"
+      ]
+    ]
+  }
+}

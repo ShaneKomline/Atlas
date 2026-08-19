@@ -1,0 +1,44 @@
+[
+  {
+    "id": "w0",
+    "list": "Vermont DEC Alt-STP list",
+    "when": "29 Jul",
+    "dot": "#4ADE80",
+    "url": "https://dec.vermont.gov/watershed/stormwater/permit-information-applications-fees/Alt-STPs",
+    "change": "WON: Aqua-Swirl XCelerator added under Pre-Treatment Practices; Aqua-Filter listed under Stormwater Treatment Practices. Confirmed by phone with Terry Purcell; register updated, letters filed.",
+    "act": null
+  },
+  {
+    "id": "w1",
+    "list": "Ohio DOT QPL",
+    "when": "24 Jul",
+    "dot": "#F87171",
+    "url": "https://www.transportation.ohio.gov",
+    "change": "July QPL published — AquaShield items 001804–1807 still absent. Reinstatement initiative already open ($3.4M backlog).",
+    "act": [
+      "Open ODOT initiative",
+      {
+        "nav": "initiative",
+        "ini": "odot"
+      }
+    ]
+  },
+  {
+    "id": "w2",
+    "list": "Indianapolis SQU guide",
+    "when": "22 Jul",
+    "dot": "#FBBF24",
+    "url": "https://www.indy.gov/activity/public-works-specifications-and-manuals",
+    "change": "Selection Guide revision detected (v25 draft). Diff staged: XC rows unchanged; two competitor models added.",
+    "act": null
+  },
+  {
+    "id": "w3",
+    "list": "CASQA full-capture tables",
+    "when": "21 Jul",
+    "dot": "#4ADE80",
+    "url": "https://www.casqa.org/resources/water-quality-priorities/trash/certified-trash-full-capture-systems-available-to-the-public",
+    "change": "Table update: one peer system decertified 05 Jun 2025. Aqua-Swirl listing unchanged (certified 08/04/2017 · upd. 01/06/2023).",
+    "act": null
+  }
+]
