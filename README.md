@@ -13,14 +13,31 @@ npm install
 npm run dev        # http://localhost:3000
 ```
 
-No database or API key is needed to run it — see **Data sources** below.
+Runs with no configuration in **demo mode**. To stand up the real thing — a
+Supabase project for storage and sign-in, and a Vercel URL — follow
+**[SETUP.md](SETUP.md)**.
 
 | Script | What it does |
 |---|---|
 | `npm run dev` / `build` / `start` | Next.js dev server / production build / production server |
-| `npm test` | Invariant tests (§6) |
+| `npm test` | Invariant and capability-parity tests |
+| `npm run db:verify` | Apply the migrations to a throwaway Postgres and assert the policies refuse what they claim to |
 | `npm run typecheck` / `lint` | TypeScript and ESLint |
-| `npm run db:generate` / `db:migrate` / `db:seed` | Drizzle migration and seed (needs `DATABASE_URL`) |
+| `npm run extract` | Re-read the design dataset out of the prototype |
+| `npm run db:seed:sql` | Regenerate `supabase/seed.sql` from that dataset |
+
+## Two modes
+
+| | Demo mode | Connected |
+|---|---|---|
+| Trigger | no Supabase env vars | `NEXT_PUBLIC_SUPABASE_*` set |
+| Data | the design dataset, read-only | Supabase Postgres |
+| Identity | the prototype's role switcher | Supabase Auth sign-in |
+| Writes | nothing is saved; a banner says so | persisted, with an audit trail |
+
+The split exists so a fresh clone runs, and so a half-configured deployment fails
+loudly into demo mode rather than quietly discarding work someone believed was
+saved.
 
 ---
 
@@ -31,25 +48,48 @@ each one has a specific home rather than being spread through the UI:
 
 | Principle | Where it is enforced |
 |---|---|
-| Never a statewide yes/no | `src/db/schema.ts` — `approval_record` is keyed on (registry × product); there is deliberately no per-state approval table. The map separates *who decides* (fill) from *our standing* (dot). |
-| AI drafts, humans commit | `src/app/api/screening/extract/route.ts` can only emit staged values with a source and confidence. `guardScreeningAnalysis` blocks analysis while any field is unconfirmed, and the Analyze button is disabled *and* the action refuses. |
+| Never a statewide yes/no | `approval_record` is keyed on (registry × product); there is deliberately no per-state approval table. The map separates *who decides* (fill) from *our standing* (dot). |
+| AI drafts, humans commit | The extraction route can only emit staged values with a source and confidence, and the `screening_field` trigger forces `confirmed = false` on insert — an automated path cannot mint a confirmed value even if it asks to. Advancing to `analyzed` raises unless every value is confirmed. |
 | The agency page is the controlling source | Every registry row and drawer links out to `registry.official_url`; the drawers say so in copy. |
-| Disputed records guardrail Sales | `representationWarning()` in `src/db/guards.ts`, surfaced as a blocking `role="alert"` banner on the state detail (Texas / TCEQ MC-21 is the worked case). |
-| Five conclusions, not one | `src/components/screens/ScreeningResult.tsx` renders five separately badged cards and never sums them. |
-| Everything is versioned and attributed | `audit_event` is append-only with before/after and actor; `guardAuditEntry` refuses an entry missing any of them. |
+| Disputed records guardrail Sales | A trigger forces `do_not_represent` on any disputed record, and the `representation_guardrail` view is what the UI reads for the blocking banner (Texas / TCEQ MC-21 is the worked case). |
+| Five conclusions, not one | `ScreeningResult` renders five separately badged cards and never sums them; `screening_conclusion` is keyed on `(screening, kind)`. |
+| Everything is versioned and attributed | `audit_event` is written by triggers on every mutating table, and has no update or delete policy — that is what makes it append-only. |
 
-`src/db/guards.ts` implements §6's five numbered invariants as pure functions, so
-the same check runs in the UI (to hide or disable an affordance) and at the write
-boundary (to refuse it). `npm test` covers all five.
+### Enforced in two places, deliberately
+
+§6 says the invariants must live "in code, not just UI". Because Supabase exposes
+the database directly, an app-only check would be a suggestion — anything holding
+a connection could ignore it. So the model exists twice:
+
+- **`src/lib/roles.ts` and `src/db/guards.ts`** — so the interface can disable a
+  control and say why.
+- **`supabase/migrations/…_invariants.sql` and `…_rls_policies.sql`** — the real
+  boundary, holding for the app, a psql session, a future worker, or the Supabase
+  table editor alike.
+
+`npm test` asserts the two capability tables match, so they cannot drift into a
+button that is enabled but a write that is refused. `npm run db:verify` applies
+the migrations to a throwaway Postgres and asserts the database itself refuses
+what it claims to — 24 checks, including that Sales cannot confirm a standing,
+that an audit row cannot be rewritten or deleted, and that a watcher diff cannot
+be inserted as already applied.
 
 ---
 
 ## Layout
 
 ```
-scripts/extract-design-data.mjs   Ports the design dataset out of the prototype
+scripts/
+├── extract-design-data.mjs       Ports the design dataset out of the prototype
+├── generate-seed-sql.mjs         Renders that dataset into supabase/seed.sql
+└── verify-db.sh                  Applies migrations to a temp Postgres and tests them
+supabase/
+├── migrations/                   Schema · invariant triggers · RLS · grants
+├── seed.sql                      Generated — the design dataset, all unconfirmed
+└── tests/invariants.sql          Proves the policies refuse what they claim to
 src/
 ├── app/                          Routes (§8's deep-link scheme)
+│   ├── login/ · auth/            Supabase Auth sign-in and callback
 │   └── api/screening/extract/    The AI-drafts boundary
 ├── components/
 │   ├── shell/                    Sidebar · topbar · screen header · guided demo
@@ -61,8 +101,9 @@ src/
 │   ├── index.ts                  Typed accessors
 │   ├── drawers.ts                Drawer content builders
 │   └── map.ts                    Jurisdiction posture — the API seam §7 asks for
-├── db/                           Drizzle schema (§6) · seed · invariant guards
-└── lib/                          Design tokens · roles/permissions · routes
+├── server/                       Repositories (reads) and server actions (writes)
+├── db/guards.ts                  The invariants, mirrored for the UI
+└── lib/                          Tokens · roles · routes · session · supabase clients
 ```
 
 ### Routes
@@ -115,22 +156,14 @@ node scripts/extract-design-data.mjs
 
 ## Data sources
 
-The screens currently render from the extracted design dataset, which is
-imported directly — that is why the app runs with no database.
+**The seeded data is demo-grade.** §6 and §12.1 are unambiguous: standings, dates
+and competitor presence were modeled from Komline's approvals workbook and must
+be re-verified against the agency pages before production use.
 
-**This data is demo-grade.** §6 and §12.1 are unambiguous: standings, dates and
-competitor presence were modeled from Komline's approvals workbook and must be
-re-verified against the agency pages before production use. The UI labels it
-throughout, and the seed script writes every approval record **unconfirmed**
-(`confirmed_by` null), so under invariant 1 no seeded standing is official until
-a Regulatory reviewer confirms it. Seeding cannot launder demo data into the
-record.
-
-`src/db/` is the production path: `npm run db:generate && npm run db:migrate &&
-npm run db:seed` against a `DATABASE_URL` creates the §6 schema and loads it.
-Swapping the screens from the static dataset to queries is the next step, and the
-accessors in `src/data/index.ts` plus `jurisdictionPosture()` in `src/data/map.ts`
-are the seams to do it behind.
+`supabase/seed.sql` therefore loads every approval record **unconfirmed**
+(`confirmed_by` null). Under invariant 1 an unconfirmed standing is not official,
+so seeding cannot launder demo data into the record — a Regulatory reviewer has
+to confirm each one in the app, which writes an audit event naming them.
 
 ### Optional: real document reading
 
@@ -157,16 +190,19 @@ surfaced during the port. Neither is a blocker; both need a decision:
 
 Not built, and out of scope for this pass:
 
-- **Authentication.** The role switcher is the design's demo switcher. §11 calls
-  for server-side auth with role claims; `can()` in `src/lib/roles.ts` is written
-  to be driven by real claims, but nothing verifies identity yet. **The
-  permission model is not a security boundary until that lands.**
-- **The Registry Watcher connector.** The staged-diff UI and data model are
-  built; the scheduled fetch/diff job is not. §12.4 suggests starting with
-  change-detection (hash plus a human read) rather than per-agency parsing.
+- **The Registry Watcher connector.** The staged-diff data model, review flow and
+  guardrails are built and enforced; the scheduled job that fetches the 39 agency
+  pages and files the diffs is not. §12.4 suggests starting with change detection
+  (hash plus a human read) rather than per-agency parsing. It should run as a
+  separate worker holding the service-role key — never in this app.
 - **Salesforce and Power BI connectors.** §12.3 asks the team to settle whether
   Atlas or the existing Power BI model owns the ConstructConnect/Salesforce
   connection before a second pipeline gets built.
+- **Reads still served from the design dataset.** The register, screenings, audit
+  trail and Project Decisions queue read from Supabase when connected. The map,
+  opportunity board, R&D pipeline and the remaining panel screens still render
+  the extracted dataset; the repositories in `src/server/` are the pattern to
+  follow for each.
 - **Mobile.** Desktop-first per §8; below 1100px the sidebar drops out of the
   flow and tables scroll, but Sales Quick Answers is not yet the mobile-first
   surface §8 describes.

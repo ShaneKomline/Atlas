@@ -30,7 +30,12 @@ export const ExtractedFieldSchema = z.object({
   value: z.string(),
   confidence: ConfidenceSchema,
 });
-export type ExtractedField = z.infer<typeof ExtractedFieldSchema>;
+
+/**
+ * A drafted intake value. `source` is attached by the route once it knows which
+ * path produced the draft, so every staged value names where it came from.
+ */
+export type ExtractedField = z.infer<typeof ExtractedFieldSchema> & { source?: string };
 
 export const ExtractionSchema = z.object({
   fields: z.array(ExtractedFieldSchema),

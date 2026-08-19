@@ -8,12 +8,34 @@
  * `can()` is the single gate the UI and the server-side writes both consult, so
  * a hidden button and a rejected write cannot drift apart.
  */
-import { ROLES } from '@/data';
 import type { Role } from '@/data/types';
 
-export type RoleId = 'shane' | 'sales' | 'eng' | 'rnd' | 'exec' | 'admin' | 'read';
+/**
+ * Role identifiers, matching the `app_role` enum in
+ * `supabase/migrations/…_roles_and_profiles.sql`. The prototype's role list had
+ * "Shane Decker" as an entry, but that is a person; the role is Director.
+ */
+export type RoleId =
+  | 'director' | 'engineering' | 'rnd' | 'sales' | 'admin' | 'executive' | 'readonly';
 
-export const DEFAULT_ROLE: RoleId = 'shane';
+export const DEFAULT_ROLE: RoleId = 'director';
+
+/** The design's role ids, kept so the extracted dataset still resolves. */
+export const LEGACY_ROLE_ALIASES: Record<string, RoleId> = {
+  shane: 'director',
+  eng: 'engineering',
+  rnd: 'rnd',
+  sales: 'sales',
+  admin: 'admin',
+  exec: 'executive',
+  read: 'readonly',
+};
+
+export function normalizeRole(value: string | null | undefined): RoleId {
+  if (!value) return 'readonly';
+  if (value in GRANTS) return value as RoleId;
+  return LEGACY_ROLE_ALIASES[value] ?? 'readonly';
+}
 
 export type Capability =
   /** Commit any staged value into the record (watcher diffs, meeting facts). */
@@ -32,14 +54,34 @@ export type Capability =
  * see the record but never a commit action.
  */
 const GRANTS: Record<RoleId, Capability[]> = {
-  shane: ['commit', 'writeStanding', 'confirmScreening', 'advanceGate'],
-  eng: ['commit', 'writeStanding', 'confirmScreening'],
+  director: ['commit', 'writeStanding', 'confirmScreening', 'advanceGate'],
+  engineering: ['commit', 'writeStanding', 'confirmScreening'],
   rnd: ['commit', 'confirmScreening', 'advanceGate'],
   sales: ['confirmScreening'],
   admin: ['commit', 'writeStanding', 'confirmScreening', 'advanceGate', 'administer'],
-  exec: [],
-  read: [],
+  executive: [],
+  readonly: [],
 };
+
+/**
+ * Display labels. `role_capability` in the database is the authority on what a
+ * role may do; this is only how it is named on screen.
+ */
+export const ROLE_LABELS: Record<RoleId, { label: string; scope: string }> = {
+  director: { label: 'Director, Stormwater Technology', scope: 'Full regulatory authority' },
+  engineering: { label: 'Engineering Reviewer', scope: 'Technical approval authority' },
+  rnd: { label: 'R&D / Laboratory', scope: 'Stage-gate owner view' },
+  sales: { label: 'Sales / Business Development', scope: 'Commercial view' },
+  admin: { label: 'Administrator', scope: 'Configuration & audit' },
+  executive: { label: 'Executive Viewer', scope: 'Portfolio oversight' },
+  readonly: { label: 'Read Only User', scope: 'View only' },
+};
+
+/** The capability grants, flattened — asserted against the database in tests. */
+export function capabilityMatrix(): { role: RoleId; capability: Capability }[] {
+  return (Object.entries(GRANTS) as [RoleId, Capability[]][])
+    .flatMap(([role, caps]) => caps.map((capability) => ({ role, capability })));
+}
 
 export function can(role: RoleId, capability: Capability): boolean {
   return GRANTS[role]?.includes(capability) ?? false;
@@ -51,7 +93,9 @@ export function isViewOnly(role: RoleId): boolean {
 }
 
 export function roleById(id: string): Role {
-  return ROLES.find((r) => r.id === id) ?? (ROLES[0] as Role);
+  const normalized = normalizeRole(id);
+  const meta = ROLE_LABELS[normalized];
+  return { id: normalized, label: meta.label, scope: meta.scope };
 }
 
 /** Avatar initials for the topbar (§4) — first letters of the role's label. */

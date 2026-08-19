@@ -12,12 +12,22 @@ import {
 import { useRouter } from 'next/navigation';
 import { DEMO_STEPS } from '@/data';
 import type { Drawer, Modal } from '@/data/types';
-import { DEFAULT_ROLE, type RoleId } from '@/lib/roles';
+import type { RoleId } from '@/lib/roles';
 import { screenHref, type Pillar } from '@/lib/routes';
 import { TOAST_MS } from '@/lib/tokens';
 
-type UiState = {
+/** Who the shell is rendering for — see `src/lib/session.ts`. */
+export type SessionInfo = {
   role: RoleId;
+  actor: string;
+  email: string | null;
+  demo: boolean;
+};
+
+type UiState = {
+  session: SessionInfo;
+  role: RoleId;
+  /** Demo mode only. In connected mode the role is the signed-in user's. */
   setRole: (role: RoleId) => void;
   pillar: Pillar;
   setPillar: (pillar: Pillar) => void;
@@ -43,9 +53,13 @@ type UiState = {
 
 const UiContext = createContext<UiState | null>(null);
 
-export function UiProvider({ children }: { children: ReactNode }) {
+export function UiProvider({
+  children, session,
+}: { children: ReactNode; session: SessionInfo }) {
   const router = useRouter();
-  const [role, setRoleState] = useState<RoleId>(DEFAULT_ROLE);
+  // In connected mode the role comes from the authenticated user's profile and
+  // cannot be changed from the client; the switcher only exists in demo mode.
+  const [role, setRoleState] = useState<RoleId>(session.role);
   const [pillar, setPillar] = useState<Pillar>('all');
   const [toast, setToast] = useState<string | null>(null);
   const [drawer, setDrawer] = useState<Drawer | null>(null);
@@ -62,10 +76,11 @@ export function UiProvider({ children }: { children: ReactNode }) {
   useEffect(() => () => { if (timer.current) clearTimeout(timer.current); }, []);
 
   const setRole = useCallback((next: RoleId) => {
+    if (!session.demo) return;   // identity is not client-switchable when signed in
     setRoleState(next);
     setDrawer(null);
     setModal(null);
-  }, []);
+  }, [session.demo]);
 
   const closeDrawer = useCallback(() => setDrawer(null), []);
   const closeModal = useCallback(() => setModal(null), []);
@@ -101,12 +116,12 @@ export function UiProvider({ children }: { children: ReactNode }) {
   }, [router, say]);
 
   const value = useMemo<UiState>(() => ({
-    role, setRole, pillar, setPillar,
+    session, role, setRole, pillar, setPillar,
     toast, say,
     drawer, openDrawer: setDrawer, closeDrawer,
     modal, openModal: setModal, closeModal,
     demo, startDemo: () => goDemo(0), goDemo, endDemo: () => goDemo(-1),
-  }), [role, setRole, pillar, toast, say, drawer, closeDrawer, modal, closeModal, demo, goDemo]);
+  }), [session, role, setRole, pillar, toast, say, drawer, closeDrawer, modal, closeModal, demo, goDemo]);
 
   return <UiContext.Provider value={value}>{children}</UiContext.Provider>;
 }

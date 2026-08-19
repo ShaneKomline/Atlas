@@ -17,12 +17,11 @@ import { useRouter } from 'next/navigation';
 import { useCallback, useMemo, useRef, useState } from 'react';
 import { CC_FEED, WIZARD_GROUPS, WIZARD_STEPS } from '@/data';
 import type { Field, FieldGroup } from '@/data/types';
-import {
-  CONFIDENCE_BADGE, formKeyFor, type ExtractedField, type ExtractionResult,
-} from '@/lib/screening/fields';
+import { formKeyFor, type ExtractedField, type ExtractionResult } from '@/lib/screening/fields';
+import { createScreening } from '@/server/actions';
+import { ConfirmationGate, gateMessage, type GateRow } from './ConfirmationGate';
 import { can, roleById } from '@/lib/roles';
 import { ROUTES } from '@/lib/routes';
-import { Badge } from '@/components/ui/Badge';
 import { Button } from '@/components/ui/Button';
 import { useUi } from '@/components/ui/UiProvider';
 
@@ -38,7 +37,8 @@ const TEXTUAL = /\.(txt|md|csv)$/i;
 
 export function ScreeningWizard({ initialStep }: { initialStep: number }) {
   const router = useRouter();
-  const { role, say, openModal, closeModal } = useUi();
+  const { role, session, say, openModal, closeModal } = useUi();
+  const connected = !session.demo;
 
   const [step, setStep] = useState(Math.min(Math.max(initialStep, 1), 4));
   const [form, setForm] = useState(DEFAULT_FORM);
@@ -56,6 +56,36 @@ export function ScreeningWizard({ initialStep }: { initialStep: number }) {
 
   const mayConfirm = can(role, 'confirmScreening');
   const allConfirmed = extracted.length > 0 && extracted.every((_, i) => confirmed[i]);
+
+  /**
+   * Persists the draft when connected: the screening becomes a row immediately,
+   * so a half-finished intake survives a closed tab and shows up in the queue.
+   */
+  const persistExtraction = useCallback(async (result: ExtractionResult) => {
+    const valueFor = (needle: string) =>
+      result.fields.find((f) => f.field.toLowerCase().includes(needle))?.value;
+
+    const saved = await createScreening({
+      projectName: valueFor('project name') ?? 'Untitled project',
+      city: valueFor('city'),
+      stateCode: valueFor('state')?.slice(0, 2).toUpperCase(),
+      reviewingAgency: valueFor('agency'),
+      intakeSource: result.source.startsWith('ConstructConnect')
+        ? 'constructconnect'
+        : result.aiUsed ? 'upload' : 'manual',
+      sourceRef: result.source,
+      externalId: /CC-\d+/.exec(result.source)?.[0],
+      fields: result.fields.map((f) => ({ ...f, source: result.source })),
+    });
+
+    if (saved.ok && saved.id) {
+      say(saved.message);
+      router.push(ROUTES.confirm(saved.id));
+      return true;
+    }
+    say(saved.message);
+    return false;
+  }, [router, say]);
 
   /** Applies a draft: fills the form, stages the rows unconfirmed, jumps to the gate. */
   const applyExtraction = useCallback((result: ExtractionResult, sourceNames: string[]) => {
@@ -81,6 +111,17 @@ export function ScreeningWizard({ initialStep }: { initialStep: number }) {
     );
   }, [say]);
 
+  /** Route the draft to the database when connected, or hold it in memory. */
+  const receiveExtraction = useCallback(async (result: ExtractionResult, names: string[]) => {
+    if (connected) {
+      setBusy('Saving the intake…');
+      const stored = await persistExtraction(result);
+      setBusy('');
+      if (stored) return;   // navigated to the stored screening's gate
+    }
+    applyExtraction(result, names);
+  }, [connected, persistExtraction, applyExtraction]);
+
   const runExtraction = useCallback(async (
     kind: 'upload' | 'url' | 'constructconnect',
     sourceName: string,
@@ -94,12 +135,12 @@ export function ScreeningWizard({ initialStep }: { initialStep: number }) {
         body: JSON.stringify({ kind, sourceName, text }),
       });
       if (!response.ok) throw new Error(String(response.status));
-      applyExtraction((await response.json()) as ExtractionResult, sourceNames);
+      await receiveExtraction((await response.json()) as ExtractionResult, sourceNames);
     } catch {
       setBusy('');
       say('The document reader could not be reached — enter the intake manually.');
     }
-  }, [applyExtraction, say]);
+  }, [receiveExtraction, say]);
 
   const handleFiles = useCallback((picked: File[]) => {
     if (picked.length === 0) return;
@@ -174,16 +215,21 @@ export function ScreeningWizard({ initialStep }: { initialStep: number }) {
 
   const groups = (WIZARD_GROUPS[String(step)] ?? []) as FieldGroup[];
 
-  const validMessage = useMemo(() => {
-    if (step < 4) return `Step ${step} of 4 · required fields marked * · draft autosaved`;
-    if (extracted.length === 0) {
-      return 'Drop a document above to let AI draft the intake — or skip and analyze the form as entered.';
-    }
-    const done = extracted.filter((_, i) => confirmed[i]).length;
-    return allConfirmed
-      ? `All ${extracted.length} extracted values confirmed. Ready to analyze.`
-      : `${extracted.length - done} value(s) still need human confirmation before analysis.`;
-  }, [step, extracted, confirmed, allConfirmed]);
+  const gateRows: GateRow[] = extracted.map((row, index) => ({
+    key: String(index),
+    field: row.field,
+    value: row.value,
+    source: source ?? files[0] ?? 'upload',
+    confidence: row.confidence,
+    confirmed: Boolean(confirmed[index]),
+  }));
+
+  const validMessage = useMemo(
+    () => (step < 4
+      ? `Step ${step} of 4 · required fields marked * · draft autosaved`
+      : gateMessage(gateRows)),
+    [step, gateRows],
+  );
 
   const analyze = () => {
     // The gate, enforced rather than merely displayed.
@@ -321,14 +367,14 @@ export function ScreeningWizard({ initialStep }: { initialStep: number }) {
 
       {step === 4 ? (
         <ConfirmationGate
-          extracted={extracted}
-          confirmed={confirmed}
-          source={source}
+          rows={gateRows}
           note={note}
-          files={files}
           mayConfirm={mayConfirm}
-          roleLabel={roleById(role).label}
-          onToggle={(index) => setConfirmed((prev) => ({ ...prev, [index]: !prev[index] }))}
+          actorLabel={session.demo ? roleById(role).label : session.actor}
+          onToggle={(row) => {
+            const index = Number(row.key);
+            setConfirmed((prev) => ({ ...prev, [index]: !prev[index] }));
+          }}
           onConfirmAll={() => {
             setConfirmed(Object.fromEntries(extracted.map((_, i) => [i, true])));
             say(`All extracted values confirmed by ${roleById(role).label} (demo)`);
@@ -472,106 +518,5 @@ function FeedTable({ onImport }: { onImport: (id: string) => void }) {
         </tbody>
       </table>
     </div>
-  );
-}
-
-/** Step 4 — the confirmation gate (§5.6). */
-function ConfirmationGate({
-  extracted, confirmed, source, note, files, mayConfirm, roleLabel, onToggle, onConfirmAll,
-}: {
-  extracted: ExtractedField[];
-  confirmed: Record<number, boolean>;
-  source: string | null;
-  note: string | null;
-  files: string[];
-  mayConfirm: boolean;
-  roleLabel: string;
-  onToggle: (index: number) => void;
-  onConfirmAll: () => void;
-}) {
-  return (
-    <section className="rounded-panel border border-line-200 bg-surface">
-      <header className="flex flex-wrap items-start justify-between gap-[10px] border-b border-line-100 px-[14px] py-[11px]">
-        <div className="min-w-0 max-w-[680px]">
-          <h2 className="text-panel font-bold text-ink-900">
-            Confirm extracted values — AI has no approval authority
-          </h2>
-          <p className="mt-[4px] text-meta leading-[1.6] text-ink-400">
-            Every value below is a draft with its named source and a confidence level. Analysis is
-            blocked until a person confirms each one; confirming records you, {roleLabel}, as the
-            confirming user.
-          </p>
-        </div>
-        {extracted.length > 0 && mayConfirm ? (
-          <Button onClick={onConfirmAll}>Confirm all</Button>
-        ) : null}
-      </header>
-
-      {note ? (
-        <p className="border-b border-line-100 bg-[#FFF9EC] px-[14px] py-[8px] text-meta text-[#7A4A08]">
-          {note}
-        </p>
-      ) : null}
-
-      {extracted.length === 0 ? (
-        <p className="px-[14px] py-[13px] text-cell text-ink-400">
-          Nothing has been extracted yet. Return to step 1 to drop a document, paste a project link,
-          or import from ConstructConnect — or enter the intake by hand on steps 1–3.
-        </p>
-      ) : (
-        <div className="table-scroll">
-          <table className="w-full border-collapse text-cell">
-            <thead>
-              <tr>
-                {['Field', 'Extracted value', 'Source', 'Confidence', 'Confirmation'].map((label) => (
-                  <th
-                    key={label}
-                    scope="col"
-                    className="border-b border-line-200 px-[14px] py-[7px] text-left text-thead font-bold tracking-[0.4px] whitespace-nowrap text-ink-300 uppercase"
-                  >
-                    {label}
-                  </th>
-                ))}
-              </tr>
-            </thead>
-            <tbody>
-              {extracted.map((row, index) => {
-                const ok = Boolean(confirmed[index]);
-                const [bg, fg] = CONFIDENCE_BADGE[row.confidence];
-                return (
-                  <tr key={`${row.field}-${index}`}>
-                    <td className="border-b border-line-050 px-[14px] py-[8px] align-top font-semibold text-ink-900">{row.field}</td>
-                    <td className="border-b border-line-050 px-[14px] py-[8px] align-top">{row.value}</td>
-                    <td className="border-b border-line-050 px-[14px] py-[8px] align-top text-meta text-ink-400">
-                      {source ?? files[0] ?? 'upload'}
-                    </td>
-                    <td className="border-b border-line-050 px-[14px] py-[8px] align-top">
-                      <Badge bg={bg} fg={fg}>{row.confidence}</Badge>
-                    </td>
-                    <td className="border-b border-line-050 px-[14px] py-[8px] align-top">
-                      <button
-                        type="button"
-                        onClick={() => onToggle(index)}
-                        disabled={!mayConfirm}
-                        aria-pressed={ok}
-                        title={mayConfirm ? undefined : 'Your role cannot confirm intake values.'}
-                        className="rounded-[5px] border px-[9px] py-[4px] text-meta font-bold whitespace-nowrap disabled:cursor-not-allowed disabled:opacity-45"
-                        style={{
-                          borderColor: ok ? '#CDE6DA' : '#0E7490',
-                          backgroundColor: ok ? '#F4FAF7' : '#FFFFFF',
-                          color: ok ? '#0F7B4F' : '#0E7490',
-                        }}
-                      >
-                        {ok ? '✓ Confirmed' : 'Confirm'}
-                      </button>
-                    </td>
-                  </tr>
-                );
-              })}
-            </tbody>
-          </table>
-        </div>
-      )}
-    </section>
   );
 }

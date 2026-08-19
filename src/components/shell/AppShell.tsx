@@ -18,7 +18,9 @@ import { DrawerHost } from '@/components/ui/Drawer';
 import { ModalHost } from '@/components/ui/Modal';
 import { ToastHost } from '@/components/ui/Toast';
 
-export function AppShell({ children }: { children: ReactNode }) {
+export function AppShell({
+  children, demo,
+}: { children: ReactNode; demo: boolean }) {
   return (
     <>
       <a
@@ -34,6 +36,7 @@ export function AppShell({ children }: { children: ReactNode }) {
           the content; wide tables scroll inside their own panel (§8). */}
       <div className="flex min-h-dvh flex-col pl-sidebar max-[1100px]:pl-0">
         <Topbar />
+        {demo ? <DemoBanner /> : null}
         <main id="screen" className="flex-1">
           {children}
         </main>
@@ -44,6 +47,28 @@ export function AppShell({ children }: { children: ReactNode }) {
       <ToastHost />
       <GuidedDemo />
     </>
+  );
+}
+
+/**
+ * Says plainly that this deployment has no database behind it. Without this, a
+ * demo instance looks identical to the real one right up until someone relies on
+ * a confirmation that was never saved.
+ */
+function DemoBanner() {
+  return (
+    <div
+      role="status"
+      className="flex flex-wrap items-baseline gap-x-[8px] gap-y-[2px] border-b border-[#F0D8AE] bg-[#FDF1DF] px-[22px] py-[7px]"
+    >
+      <span className="text-kicker font-extrabold tracking-[0.6px] text-[#B45309] uppercase">
+        Demo mode
+      </span>
+      <span className="text-meta leading-[1.55] text-[#7A4A08]">
+        Not connected to a database — showing the design dataset. Nothing you do here is saved,
+        and the role selector is a preview of permissions rather than a sign-in.
+      </span>
+    </div>
   );
 }
 

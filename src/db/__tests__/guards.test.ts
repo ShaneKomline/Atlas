@@ -21,19 +21,19 @@ test('invariant 1: AI extraction may never move an official status', () => {
 });
 
 test('invariant 1: a UI write still needs a named confirming user', () => {
-  assert.equal(guardStandingWrite({ role: 'eng', confirmedBy: '', source: 'ui' }).ok, false);
-  assert.equal(guardStandingWrite({ role: 'eng', confirmedBy: null, source: 'ui' }).ok, false);
+  assert.equal(guardStandingWrite({ role: 'engineering', confirmedBy: '', source: 'ui' }).ok, false);
+  assert.equal(guardStandingWrite({ role: 'engineering', confirmedBy: null, source: 'ui' }).ok, false);
 });
 
 test('invariant 1: Sales and view-only roles cannot move a status; Regulatory and Admin can', () => {
-  for (const role of ['sales', 'exec', 'read', 'rnd'] as const) {
+  for (const role of ['sales', 'executive', 'readonly', 'rnd'] as const) {
     assert.equal(
       guardStandingWrite({ role, confirmedBy: 'A. Person', source: 'ui' }).ok,
       false,
       `${role} must not be able to move an official status`,
     );
   }
-  for (const role of ['eng', 'admin', 'shane'] as const) {
+  for (const role of ['engineering', 'admin', 'director'] as const) {
     assert.equal(
       guardStandingWrite({ role, confirmedBy: 'A. Person', source: 'ui' }).ok,
       true,
@@ -97,7 +97,7 @@ test('invariant 5: records expiring within 180 days are flagged, later ones are 
 
 test('enforce() throws rather than letting a violation pass silently', () => {
   assert.throws(
-    () => enforce(guardStandingWrite({ role: 'read', confirmedBy: 'x', source: 'ui' })),
+    () => enforce(guardStandingWrite({ role: 'readonly', confirmedBy: 'x', source: 'ui' })),
     InvariantError,
   );
   assert.doesNotThrow(() =>
