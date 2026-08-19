@@ -32,7 +32,9 @@ export const ROUTES = {
   result: (id = DEMO_SCREENING_ID) => route(`/screening/${id}/result`),
   memo: (id = DEMO_SCREENING_ID) => route(`/screening/${id}/memo`),
   answers: route('/answers'),
-  lab: (track?: string) => route(track === 'newdev' ? '/lab?track=newdev' : '/lab'),
+  lab: (track?: string) =>
+    route(track && track !== 'existing' ? `/lab?track=${track}` : '/lab'),
+  workstream: (id: string) => route(`/lab/workstream/${id}`),
   prog: (id: string) => route(`/program/${id}`),
   products: route('/products'),
   meetings: route('/meetings'),

@@ -17,33 +17,14 @@ import { Action } from '@/components/ui/Action';
 import { Badge } from '@/components/ui/Badge';
 import { PanelGrid } from '@/components/ui/Panel';
 
-export type LabTrack = 'existing' | 'newdev';
+export type LabTrack = 'existing' | 'newdev' | 'delivery';
 
-export function LabPipeline({ track }: { track: LabTrack }) {
+export function LabPipeline({ track }: { track: Exclude<LabTrack, 'delivery'> }) {
   const board = LAB_BOARDS[track];
 
   return (
     <>
-      <nav aria-label="Pipeline board">
-        <ul className="flex flex-wrap gap-[6px]">
-          {board.tabs.map((tab, i) => {
-            const target: LabTrack = i === 0 ? 'existing' : 'newdev';
-            const on = target === track;
-            return (
-              <li key={tab.label}>
-                <Link
-                  href={ROUTES.lab(target)}
-                  aria-current={on ? 'true' : undefined}
-                  className="inline-block rounded-[5px] border px-[11px] py-[6px] text-cell font-semibold transition-colors duration-200"
-                  style={{ borderColor: tab.bd, backgroundColor: tab.bg, color: tab.fg }}
-                >
-                  {tab.label} <span className="opacity-75">{tab.count}</span>
-                </Link>
-              </li>
-            );
-          })}
-        </ul>
-      </nav>
+      <LabTabs track={track} tabs={board.tabs} />
 
       <ul className="grid gap-[10px] [grid-template-columns:repeat(3,minmax(0,1fr))] max-[1200px]:[grid-template-columns:repeat(2,minmax(0,1fr))] max-[800px]:[grid-template-columns:minmax(0,1fr)]">
         {board.cards.map((card) => (
@@ -88,5 +69,49 @@ export function LabPipeline({ track }: { track: LabTrack }) {
 
       <PanelGrid panels={PANELS.lab ?? []} />
     </>
+  );
+}
+
+/**
+ * The board selector, with the executive delivery dashboard alongside the two
+ * portfolio boards. Shared so the dashboard route renders the same nav.
+ */
+export function LabTabs({
+  track, tabs,
+}: {
+  track: LabTrack;
+  tabs?: { label: string; count: string; bd: string; bg: string; fg: string }[];
+}) {
+  const items: { id: LabTrack; label: string; count: string }[] = [
+    { id: 'existing', label: 'Existing products', count: tabs?.[0]?.count ?? '' },
+    { id: 'newdev', label: 'New development', count: tabs?.[1]?.count ?? '' },
+    { id: 'delivery', label: 'Delivery dashboard', count: '' },
+  ];
+
+  return (
+    <nav aria-label="Pipeline board">
+      <ul className="flex flex-wrap gap-[6px]">
+        {items.map((item) => {
+          const on = item.id === track;
+          return (
+            <li key={item.id}>
+              <Link
+                href={ROUTES.lab(item.id)}
+                aria-current={on ? 'true' : undefined}
+                className="inline-block rounded-[5px] border px-[11px] py-[6px] text-cell font-semibold transition-colors duration-200"
+                style={{
+                  borderColor: on ? '#0E7490' : '#D8E0E8',
+                  backgroundColor: on ? '#0E7490' : '#FFFFFF',
+                  color: on ? '#FFFFFF' : '#334155',
+                }}
+              >
+                {item.label}
+                {item.count ? <span className="opacity-75"> {item.count}</span> : null}
+              </Link>
+            </li>
+          );
+        })}
+      </ul>
+    </nav>
   );
 }

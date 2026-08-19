@@ -308,6 +308,119 @@ begin;
 rollback;
 
 \echo ''
+\echo '─── A milestone date becomes a commitment only when a person makes it ───'
+
+begin;
+  select become('00000000-0000-0000-0000-00000000000a');
+  do $$
+  declare wid text := 'test-ws'; mid uuid; blocked boolean := false; basis date_basis;
+  begin
+    insert into rd_workstream (id, name, status) values (wid, 'Test workstream', 'early_stage');
+    insert into rd_milestone (workstream_id, label, target_date, date_basis)
+      values (wid, 'Design sprint', '2026-09-10', 'estimate') returning id into mid;
+
+    -- A date with no date at all cannot be committed.
+    begin
+      update rd_milestone set date_basis = 'committed', target_date = null, committed_by = 'D. Director'
+        where id = mid;
+    exception when others then blocked := true;
+    end;
+    perform test_report('A milestone cannot be committed without a date', blocked);
+
+    -- Committing in someone else's name is refused.
+    blocked := false;
+    begin
+      update rd_milestone set date_basis = 'committed', committed_by = 'Someone Else' where id = mid;
+    exception when others then blocked := true;
+    end;
+    perform test_report('A date cannot be committed in another person''s name', blocked);
+
+    -- Properly committed by a role that holds advance_gate.
+    update rd_milestone set date_basis = 'committed', committed_by = 'D. Director' where id = mid;
+    perform test_report('Director can commit a milestone date',
+      (select committed_at from rd_milestone where id = mid) is not null,
+      'committed_at stamped by the database');
+
+    -- Downgrading to an estimate is always allowed and clears the commitment.
+    update rd_milestone set date_basis = 'estimate' where id = mid;
+    select date_basis into basis from rd_milestone where id = mid;
+    perform test_report('Admitting a date is soft is always allowed',
+      basis = 'estimate'
+      and (select committed_by from rd_milestone where id = mid) is null,
+      'commitment cleared');
+  end $$;
+rollback;
+
+begin;
+  select become('00000000-0000-0000-0000-00000000000b');
+  do $$
+  declare wid text := 'test-ws2'; mid uuid; blocked boolean := false;
+  begin
+    set local role postgres;                      -- set up as owner
+    insert into rd_workstream (id, name, status) values (wid, 'Test 2', 'early_stage');
+    insert into rd_milestone (workstream_id, label, target_date, date_basis)
+      values (wid, 'Sprint', '2026-09-10', 'estimate') returning id into mid;
+    perform become('00000000-0000-0000-0000-00000000000b');
+
+    begin
+      update rd_milestone set date_basis = 'committed', committed_by = 'S. Seller' where id = mid;
+      blocked := not exists (select 1 from rd_milestone where id = mid and date_basis = 'committed');
+    exception when others then blocked := true;
+    end;
+    perform test_report('Sales cannot commit a milestone date', blocked);
+  end $$;
+rollback;
+
+begin;
+  do $$
+  declare wid text := 'test-ws3'; mid uuid; blocked boolean := false;
+  begin
+    insert into rd_workstream (id, name, status) values (wid, 'Test 3', 'early_stage');
+    -- No auth.uid() at all — an unattended job trying to commit a date.
+    begin
+      insert into rd_milestone (workstream_id, label, target_date, date_basis, committed_by)
+        values (wid, 'Sprint', '2026-09-10', 'committed', 'automation');
+    exception when others then blocked := true;
+    end;
+    perform test_report('An unattended job cannot commit a date', blocked);
+  end $$;
+rollback;
+
+\echo ''
+\echo '─── A transcript proposes; it never commits ───'
+
+begin;
+  select become('00000000-0000-0000-0000-00000000000a');
+  do $$
+  declare wid text := 'test-ws4'; mid uuid; mtg uuid; fid uuid; f meeting_fact; basis date_basis;
+  begin
+    insert into rd_workstream (id, name, status) values (wid, 'Test 4', 'early_stage');
+    insert into rd_milestone (workstream_id, label, state, date_basis)
+      values (wid, 'Rig setup', 'active', 'not_baselined') returning id into mid;
+    insert into meeting (title, source) values ('XP huddle', 'plaud') returning id into mtg;
+
+    insert into meeting_fact
+      (meeting_id, claim, kind, affects_workstream_id, affects_milestone_id, proposed_change, state)
+    values (mtg, 'Stuart said the rig will be ready Sep 2', 'status_claim', wid, mid,
+            '{"target_date":"2026-09-02","state":"done"}'::jsonb, 'confirmed')
+    returning id into fid;
+
+    select * into f from meeting_fact where id = fid;
+    perform test_report('A meeting fact arrives staged, whatever the caller asked for',
+      f.state = 'staged', 'forced to ' || f.state);
+
+    update meeting_fact set state = 'confirmed' where id = fid;
+    perform apply_meeting_fact(fid);
+
+    select date_basis into basis from rd_milestone where id = mid;
+    perform test_report('A confirmed transcript fact can move a date only to estimate',
+      basis = 'estimate', 'basis is now ' || basis);
+    perform test_report('The proposed state change was applied',
+      (select state from rd_milestone where id = mid) = 'done');
+  end $$;
+rollback;
+
+\echo ''
 \echo '─── Anonymous access ───'
 
 begin;

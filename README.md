@@ -15,7 +15,9 @@ npm run dev        # http://localhost:3000
 
 Runs with no configuration in **demo mode**. To stand up the real thing — a
 Supabase project for storage and sign-in, and a Vercel URL — follow
-**[SETUP.md](SETUP.md)**.
+**[SETUP.md](SETUP.md)**. For how the R&D dashboard stays current from meeting
+recordings and your own data, see
+**[docs/KEEPING-IT-CURRENT.md](docs/KEEPING-IT-CURRENT.md)**.
 
 | Script | What it does |
 |---|---|
@@ -25,6 +27,7 @@ Supabase project for storage and sign-in, and a Vercel URL — follow
 | `npm run typecheck` / `lint` | TypeScript and ESLint |
 | `npm run extract` | Re-read the design dataset out of the prototype |
 | `npm run db:seed:sql` | Regenerate `supabase/seed.sql` from that dataset |
+| `npm run db:seed:rd` | Regenerate the R&D delivery seed from `src/data/rd-delivery.ts` |
 
 ## Two modes
 
@@ -111,7 +114,29 @@ src/
 `/` · `/map/:state?env=` · `/registries?type=` · `/opportunities` ·
 `/initiative/:id` · `/screening/new?step=` · `/screening/:id/confirm` ·
 `/screening/:id/result` · `/screening/:id/memo` · `/decisions` · `/answers` ·
-`/lab?track=` · `/program/:id` · `/products` · `/meetings` · `/data` · `/reports`
+`/lab?track=existing|newdev|delivery` · `/lab/workstream/:id` · `/program/:id` ·
+`/products` · `/meetings` · `/data` · `/reports`
+
+## The R&D delivery dashboard
+
+`/lab?track=delivery` implements the executive delivery deck: three workstreams
+with their evidence-milestone chains, next proof point and honest delivery
+outlook, and `/lab/workstream/:id` for the detail.
+
+Its one structural idea is that a date's *standing* is data. The deck was careful
+to separate "September 10th design gate committed" from "~Sep 2 remains a planning
+estimate" and "prototype date is not baselined" — the distinction that makes the
+page worth an executive's trust, and the first thing to erode once a plan starts
+being repeated. So `date_basis` is a column, and a trigger requires a named person
+holding the R&D or Director role to promote a date to `committed`. No import, no
+transcript and no scheduled job can do it; the trigger rejected this dashboard's
+own seed script on the first run.
+
+Meeting transcripts (Plaud, Teams) can be posted to `/api/meetings/ingest`, where
+Claude drafts proposed milestone changes that land **staged**, each carrying the
+words from the transcript it rests on. Confirming one applies it and names the
+confirmer — and a confirmed transcript fact can still only move a date as an
+*estimate*. See [docs/KEEPING-IT-CURRENT.md](docs/KEEPING-IT-CURRENT.md).
 
 ---
 

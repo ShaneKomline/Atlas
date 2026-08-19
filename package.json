@@ -5,6 +5,7 @@
   "description": "AquaShield Atlas \u2014 regulatory & lab market-access platform",
   "scripts": {
     "build": "next build",
+    "db:seed:rd": "node scripts/generate-rd-delivery-sql.mjs",
     "db:seed:sql": "node scripts/generate-seed-sql.mjs",
     "db:verify": "bash scripts/verify-db.sh",
     "dev": "next dev",

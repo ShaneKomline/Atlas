@@ -56,6 +56,7 @@ done
 echo ""
 echo "Applying the seed…"
 psql "$URL" -v ON_ERROR_STOP=1 -q -f "$ROOT/supabase/seed.sql"
+psql "$URL" -v ON_ERROR_STOP=1 -q -f "$ROOT/supabase/seed-rd-delivery.sql"
 psql "$URL" -t -c "select '  ' || count(*) || ' registries, '
   || (select count(*) from approval_record) || ' approval records ('
   || (select count(*) from approval_record where confirmed_by is null) || ' unconfirmed), '
