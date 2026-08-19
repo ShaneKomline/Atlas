@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <style>
+    doc-page:not(:defined){visibility:hidden}
+    * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    * { animation-delay:-99s !important; animation-duration:.001s !important; animation-iteration-count:1 !important; animation-fill-mode:both !important; animation-play-state:running !important; transition-duration:0s !important; }
+    body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; color:#1E293B; }
+    a { color:#0E7490; text-decoration:none; }
+    a:hover { color:#0C6076; text-decoration:underline; }
+    .keep { break-inside: avoid; }
+    th, td { orphans:3; widows:3; }
+  </style>
+  <script src="./doc-page.js"></script>
+</helmet>
+
+<doc-page margin="0.75in">
+  <div slot="footer" style="display:flex;justify-content:space-between;font-size:9px;color:#7C8B9C;padding:0 0.75in 0.35in">
+    <span>Komline — AquaShield Atlas · prototype briefing</span><span>Confidential · demo data</span>
+  </div>
+
+  <div style="border-bottom:3px solid #0E7490;padding-bottom:18px;margin-bottom:22px">
+    <div style="font-size:11px;font-weight:800;letter-spacing:1.2px;color:#0E7490">KOMLINE · REGULATORY &amp; LAB OPERATING SYSTEM</div>
+    <h1 style="font-size:30px;font-weight:800;color:#0B2239;margin:8px 0 6px;letter-spacing:-0.5px">AquaShield Atlas — Prototype Briefing</h1>
+    <div style="font-size:13px;color:#475569;line-height:1.6;max-width:620px">One governed system for where AquaShield products may be sold, what it takes to keep and win those approvals, and how lab work turns into market access. Prepared for review with Jayesh · July 2026 · all commercial values are demo data.</div>
+  </div>
+
+  <h2 style="font-size:17px;font-weight:800;color:#0B2239;margin:0 0 8px">The one-sentence pitch</h2>
+  <p style="font-size:12.5px;line-height:1.65;margin:0 0 10px">Our stormwater products can only be sold where a government reviewer has approved them — and every state, county and highway department keeps its own list. Today that knowledge lives in spreadsheets and people's heads. Atlas puts it in one governed system: a single trustworthy answer to <em>"can we sell this here?"</em>, a ranked backlog of approvals to win, and a clear line from lab budgets to the markets they open.</p>
+  <div class="keep" style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 4px">
+    <div style="border:1px solid #DCE3EA;border-radius:8px;padding:12px 14px;background:#F7FAFC">
+      <div style="font-size:11px;font-weight:800;letter-spacing:0.6px;color:#0E7490">REGULATORY</div>
+      <div style="font-size:12px;line-height:1.6;color:#334155;margin-top:5px">Keeping and winning approvals: the national map, the 38-list registry directory, the graded opportunity backlog, project screening, and the controlled register that guardrails Sales.</div>
+    </div>
+    <div style="border:1px solid #DCE3EA;border-radius:8px;padding:12px 14px;background:#F7FAFC">
+      <div style="font-size:11px;font-weight:800;letter-spacing:0.6px;color:#0E7490">LAB &amp; R&amp;D</div>
+      <div style="font-size:12px;line-height:1.6;color:#334155;margin-top:5px">The testing that earns approvals: programs defending existing certifications, new development staged by the market value it unlocks, and program pages with money attached.</div>
+    </div>
+  </div>
+
+  <h2 style="break-before:page;font-size:17px;font-weight:800;color:#0B2239;margin:0 0 8px">The map — who decides, where we stand</h2>
+  <p style="font-size:12.5px;line-height:1.65;margin:0 0 10px">The Market Access Map colors each state by <strong>who controls the approval list</strong>, and marks <strong>our standing</strong> with a dot and record count. The truth is never a statewide yes/no — Texas alone holds two local approvals and one disputed state record.</p>
+  <table class="keep" style="width:100%;border-collapse:collapse;font-size:11.5px;margin:6px 0 14px">
+    <thead><tr style="background:#0B2239;color:#FFFFFF">
+      <th style="text-align:left;padding:7px 10px;font-size:10px;letter-spacing:0.5px">FILL · WHO DECIDES</th>
+      <th style="text-align:left;padding:7px 10px;font-size:10px;letter-spacing:0.5px">EXAMPLES</th>
+      <th style="text-align:left;padding:7px 10px;font-size:10px;letter-spacing:0.5px">WHAT IT MEANS FOR US</th>
+    </tr></thead>
+    <tbody>
+      <tr><td style="padding:7px 10px;border-bottom:1px solid #E8EDF2"><span style="display:inline-block;width:9px;height:9px;border-radius:2px;background:#21526E;margin-right:6px"></span><strong>Verification program</strong></td><td style="padding:7px 10px;border-bottom:1px solid #E8EDF2">WA (TAPE) · NJ (NJDEP)</td><td style="padding:7px 10px;border-bottom:1px solid #E8EDF2">Lab-verified designations; the strongest currency — many states accept them by reciprocity.</td></tr>
+      <tr><td style="padding:7px 10px;border-bottom:1px solid #E8EDF2"><span style="display:inline-block;width:9px;height:9px;border-radius:2px;background:#6E9EBD;margin-right:6px"></span><strong>Statewide list / manual</strong></td><td style="padding:7px 10px;border-bottom:1px solid #E8EDF2">CA · VA · MN · RI · VT · MD · NC</td><td style="padding:7px 10px;border-bottom:1px solid #E8EDF2">One agency list or design-manual credit governs the whole state.</td></tr>
+      <tr><td style="padding:7px 10px;border-bottom:1px solid #E8EDF2"><span style="display:inline-block;width:9px;height:9px;border-radius:2px;background:#8B81B8;margin-right:6px"></span><strong>DOT approved-list gate</strong></td><td style="padding:7px 10px;border-bottom:1px solid #E8EDF2">OH · CT · OR (+ NYSDOT 738-01)</td><td style="padding:7px 10px;border-bottom:1px solid #E8EDF2">The highway QPL is the gate — Ohio's removal blocks $3.4M of projects.</td></tr>
+      <tr><td style="padding:7px 10px;border-bottom:1px solid #E8EDF2"><span style="display:inline-block;width:9px;height:9px;border-radius:2px;background:#CBA96B;margin-right:6px"></span><strong>County / municipal</strong></td><td style="padding:7px 10px;border-bottom:1px solid #E8EDF2">TX · TN · IN · KY · MO · MI · PA</td><td style="padding:7px 10px;border-bottom:1px solid #E8EDF2">Local desks decide: Harris County, Indianapolis, Nashville, St. Louis MSD…</td></tr>
+      <tr><td style="padding:7px 10px;border-bottom:1px solid #E8EDF2"><span style="display:inline-block;width:9px;height:9px;border-radius:2px;background:#74AC94;margin-right:6px"></span><strong>Reciprocity accepted</strong></td><td style="padding:7px 10px;border-bottom:1px solid #E8EDF2">DC (App. S) · Louisville (per Indy)</td><td style="padding:7px 10px;border-bottom:1px solid #E8EDF2">Existing NJDEP / TAPE records carry over — filings are paperwork, not testing.</td></tr>
+      <tr><td style="padding:7px 10px;border-bottom:1px solid #E8EDF2"><span style="display:inline-block;width:9px;height:9px;border-radius:2px;background:#EBEFF3;border:1px solid #D5DDE5;margin-right:6px"></span><strong>Case-by-case</strong></td><td style="padding:7px 10px;border-bottom:1px solid #E8EDF2">Most remaining states</td><td style="padding:7px 10px;border-bottom:1px solid #E8EDF2">No formal program; approved-equal submittals carry the WA/NJ evidence.</td></tr>
+    </tbody>
+  </table>
+  <div class="keep" style="display:flex;gap:14px;font-size:11px;color:#475569;flex-wrap:wrap;margin-bottom:4px">
+    <span><span style="display:inline-block;width:9px;height:9px;border-radius:50%;background:#0F7B4F;margin-right:5px"></span>On the list</span>
+    <span><span style="display:inline-block;width:9px;height:9px;border-radius:50%;background:#B45309;margin-right:5px"></span>Conditional / limited</span>
+    <span><span style="display:inline-block;width:9px;height:9px;border-radius:50%;background:#B91C1C;margin-right:5px"></span>Action needed (expired · disputed · rescinded)</span>
+    <span><span style="display:inline-block;width:9px;height:9px;border-radius:50%;background:#6D28D9;margin-right:5px"></span>In review / filing ready</span>
+  </div>
+
+  <h2 style="break-before:page;font-size:17px;font-weight:800;color:#0B2239;margin:0 0 8px">All 38 official lists, watched automatically</h2>
+  <p style="font-size:12.5px;line-height:1.65;margin:0 0 10px">Every agency publishes its approved-products list on its own website. The Registry Directory links to each one, shows Komline standing and competitor presence side by side, and a watcher connector re-checks each page on schedule — flagging a human when a list changes, never editing records itself. Highlights:</p>
+  <table style="width:100%;border-collapse:collapse;font-size:11px;margin:6px 0 12px">
+    <thead><tr style="background:#0B2239;color:#FFFFFF">
+      <th style="text-align:left;padding:6px 9px;font-size:10px;letter-spacing:0.5px">REGISTRY</th>
+      <th style="text-align:left;padding:6px 9px;font-size:10px;letter-spacing:0.5px">JURISDICTION</th>
+      <th style="text-align:left;padding:6px 9px;font-size:10px;letter-spacing:0.5px">KOMLINE STANDING</th>
+      <th style="text-align:left;padding:6px 9px;font-size:10px;letter-spacing:0.5px">ALSO ON THE LIST</th>
+    </tr></thead>
+    <tbody>
+      <tr><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2"><strong>WA Ecology — TAPE</strong></td><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2">Washington</td><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2;color:#B45309">3 GULDs · O&amp;M testing conditions due 2027–28</td><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2">Contech · Hydro · Bio Clean · ADS</td></tr>
+      <tr><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2"><strong>NJDEP certified MTDs</strong></td><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2">New Jersey + reciprocity hub</td><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2;color:#0F7B4F">3 certifications incl. XP (Sep 2025)</td><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2">Contech · StormTrap · ADS</td></tr>
+      <tr><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2"><strong>CA trash full-capture (CASQA tables)</strong></td><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2">California</td><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2;color:#0F7B4F">Aqua-Swirl certified since 2017</td><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2">Contech CDS · Bio Clean · Oldcastle</td></tr>
+      <tr><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2"><strong>VA DEQ BMP Clearinghouse + Fairfax Co.</strong></td><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2">Virginia</td><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2;color:#0F7B4F">4 approval letters (2022)</td><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2">Filterra · Contech · Hydro</td></tr>
+      <tr><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2"><strong>RIDEM approved MTDs</strong></td><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2">Rhode Island</td><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2;color:#0F7B4F">Certified through Feb 2029</td><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2">Contech · Hydro</td></tr>
+      <tr><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2"><strong>Indianapolis SQU guide</strong></td><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2">Marion Co., IN (anchor for Louisville)</td><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2;color:#0F7B4F">Xcelerator on Table 1</td><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2">Contech · Bio Clean · Hydro</td></tr>
+      <tr><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2"><strong>Ohio DOT QPL</strong></td><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2">Ohio highways + municipal</td><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2;color:#B91C1C">REMOVED Nov 2023 — reinstatement in flight</td><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2">Contech · Hydro · Oldcastle</td></tr>
+      <tr><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2"><strong>WI DSPS product approvals</strong></td><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2">Wisconsin</td><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2;color:#B91C1C">EXPIRED Sep 2024 — $125 renewal open</td><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2">Contech · Hydro (current)</td></tr>
+      <tr><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2"><strong>DC DOEE Appendix S</strong></td><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2">Washington, DC</td><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2;color:#6D28D9">Filing ready via NJDEP reciprocity</td><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2">Contech · Hydro (through)</td></tr>
+      <tr><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2"><strong>NC DEQ / NEST</strong></td><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2">North Carolina</td><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2;color:#6D28D9">NEST cohort decision 15 Sep 2026</td><td style="padding:6px 9px;border-bottom:1px solid #E8EDF2">No manufacturer holds a clean listing</td></tr>
+    </tbody>
+  </table>
+  <div class="keep" style="border-left:3px solid #2FB3C4;background:#F8FAFC;padding:9px 12px;font-size:11.5px;line-height:1.6;color:#334155">
+    <strong>Guardrail:</strong> the agency's live page is always the controlling source — Atlas links to it, never replaces it. Watcher diffs stage changes; only a named reviewer moves an official status.
+  </div>
+
+  <h2 style="break-before:page;font-size:17px;font-weight:800;color:#0B2239;margin:0 0 8px">The money list — approvals as a ranked backlog</h2>
+  <p style="font-size:12.5px;line-height:1.65;margin:0 0 10px">Twenty opportunities graded 1–5 by difficulty, each with an owner, next action, due date and revenue impact. Tier 1 is pure paperwork; Tier 5 is multi-year field programs. Examples:</p>
+  <ul style="font-size:12px;line-height:1.7;margin:0 0 12px;padding-left:20px">
+    <li><strong>Wisconsin renewal (Tier 1)</strong> — a $125 fee and forms reopens the state; expired Sep 2024.</li>
+    <li><strong>DC Appendix S filing (Tier 1)</strong> — NJDEP reciprocity makes it paperwork; packages assembled.</li>
+    <li><strong>Ohio DOT reinstatement (Tier 2, $3.4M)</strong> — removed over a "manufacturer of record" technicality; Jensen signature letter in the loop, stage tracker and checklist live in Atlas.</li>
+    <li><strong>Oregon DOT QPL (Tier 2)</strong> — May 2026 submission absent from the July list; status chase due 31 Jul, flagged by the watcher.</li>
+    <li><strong>NC NEST cohort (Tier 4)</strong> — the emerging blanket-approval pathway; decision 15 Sep 2026.</li>
+  </ul>
+
+  <h2 style="font-size:17px;font-weight:800;color:#0B2239;margin:14px 0 8px">Project screening — minutes, not email chains</h2>
+  <p style="font-size:12.5px;line-height:1.65;margin:0 0 8px">A salesperson gets a lead and needs to know: can we play, with which product, at what size? Three ways in — drop the spec PDF, paste a project link (ConstructConnect or an agency page) for AI to read, or import from the live ConstructConnect feed (the same connector Jason's Power BI reads, alongside Salesforce).</p>
+  <ol style="font-size:12px;line-height:1.7;margin:0 0 10px;padding-left:20px">
+    <li><strong>AI drafts</strong> — extracted values stage with source and confidence; analysis is blocked until a person confirms each one. AI never has approval authority.</li>
+    <li><strong>Five honest answers</strong> — eligibility, treatment fit, sizing (cfs from certified tables), commercial practicality, and what still needs human review. Never one vague "approved".</li>
+    <li><strong>A memo, not a hallway answer</strong> — one click produces a qualification memo with recommended path, alternatives, sources and named sign-offs.</li>
+  </ol>
+
+  <h2 style="break-before:page;font-size:17px;font-weight:800;color:#0B2239;margin:0 0 8px">Lab &amp; R&amp;D — the other half of the same machine</h2>
+  <p style="font-size:12.5px;line-height:1.65;margin:0 0 10px">Approvals are earned in the lab and expire without it. Atlas runs the lab pipeline on the same rails:</p>
+  <div class="keep" style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px">
+    <div style="border:1px solid #DCE3EA;border-radius:8px;padding:12px 14px">
+      <div style="font-size:11px;font-weight:800;letter-spacing:0.6px;color:#0E7490">PROTECT THE BASE</div>
+      <div style="font-size:12px;line-height:1.6;color:#334155;margin-top:5px">Programs defending existing certifications: NJDEP test sediment, multi-inlet redesign, and the WA O&amp;M field testing whose host site just fell through — a risk on the board, not in someone's head.</div>
+    </div>
+    <div style="border:1px solid #DCE3EA;border-radius:8px;padding:12px 14px">
+      <div style="font-size:11px;font-weight:800;letter-spacing:0.6px;color:#0E7490">OPEN NEW MARKETS</div>
+      <div style="font-size:12px;line-height:1.6;color:#334155;margin-top:5px">Next Gen HDS (~60 gpm/ft² target) and TP media blends (&gt;60% phosphorus). Each card shows stage gate, owner and the annual value the approval unlocks — e.g. Next Gen AP: $0.8–1.2M/yr.</div>
+    </div>
+  </div>
+  <p style="font-size:12.5px;line-height:1.65;margin:0 0 14px">The link is explicit: a lab budget request points at the verification gate it passes and the markets that gate opens. R&amp;D priorities are set by market-access value, not gut feel.</p>
+
+  <h2 style="font-size:17px;font-weight:800;color:#0B2239;margin:0 0 8px">Why the data can be trusted</h2>
+  <ul style="font-size:12px;line-height:1.7;margin:0 0 12px;padding-left:20px">
+    <li><strong>Controlled register</strong> — seeded by auditing the legacy spreadsheets: 23 corrections, each with before/after and source document. Disputed records (e.g. TCEQ Edwards Aquifer) automatically guardrail Sales.</li>
+    <li><strong>Named humans commit everything</strong> — AI extractions, watcher diffs and meeting summaries all stage for a named reviewer; verbal statements never change official status.</li>
+    <li><strong>Meetings become records</strong> — calls auto-transcribe, AI drafts summaries and action items, a person confirms them into the record.</li>
+    <li><strong>Connectors</strong> — Registry Watcher (38 lists), ConstructConnect (live feed + page reads), Salesforce mirror, document archive deep links.</li>
+  </ul>
+
+  <div class="keep" style="border:1px solid #DCE3EA;border-radius:8px;padding:13px 15px;background:#F7FAFC;margin-top:6px">
+    <div style="font-size:11px;font-weight:800;letter-spacing:0.6px;color:#0E7490">THE SCORECARD</div>
+    <div style="font-size:12px;line-height:1.65;color:#334155;margin-top:5px">A 90-day leadership view of what we control — corrections closed, filings submitted, confirmations obtained — ahead of what follows: approvals won, markets opened, revenue released. Regulatory work + lab work = markets.</div>
+  </div>
+</doc-page>
+
+</x-dc>
+</body>
+</html>
