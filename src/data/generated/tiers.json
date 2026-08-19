@@ -1,0 +1,32 @@
+{
+  "t1": [
+    "Tier 1 · Low-hanging fruit",
+    "Administrative only — forms, letters, fees. Weeks, not months.",
+    "#E7F3ED",
+    "#0F7B4F"
+  ],
+  "t2": [
+    "Tier 2 · Agency engagement",
+    "Package assembly and follow-through with existing evidence. No new data.",
+    "#E8F1F9",
+    "#1F6FB2"
+  ],
+  "t3": [
+    "Tier 3 · Data package needed",
+    "Existing or in-flight data must be assembled, reformatted or supplemented.",
+    "#FDF1DF",
+    "#B45309"
+  ],
+  "t4": [
+    "Tier 4 · Lab testing required",
+    "New bench or protocol lab work before submission.",
+    "#FDECE4",
+    "#C2410C"
+  ],
+  "t5": [
+    "Tier 5 · Field program · multi-year",
+    "Field verification or monitoring campaigns. Budget and seasons.",
+    "#FBE9E9",
+    "#B91C1C"
+  ]
+}

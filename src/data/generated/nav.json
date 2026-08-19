@@ -1,0 +1,80 @@
+[
+  {
+    "header": "OPERATE"
+  },
+  [
+    "command",
+    "Command Center",
+    "#2FB3C4",
+    null
+  ],
+  [
+    "decisions",
+    "Project Decisions",
+    "#2FB3C4",
+    5
+  ],
+  {
+    "header": "REGULATORY APPROVALS"
+  },
+  [
+    "market",
+    "Market Access Map",
+    "#4E9AD6",
+    null
+  ],
+  [
+    "registries",
+    "Registry Directory",
+    "#4E9AD6",
+    38
+  ],
+  [
+    "opps",
+    "Opportunity Board",
+    "#4E9AD6",
+    20
+  ],
+  [
+    "answers",
+    "Sales Quick Answers",
+    "#4E9AD6",
+    null
+  ],
+  {
+    "header": "LAB & R&D"
+  },
+  [
+    "lab",
+    "R&D Pipeline",
+    "#8FB8D6",
+    11
+  ],
+  [
+    "products",
+    "Products & Evidence",
+    "#8FB8D6",
+    null
+  ],
+  {
+    "header": "SYSTEM"
+  },
+  [
+    "meetings",
+    "Meeting Intelligence",
+    "#6E869B",
+    6
+  ],
+  [
+    "data",
+    "Data & Documents",
+    "#6E869B",
+    null
+  ],
+  [
+    "reports",
+    "Reports & Admin",
+    "#6E869B",
+    null
+  ]
+]

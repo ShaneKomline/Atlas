@@ -1,0 +1,5105 @@
+{
+  "odot": {
+    "data": {
+      "title": "Ohio DOT — SS 995 QPL reinstatement",
+      "subtitle": "Ohio DOT · Aqua-Swirl PCS (Jensen mfr of record) · Tier 1 · Low-hanging fruit · owner S. Decker",
+      "tierLabel": "Tier 1 · Low-hanging fruit",
+      "id": "odot",
+      "tier": "t1",
+      "sub": "Ohio DOT · Aqua-Swirl PCS (Jensen mfr of record)",
+      "status": "expired",
+      "value": "$3.4M",
+      "next": "Jensen manufacturer-of-record letter — C. Loading signature",
+      "owner": "S. Decker",
+      "due": "15 Aug 2026",
+      "state": "OH",
+      "why": "Removed Nov 2023 over manufacturer of record, not performance. NY DOT precedent: Jensen accepted with dimensional worksheets, no new testing."
+    },
+    "meta": [
+      {
+        "k": "Reviewing authority",
+        "v": "Ohio Department of Transportation",
+        "w": "600"
+      },
+      {
+        "k": "Product / configuration",
+        "v": "Aqua-Swirl PCS AS-4 / AS-6 / AS-8",
+        "w": "400"
+      },
+      {
+        "k": "Acceptance path",
+        "v": "Administrative QPL re-entry — no new testing indicated",
+        "w": "400"
+      },
+      {
+        "k": "Difficulty",
+        "v": "Tier 1 · Low-hanging fruit",
+        "w": "600"
+      },
+      {
+        "k": "Manufacturing source",
+        "v": "Jensen — Sandusky OH + Michigan · contact C. Loading",
+        "w": "400"
+      },
+      {
+        "k": "Source identifier",
+        "v": "QPL items 001804–1807 · removed 27 Nov 2023",
+        "w": "400"
+      },
+      {
+        "k": "Commercial sponsor",
+        "v": "Joe O’Brien — rep OH / IN / MI",
+        "w": "400"
+      },
+      {
+        "k": "Potential market value",
+        "v": "$3.4M (fictional demo value)",
+        "w": "600"
+      },
+      {
+        "k": "Submission target",
+        "v": "15 Aug 2026",
+        "w": "600"
+      },
+      {
+        "k": "Internal sign-off",
+        "v": "Justin (via Jason)",
+        "w": "400"
+      },
+      {
+        "k": "Agency contact",
+        "v": "R. Slaughter — existing relationship",
+        "w": "400"
+      },
+      {
+        "k": "Last verified",
+        "v": "24 Jul 2026",
+        "w": "400"
+      }
+    ],
+    "stages": [
+      {
+        "label": "Research",
+        "num": "01",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Strategy Approved",
+        "num": "02",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Package Development",
+        "num": "03",
+        "bd": "#0E7490",
+        "fg": "#0F172A",
+        "numFg": "#0E7490",
+        "weight": "700"
+      },
+      {
+        "label": "Internal Review",
+        "num": "04",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Submitted",
+        "num": "05",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Agency Review",
+        "num": "06",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Accepted",
+        "num": "07",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Maintenance",
+        "num": "08",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      }
+    ],
+    "stageTitle": "Initiative stage",
+    "timeline": [
+      {
+        "when": "24 Jul 2026",
+        "title": "Reinstatement form drafted for internal sign-off",
+        "sub": "Routed to Justin via Jason · captured in the 23 Jul status meeting",
+        "dot": "#0E7490"
+      },
+      {
+        "when": "22 Jul 2026",
+        "title": "Manufacturer-of-record template sent to Jensen",
+        "sub": "\"Jensen manufactures this product for AquaShield\" — to Chris Loding for signature",
+        "dot": "#1F6FB2"
+      },
+      {
+        "when": "21 Jul 2026",
+        "title": "Strategy agreed — Jensen manufacturer of record",
+        "sub": "All Ohio units source from Jensen (Sandusky + Michigan). NY DOT precedent: dimensional worksheets accepted, no new lab testing. (meeting capture)",
+        "dot": "#1F6FB2"
+      },
+      {
+        "when": "20 Jul 2026",
+        "title": "Shane met ODOT in Columbus",
+        "sub": "Existing relationship (R. Slaughter) · administrative re-entry path indicated verbally",
+        "dot": "#1F6FB2"
+      },
+      {
+        "when": "27 Nov 2023",
+        "title": "Removed from QPL",
+        "sub": "Reason of record: \"AquaShield is not the manufacturer\" — listed address not an active production site",
+        "dot": "#C2410C"
+      },
+      {
+        "when": "08 Nov 2005",
+        "title": "First listed on ODOT QPL",
+        "sub": "Annual recertification each November, renew by 1 Jan",
+        "dot": "#94A3B8"
+      }
+    ],
+    "timelineTitle": "History — Ohio DOT — SS 995 QPL reinstatement",
+    "panels": [
+      {
+        "title": "Why this matters",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "The opening",
+            "sub": "Removed Nov 2023 over manufacturer of record, not performance. NY DOT precedent: Jensen accepted with dimensional worksheets, no new testing.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Difficulty",
+            "sub": "Tier 1 · Low-hanging fruit — Administrative only — forms, letters, fees. Weeks, not months.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Value at stake",
+            "sub": "$3.4M (fictional demo value)",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          }
+        ]
+      },
+      {
+        "title": "Task list",
+        "span": "auto",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "Draft mfr-of-record letter (Shane) → Jason facilitates C. Loding signature",
+            "sub": "Due 01 Aug · S. Decker + J. Bailey · blocks submission",
+            "badge": "High",
+            "bg": "#FBE9E9",
+            "fg": "#B91C1C",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "check": "",
+            "boxBd": "#CBD5E1",
+            "boxBg": "#FFFFFF",
+            "onToggle": {
+              "set": {
+                "done": {
+                  "o1": true
+                }
+              }
+            }
+          },
+          {
+            "title": "Compile SS 995 packet — annual forms + custom manufacturer form",
+            "sub": "Due 01 Aug · D. Whitfield",
+            "badge": "High",
+            "bg": "#FBE9E9",
+            "fg": "#B91C1C",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "check": "",
+            "boxBd": "#CBD5E1",
+            "boxBg": "#FFFFFF",
+            "onToggle": {
+              "set": {
+                "done": {
+                  "o2": true
+                }
+              }
+            }
+          },
+          {
+            "title": "Route to Justin for internal sign-off (via Jason)",
+            "sub": "Due 05 Aug · S. Decker",
+            "badge": "Medium",
+            "bg": "#FDF1DF",
+            "fg": "#B45309",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "check": "",
+            "boxBd": "#CBD5E1",
+            "boxBg": "#FFFFFF",
+            "onToggle": {
+              "set": {
+                "done": {
+                  "o3": true
+                }
+              }
+            }
+          },
+          {
+            "title": "Confirm administrative re-entry path in writing (R. Slaughter)",
+            "sub": "Due 08 Aug · S. Decker",
+            "badge": "High",
+            "bg": "#FBE9E9",
+            "fg": "#B91C1C",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "check": "",
+            "boxBd": "#CBD5E1",
+            "boxBg": "#FFFFFF",
+            "onToggle": {
+              "set": {
+                "done": {
+                  "o4": true
+                }
+              }
+            }
+          }
+        ]
+      },
+      {
+        "title": "Document checklist",
+        "span": "auto",
+        "hasTable": true,
+        "cols": [
+          {
+            "label": "Document",
+            "align": "left"
+          },
+          {
+            "label": "Status",
+            "align": "left"
+          },
+          {
+            "label": "Owner",
+            "align": "left"
+          }
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "ODOT annual no-change forms",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "In progress",
+                "bg": "#EEF1F5",
+                "fg": "#475569",
+                "align": "left",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "D. Whitfield",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "Jensen manufacturer-of-record letter",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Awaiting signature",
+                "bg": "#FDECE4",
+                "fg": "#C2410C",
+                "align": "left",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "S. Decker",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "Custom manufacturing-location form",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Drafting",
+                "bg": "#EEF1F5",
+                "fg": "#475569",
+                "align": "left",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "S. Decker",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "NY DOT precedent package",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Complete",
+                "bg": "#E7F3ED",
+                "fg": "#0F7B4F",
+                "align": "left",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "S. Decker",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "Historic QPL item record 001804–1807",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Complete",
+                "bg": "#E7F3ED",
+                "fg": "#0F7B4F",
+                "align": "left",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "D. Whitfield",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          }
+        ],
+        "hasList": false,
+        "items": []
+      },
+      {
+        "title": "Stakeholders",
+        "span": "auto",
+        "hasTable": true,
+        "cols": [
+          {
+            "label": "Name",
+            "align": "left"
+          },
+          {
+            "label": "Role",
+            "align": "left"
+          },
+          {
+            "label": "Org",
+            "align": "left"
+          }
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "Shane Decker",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Initiative owner",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AquaShield",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "R. Slaughter",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Agency contact",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Ohio DOT",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "Chris Loding",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Owner/president — mfr of record",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Jensen",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "Joe O’Brien",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Rep — OH/IN/MI",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Rep agency",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "Justin (via Jason)",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Internal sign-off",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "AquaShield",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          }
+        ],
+        "hasList": false,
+        "items": []
+      },
+      {
+        "title": "Commercial impact",
+        "span": "auto",
+        "foot": "Fictional demo values · total ≈ $3.4M. Every month unreinstated is competitor default-spec territory.",
+        "hasTable": true,
+        "cols": [
+          {
+            "label": "Opportunity",
+            "align": "left"
+          },
+          {
+            "label": "Blocked by",
+            "align": "left"
+          },
+          {
+            "label": "Value",
+            "align": "right"
+          }
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "Ravenna Logistics Park",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "QPL lapsed",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "$410K",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "right",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "Columbus Beltway Seg. 3",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "QPL lapsed",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "$1.35M",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "right",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "Toledo Industrial Access",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "QPL lapsed",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "$620K",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "right",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "ODOT District 6 pipeline",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "QPL lapsed",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "$1.02M",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "right",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": null,
+            "cursor": "default",
+            "bg": "transparent"
+          }
+        ],
+        "hasList": false,
+        "items": []
+      }
+    ]
+  },
+  "wi": {
+    "data": {
+      "title": "Wisconsin DSPS renewal",
+      "subtitle": "WI DSPS · Aqua-Swirl · Tier 1 · Low-hanging fruit · owner S. Decker",
+      "tierLabel": "Tier 1 · Low-hanging fruit",
+      "id": "wi",
+      "tier": "t1",
+      "sub": "WI DSPS · Aqua-Swirl",
+      "status": "expired",
+      "value": "$380K",
+      "next": "Renewal form + $125 fee",
+      "owner": "S. Decker",
+      "due": "08 Aug 2026",
+      "state": "WI",
+      "why": "Approval lapsed 26 Sep 2024. Renewal fee is $125 — the cheapest win on the board."
+    },
+    "meta": [
+      {
+        "k": "Authority / scope",
+        "v": "WI DSPS · Aqua-Swirl",
+        "w": "600"
+      },
+      {
+        "k": "Difficulty",
+        "v": "Tier 1 · Low-hanging fruit",
+        "w": "600"
+      },
+      {
+        "k": "Current status",
+        "v": "Expired / Removed",
+        "w": "600"
+      },
+      {
+        "k": "Value at stake",
+        "v": "$380K (demo)",
+        "w": "600"
+      },
+      {
+        "k": "Next action",
+        "v": "Renewal form + $125 fee",
+        "w": "400"
+      },
+      {
+        "k": "Owner",
+        "v": "S. Decker",
+        "w": "400"
+      },
+      {
+        "k": "Due",
+        "v": "08 Aug 2026",
+        "w": "400"
+      },
+      {
+        "k": "Why now",
+        "v": "Approval lapsed 26 Sep 2024. Renewal fee is $125 — the cheapest win on the board.",
+        "w": "400"
+      }
+    ],
+    "stages": [
+      {
+        "label": "Research",
+        "num": "01",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Strategy Approved",
+        "num": "02",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Package Development",
+        "num": "03",
+        "bd": "#0E7490",
+        "fg": "#0F172A",
+        "numFg": "#0E7490",
+        "weight": "700"
+      },
+      {
+        "label": "Internal Review",
+        "num": "04",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Submitted",
+        "num": "05",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Agency Review",
+        "num": "06",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Accepted",
+        "num": "07",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Maintenance",
+        "num": "08",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      }
+    ],
+    "stageTitle": "Initiative stage",
+    "timeline": [
+      {
+        "when": "24 Jul 2026",
+        "title": "Opportunity graded and boarded",
+        "sub": "Tier 1 · Low-hanging fruit · Approval lapsed 26 Sep 2024. Renewal fee is $125 — the cheapest win on the board.",
+        "dot": "#0E7490"
+      },
+      {
+        "when": "Baseline",
+        "title": "Status of record",
+        "sub": "Expired / Removed · source retained in the register",
+        "dot": "#94A3B8"
+      }
+    ],
+    "timelineTitle": "History — Wisconsin DSPS renewal",
+    "panels": [
+      {
+        "title": "Why this matters",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "The opening",
+            "sub": "Approval lapsed 26 Sep 2024. Renewal fee is $125 — the cheapest win on the board.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Difficulty",
+            "sub": "Tier 1 · Low-hanging fruit — Administrative only — forms, letters, fees. Weeks, not months.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Value at stake",
+            "sub": "$380K (fictional demo value)",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          }
+        ]
+      },
+      {
+        "title": "Plan of record",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "Next action",
+            "sub": "Renewal form + $125 fee",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Medium",
+            "bg": "#FDF1DF",
+            "fg": "#B45309"
+          },
+          {
+            "title": "Owner",
+            "sub": "S. Decker",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Due",
+            "sub": "08 Aug 2026",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Current status",
+            "sub": "Expired / Removed",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Expired / Removed",
+            "bg": "#FDECE4",
+            "fg": "#C2410C"
+          }
+        ]
+      }
+    ]
+  },
+  "dcdoee": {
+    "data": {
+      "title": "DC DOEE Appendix S filings",
+      "subtitle": "DC DOEE · AF, XP, AP on NJDEP certs · Tier 1 · Low-hanging fruit · owner S. Decker",
+      "tierLabel": "Tier 1 · Low-hanging fruit",
+      "id": "dcdoee",
+      "tier": "t1",
+      "sub": "DC DOEE · AF, XP, AP on NJDEP certs",
+      "status": "reciprocity",
+      "value": "$450K",
+      "next": "File Appendix S package — documents ready",
+      "owner": "S. Decker",
+      "due": "05 Aug 2026",
+      "state": "DC",
+      "why": "DOEE accepts NJDEP-certified devices. Packages are assembled; this is postage, not science."
+    },
+    "meta": [
+      {
+        "k": "Authority / scope",
+        "v": "DC DOEE · AF, XP, AP on NJDEP certs",
+        "w": "600"
+      },
+      {
+        "k": "Difficulty",
+        "v": "Tier 1 · Low-hanging fruit",
+        "w": "600"
+      },
+      {
+        "k": "Current status",
+        "v": "Reciprocity Candidate",
+        "w": "600"
+      },
+      {
+        "k": "Value at stake",
+        "v": "$450K (demo)",
+        "w": "600"
+      },
+      {
+        "k": "Next action",
+        "v": "File Appendix S package — documents ready",
+        "w": "400"
+      },
+      {
+        "k": "Owner",
+        "v": "S. Decker",
+        "w": "400"
+      },
+      {
+        "k": "Due",
+        "v": "05 Aug 2026",
+        "w": "400"
+      },
+      {
+        "k": "Why now",
+        "v": "DOEE accepts NJDEP-certified devices. Packages are assembled; this is postage, not science.",
+        "w": "400"
+      }
+    ],
+    "stages": [
+      {
+        "label": "Research",
+        "num": "01",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Strategy Approved",
+        "num": "02",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Package Development",
+        "num": "03",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Internal Review",
+        "num": "04",
+        "bd": "#0E7490",
+        "fg": "#0F172A",
+        "numFg": "#0E7490",
+        "weight": "700"
+      },
+      {
+        "label": "Submitted",
+        "num": "05",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Agency Review",
+        "num": "06",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Accepted",
+        "num": "07",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Maintenance",
+        "num": "08",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      }
+    ],
+    "stageTitle": "Initiative stage",
+    "timeline": [
+      {
+        "when": "24 Jul 2026",
+        "title": "Opportunity graded and boarded",
+        "sub": "Tier 1 · Low-hanging fruit · DOEE accepts NJDEP-certified devices. Packages are assembled; this is postage, not science.",
+        "dot": "#0E7490"
+      },
+      {
+        "when": "Baseline",
+        "title": "Status of record",
+        "sub": "Reciprocity Candidate · source retained in the register",
+        "dot": "#94A3B8"
+      }
+    ],
+    "timelineTitle": "History — DC DOEE Appendix S filings",
+    "panels": [
+      {
+        "title": "Why this matters",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "The opening",
+            "sub": "DOEE accepts NJDEP-certified devices. Packages are assembled; this is postage, not science.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Difficulty",
+            "sub": "Tier 1 · Low-hanging fruit — Administrative only — forms, letters, fees. Weeks, not months.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Value at stake",
+            "sub": "$450K (fictional demo value)",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          }
+        ]
+      },
+      {
+        "title": "Plan of record",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "Next action",
+            "sub": "File Appendix S package — documents ready",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Medium",
+            "bg": "#FDF1DF",
+            "fg": "#B45309"
+          },
+          {
+            "title": "Owner",
+            "sub": "S. Decker",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Due",
+            "sub": "05 Aug 2026",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Current status",
+            "sub": "Reciprocity Candidate",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Reciprocity Candidate",
+            "bg": "#F1EBFB",
+            "fg": "#6D28D9"
+          }
+        ]
+      }
+    ]
+  },
+  "xcxp": {
+    "data": {
+      "title": "XC → XP crosswalk refresh",
+      "subtitle": "Indianapolis · St. Louis MSD · CTDOT · Nashville · Louisville · Tier 1 · Low-hanging fruit · owner S. Decker",
+      "tierLabel": "Tier 1 · Low-hanging fruit",
+      "id": "xcxp",
+      "tier": "t1",
+      "sub": "Indianapolis · St. Louis MSD · CTDOT · Nashville · Louisville",
+      "status": "conditions",
+      "value": "Protects 15% of pipeline",
+      "next": "Submit naming crosswalk citing XP cert (26 Sep 2025)",
+      "owner": "S. Decker",
+      "due": "22 Aug 2026",
+      "state": "IN",
+      "why": "Legacy Xcelerator entries linger on five lists. The XP certification letter is the controlling document — update the names before a reviewer trips on them."
+    },
+    "meta": [
+      {
+        "k": "Authority / scope",
+        "v": "Indianapolis · St. Louis MSD · CTDOT · Nashville · Louisville",
+        "w": "600"
+      },
+      {
+        "k": "Difficulty",
+        "v": "Tier 1 · Low-hanging fruit",
+        "w": "600"
+      },
+      {
+        "k": "Current status",
+        "v": "Approved w/ Conditions",
+        "w": "600"
+      },
+      {
+        "k": "Value at stake",
+        "v": "Protects 15% of pipeline (demo)",
+        "w": "600"
+      },
+      {
+        "k": "Next action",
+        "v": "Submit naming crosswalk citing XP cert (26 Sep 2025)",
+        "w": "400"
+      },
+      {
+        "k": "Owner",
+        "v": "S. Decker",
+        "w": "400"
+      },
+      {
+        "k": "Due",
+        "v": "22 Aug 2026",
+        "w": "400"
+      },
+      {
+        "k": "Why now",
+        "v": "Legacy Xcelerator entries linger on five lists. The XP certification letter is the controlling document — update the names before a reviewer trips on them.",
+        "w": "400"
+      }
+    ],
+    "stages": [
+      {
+        "label": "Research",
+        "num": "01",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Strategy Approved",
+        "num": "02",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Package Development",
+        "num": "03",
+        "bd": "#0E7490",
+        "fg": "#0F172A",
+        "numFg": "#0E7490",
+        "weight": "700"
+      },
+      {
+        "label": "Internal Review",
+        "num": "04",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Submitted",
+        "num": "05",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Agency Review",
+        "num": "06",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Accepted",
+        "num": "07",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Maintenance",
+        "num": "08",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      }
+    ],
+    "stageTitle": "Initiative stage",
+    "timeline": [
+      {
+        "when": "24 Jul 2026",
+        "title": "Opportunity graded and boarded",
+        "sub": "Tier 1 · Low-hanging fruit · Legacy Xcelerator entries linger on five lists. The XP certification letter is the controlling document — update the names before a reviewer trips on them.",
+        "dot": "#0E7490"
+      },
+      {
+        "when": "Baseline",
+        "title": "Status of record",
+        "sub": "Approved w/ Conditions · source retained in the register",
+        "dot": "#94A3B8"
+      }
+    ],
+    "timelineTitle": "History — XC → XP crosswalk refresh",
+    "panels": [
+      {
+        "title": "Why this matters",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "The opening",
+            "sub": "Legacy Xcelerator entries linger on five lists. The XP certification letter is the controlling document — update the names before a reviewer trips on them.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Difficulty",
+            "sub": "Tier 1 · Low-hanging fruit — Administrative only — forms, letters, fees. Weeks, not months.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Value at stake",
+            "sub": "Protects 15% of pipeline (fictional demo value)",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          }
+        ]
+      },
+      {
+        "title": "Plan of record",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "Next action",
+            "sub": "Submit naming crosswalk citing XP cert (26 Sep 2025)",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Medium",
+            "bg": "#FDF1DF",
+            "fg": "#B45309"
+          },
+          {
+            "title": "Owner",
+            "sub": "S. Decker",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Due",
+            "sub": "22 Aug 2026",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Current status",
+            "sub": "Approved w/ Conditions",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Approved w/ Conditions",
+            "bg": "#FDF1DF",
+            "fg": "#B45309"
+          }
+        ]
+      }
+    ]
+  },
+  "montg": {
+    "data": {
+      "title": "Montgomery County renewal prep",
+      "subtitle": "Montgomery County DPS · AS + AF · Tier 1 · Low-hanging fruit · owner Zac Cavitt",
+      "tierLabel": "Tier 1 · Low-hanging fruit",
+      "id": "montg",
+      "tier": "t1",
+      "sub": "Montgomery County DPS · AS + AF",
+      "status": "approved",
+      "value": "Defends MD position",
+      "next": "Calendar + refresh letters ahead of 27 Dec 2027 expiry",
+      "owner": "Zac Cavitt",
+      "due": "Q4 2026",
+      "state": "MD",
+      "why": "Current letters expire Dec 2027. Start a year out; county renewals stall when rushed."
+    },
+    "meta": [
+      {
+        "k": "Authority / scope",
+        "v": "Montgomery County DPS · AS + AF",
+        "w": "600"
+      },
+      {
+        "k": "Difficulty",
+        "v": "Tier 1 · Low-hanging fruit",
+        "w": "600"
+      },
+      {
+        "k": "Current status",
+        "v": "Approved / Listed",
+        "w": "600"
+      },
+      {
+        "k": "Value at stake",
+        "v": "Defends MD position (demo)",
+        "w": "600"
+      },
+      {
+        "k": "Next action",
+        "v": "Calendar + refresh letters ahead of 27 Dec 2027 expiry",
+        "w": "400"
+      },
+      {
+        "k": "Owner",
+        "v": "Zac Cavitt",
+        "w": "400"
+      },
+      {
+        "k": "Due",
+        "v": "Q4 2026",
+        "w": "400"
+      },
+      {
+        "k": "Why now",
+        "v": "Current letters expire Dec 2027. Start a year out; county renewals stall when rushed.",
+        "w": "400"
+      }
+    ],
+    "stages": [
+      {
+        "label": "Research",
+        "num": "01",
+        "bd": "#0E7490",
+        "fg": "#0F172A",
+        "numFg": "#0E7490",
+        "weight": "700"
+      },
+      {
+        "label": "Strategy Approved",
+        "num": "02",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Package Development",
+        "num": "03",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Internal Review",
+        "num": "04",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Submitted",
+        "num": "05",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Agency Review",
+        "num": "06",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Accepted",
+        "num": "07",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Maintenance",
+        "num": "08",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      }
+    ],
+    "stageTitle": "Initiative stage",
+    "timeline": [
+      {
+        "when": "24 Jul 2026",
+        "title": "Opportunity graded and boarded",
+        "sub": "Tier 1 · Low-hanging fruit · Current letters expire Dec 2027. Start a year out; county renewals stall when rushed.",
+        "dot": "#0E7490"
+      },
+      {
+        "when": "Baseline",
+        "title": "Status of record",
+        "sub": "Approved / Listed · source retained in the register",
+        "dot": "#94A3B8"
+      }
+    ],
+    "timelineTitle": "History — Montgomery County renewal prep",
+    "panels": [
+      {
+        "title": "Why this matters",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "The opening",
+            "sub": "Current letters expire Dec 2027. Start a year out; county renewals stall when rushed.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Difficulty",
+            "sub": "Tier 1 · Low-hanging fruit — Administrative only — forms, letters, fees. Weeks, not months.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Value at stake",
+            "sub": "Defends MD position (fictional demo value)",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          }
+        ]
+      },
+      {
+        "title": "Plan of record",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "Next action",
+            "sub": "Calendar + refresh letters ahead of 27 Dec 2027 expiry",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Medium",
+            "bg": "#FDF1DF",
+            "fg": "#B45309"
+          },
+          {
+            "title": "Owner",
+            "sub": "Zac Cavitt",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Due",
+            "sub": "Q4 2026",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Current status",
+            "sub": "Approved / Listed",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Approved / Listed",
+            "bg": "#E7F3ED",
+            "fg": "#0F7B4F"
+          }
+        ]
+      }
+    ]
+  },
+  "tceq": {
+    "data": {
+      "title": "TCEQ Edwards Aquifer confirmation (MC-21)",
+      "subtitle": "TCEQ · Aqua-Filter · Tier 2 · Agency engagement · owner S. Decker",
+      "tierLabel": "Tier 2 · Agency engagement",
+      "id": "tceq",
+      "tier": "t2",
+      "sub": "TCEQ · Aqua-Filter",
+      "status": "research",
+      "value": "29 open quotes",
+      "next": "Follow up with agency contact — confirmation package sent 22 Jul",
+      "owner": "S. Decker",
+      "due": "29 Jul 2026",
+      "state": "TX",
+      "why": "Signed Feb 2020 approval exists on file, but the product is absent from the live RG-348 addendum. Do-not-represent guardrail active until written confirmation."
+    },
+    "meta": [
+      {
+        "k": "Authority / scope",
+        "v": "TCEQ · Aqua-Filter",
+        "w": "600"
+      },
+      {
+        "k": "Difficulty",
+        "v": "Tier 2 · Agency engagement",
+        "w": "600"
+      },
+      {
+        "k": "Current status",
+        "v": "Research / Disputed",
+        "w": "600"
+      },
+      {
+        "k": "Value at stake",
+        "v": "29 open quotes (demo)",
+        "w": "600"
+      },
+      {
+        "k": "Next action",
+        "v": "Follow up with agency contact — confirmation package sent 22 Jul",
+        "w": "400"
+      },
+      {
+        "k": "Owner",
+        "v": "S. Decker",
+        "w": "400"
+      },
+      {
+        "k": "Due",
+        "v": "29 Jul 2026",
+        "w": "400"
+      },
+      {
+        "k": "Why now",
+        "v": "Signed Feb 2020 approval exists on file, but the product is absent from the live RG-348 addendum. Do-not-represent guardrail active until written confirmation.",
+        "w": "400"
+      }
+    ],
+    "stages": [
+      {
+        "label": "Research",
+        "num": "01",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Strategy Approved",
+        "num": "02",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Package Development",
+        "num": "03",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Internal Review",
+        "num": "04",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Submitted",
+        "num": "05",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Agency Review",
+        "num": "06",
+        "bd": "#0E7490",
+        "fg": "#0F172A",
+        "numFg": "#0E7490",
+        "weight": "700"
+      },
+      {
+        "label": "Accepted",
+        "num": "07",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Maintenance",
+        "num": "08",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      }
+    ],
+    "stageTitle": "Initiative stage",
+    "timeline": [
+      {
+        "when": "24 Jul 2026",
+        "title": "Opportunity graded and boarded",
+        "sub": "Tier 2 · Agency engagement · Signed Feb 2020 approval exists on file, but the product is absent from the live RG-348 addendum. Do-not-represent guardrail active until written confirmation.",
+        "dot": "#0E7490"
+      },
+      {
+        "when": "Baseline",
+        "title": "Status of record",
+        "sub": "Research / Disputed · source retained in the register",
+        "dot": "#94A3B8"
+      }
+    ],
+    "timelineTitle": "History — TCEQ Edwards Aquifer confirmation (MC-21)",
+    "panels": [
+      {
+        "title": "Why this matters",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "The opening",
+            "sub": "Signed Feb 2020 approval exists on file, but the product is absent from the live RG-348 addendum. Do-not-represent guardrail active until written confirmation.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Difficulty",
+            "sub": "Tier 2 · Agency engagement — Package assembly and follow-through with existing evidence. No new data.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Value at stake",
+            "sub": "29 open quotes (fictional demo value)",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          }
+        ]
+      },
+      {
+        "title": "Plan of record",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "Next action",
+            "sub": "Follow up with agency contact — confirmation package sent 22 Jul",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Medium",
+            "bg": "#FDF1DF",
+            "fg": "#B45309"
+          },
+          {
+            "title": "Owner",
+            "sub": "S. Decker",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Due",
+            "sub": "29 Jul 2026",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Current status",
+            "sub": "Research / Disputed",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Research / Disputed",
+            "bg": "#E5F3F5",
+            "fg": "#0E7490"
+          }
+        ]
+      }
+    ]
+  },
+  "ordot": {
+    "data": {
+      "title": "Oregon DOT submission chase",
+      "subtitle": "Oregon DOT · AS, AF, AP · Tier 2 · Agency engagement · owner S. Decker",
+      "tierLabel": "Tier 2 · Agency engagement",
+      "id": "ordot",
+      "tier": "t2",
+      "sub": "Oregon DOT · AS, AF, AP",
+      "status": "pending",
+      "value": "$520K",
+      "next": "Status call — absent from July QPL publication",
+      "owner": "S. Decker",
+      "due": "31 Jul 2026",
+      "state": "OR",
+      "why": "May 2026 submission missed the July cycle unexplained. Silence is how submissions die."
+    },
+    "meta": [
+      {
+        "k": "Authority / scope",
+        "v": "Oregon DOT · AS, AF, AP",
+        "w": "600"
+      },
+      {
+        "k": "Difficulty",
+        "v": "Tier 2 · Agency engagement",
+        "w": "600"
+      },
+      {
+        "k": "Current status",
+        "v": "Pending / Submitted",
+        "w": "600"
+      },
+      {
+        "k": "Value at stake",
+        "v": "$520K (demo)",
+        "w": "600"
+      },
+      {
+        "k": "Next action",
+        "v": "Status call — absent from July QPL publication",
+        "w": "400"
+      },
+      {
+        "k": "Owner",
+        "v": "S. Decker",
+        "w": "400"
+      },
+      {
+        "k": "Due",
+        "v": "31 Jul 2026",
+        "w": "400"
+      },
+      {
+        "k": "Why now",
+        "v": "May 2026 submission missed the July cycle unexplained. Silence is how submissions die.",
+        "w": "400"
+      }
+    ],
+    "stages": [
+      {
+        "label": "Research",
+        "num": "01",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Strategy Approved",
+        "num": "02",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Package Development",
+        "num": "03",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Internal Review",
+        "num": "04",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Submitted",
+        "num": "05",
+        "bd": "#0E7490",
+        "fg": "#0F172A",
+        "numFg": "#0E7490",
+        "weight": "700"
+      },
+      {
+        "label": "Agency Review",
+        "num": "06",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Accepted",
+        "num": "07",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Maintenance",
+        "num": "08",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      }
+    ],
+    "stageTitle": "Initiative stage",
+    "timeline": [
+      {
+        "when": "24 Jul 2026",
+        "title": "Opportunity graded and boarded",
+        "sub": "Tier 2 · Agency engagement · May 2026 submission missed the July cycle unexplained. Silence is how submissions die.",
+        "dot": "#0E7490"
+      },
+      {
+        "when": "Baseline",
+        "title": "Status of record",
+        "sub": "Pending / Submitted · source retained in the register",
+        "dot": "#94A3B8"
+      }
+    ],
+    "timelineTitle": "History — Oregon DOT submission chase",
+    "panels": [
+      {
+        "title": "Why this matters",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "The opening",
+            "sub": "May 2026 submission missed the July cycle unexplained. Silence is how submissions die.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Difficulty",
+            "sub": "Tier 2 · Agency engagement — Package assembly and follow-through with existing evidence. No new data.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Value at stake",
+            "sub": "$520K (fictional demo value)",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          }
+        ]
+      },
+      {
+        "title": "Plan of record",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "Next action",
+            "sub": "Status call — absent from July QPL publication",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Medium",
+            "bg": "#FDF1DF",
+            "fg": "#B45309"
+          },
+          {
+            "title": "Owner",
+            "sub": "S. Decker",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Due",
+            "sub": "31 Jul 2026",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Current status",
+            "sub": "Pending / Submitted",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Pending / Submitted",
+            "bg": "#EEF1F5",
+            "fg": "#475569"
+          }
+        ]
+      }
+    ]
+  },
+  "nysdot": {
+    "data": {
+      "title": "NYSDOT List 738-01 application",
+      "subtitle": "NYSDOT · Aqua-Swirl Concentrator · Tier 2 · Agency engagement · owner S. Decker",
+      "tierLabel": "Tier 2 · Agency engagement",
+      "id": "nysdot",
+      "tier": "t2",
+      "sub": "NYSDOT · Aqua-Swirl Concentrator",
+      "status": "pending",
+      "value": "$780K",
+      "next": "Confirm review queue position after claim correction",
+      "owner": "S. Decker",
+      "due": "08 Aug 2026",
+      "state": "NY",
+      "why": "Application in review since January; the TSS claim correction reset the clock. Keep touching it."
+    },
+    "meta": [
+      {
+        "k": "Authority / scope",
+        "v": "NYSDOT · Aqua-Swirl Concentrator",
+        "w": "600"
+      },
+      {
+        "k": "Difficulty",
+        "v": "Tier 2 · Agency engagement",
+        "w": "600"
+      },
+      {
+        "k": "Current status",
+        "v": "Pending / Submitted",
+        "w": "600"
+      },
+      {
+        "k": "Value at stake",
+        "v": "$780K (demo)",
+        "w": "600"
+      },
+      {
+        "k": "Next action",
+        "v": "Confirm review queue position after claim correction",
+        "w": "400"
+      },
+      {
+        "k": "Owner",
+        "v": "S. Decker",
+        "w": "400"
+      },
+      {
+        "k": "Due",
+        "v": "08 Aug 2026",
+        "w": "400"
+      },
+      {
+        "k": "Why now",
+        "v": "Application in review since January; the TSS claim correction reset the clock. Keep touching it.",
+        "w": "400"
+      }
+    ],
+    "stages": [
+      {
+        "label": "Research",
+        "num": "01",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Strategy Approved",
+        "num": "02",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Package Development",
+        "num": "03",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Internal Review",
+        "num": "04",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Submitted",
+        "num": "05",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Agency Review",
+        "num": "06",
+        "bd": "#0E7490",
+        "fg": "#0F172A",
+        "numFg": "#0E7490",
+        "weight": "700"
+      },
+      {
+        "label": "Accepted",
+        "num": "07",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Maintenance",
+        "num": "08",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      }
+    ],
+    "stageTitle": "Initiative stage",
+    "timeline": [
+      {
+        "when": "24 Jul 2026",
+        "title": "Opportunity graded and boarded",
+        "sub": "Tier 2 · Agency engagement · Application in review since January; the TSS claim correction reset the clock. Keep touching it.",
+        "dot": "#0E7490"
+      },
+      {
+        "when": "Baseline",
+        "title": "Status of record",
+        "sub": "Pending / Submitted · source retained in the register",
+        "dot": "#94A3B8"
+      }
+    ],
+    "timelineTitle": "History — NYSDOT List 738-01 application",
+    "panels": [
+      {
+        "title": "Why this matters",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "The opening",
+            "sub": "Application in review since January; the TSS claim correction reset the clock. Keep touching it.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Difficulty",
+            "sub": "Tier 2 · Agency engagement — Package assembly and follow-through with existing evidence. No new data.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Value at stake",
+            "sub": "$780K (fictional demo value)",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          }
+        ]
+      },
+      {
+        "title": "Plan of record",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "Next action",
+            "sub": "Confirm review queue position after claim correction",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Medium",
+            "bg": "#FDF1DF",
+            "fg": "#B45309"
+          },
+          {
+            "title": "Owner",
+            "sub": "S. Decker",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Due",
+            "sub": "08 Aug 2026",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Current status",
+            "sub": "Pending / Submitted",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Pending / Submitted",
+            "bg": "#EEF1F5",
+            "fg": "#475569"
+          }
+        ]
+      }
+    ]
+  },
+  "houston": {
+    "data": {
+      "title": "Houston approval — formalize",
+      "subtitle": "City of Houston · Aqua-Swirl · Tier 2 · Agency engagement · owner Zac Cavitt",
+      "tierLabel": "Tier 2 · Agency engagement",
+      "id": "houston",
+      "tier": "t2",
+      "sub": "City of Houston · Aqua-Swirl",
+      "status": "conditions",
+      "value": "Defends TX metro",
+      "next": "Request signed letter to replace 2018 email approval",
+      "owner": "Zac Cavitt",
+      "due": "15 Aug 2026",
+      "state": "TX",
+      "why": "The controlling record is an email. One personnel change at the city and the approval evaporates."
+    },
+    "meta": [
+      {
+        "k": "Authority / scope",
+        "v": "City of Houston · Aqua-Swirl",
+        "w": "600"
+      },
+      {
+        "k": "Difficulty",
+        "v": "Tier 2 · Agency engagement",
+        "w": "600"
+      },
+      {
+        "k": "Current status",
+        "v": "Approved w/ Conditions",
+        "w": "600"
+      },
+      {
+        "k": "Value at stake",
+        "v": "Defends TX metro (demo)",
+        "w": "600"
+      },
+      {
+        "k": "Next action",
+        "v": "Request signed letter to replace 2018 email approval",
+        "w": "400"
+      },
+      {
+        "k": "Owner",
+        "v": "Zac Cavitt",
+        "w": "400"
+      },
+      {
+        "k": "Due",
+        "v": "15 Aug 2026",
+        "w": "400"
+      },
+      {
+        "k": "Why now",
+        "v": "The controlling record is an email. One personnel change at the city and the approval evaporates.",
+        "w": "400"
+      }
+    ],
+    "stages": [
+      {
+        "label": "Research",
+        "num": "01",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Strategy Approved",
+        "num": "02",
+        "bd": "#0E7490",
+        "fg": "#0F172A",
+        "numFg": "#0E7490",
+        "weight": "700"
+      },
+      {
+        "label": "Package Development",
+        "num": "03",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Internal Review",
+        "num": "04",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Submitted",
+        "num": "05",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Agency Review",
+        "num": "06",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Accepted",
+        "num": "07",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Maintenance",
+        "num": "08",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      }
+    ],
+    "stageTitle": "Initiative stage",
+    "timeline": [
+      {
+        "when": "24 Jul 2026",
+        "title": "Opportunity graded and boarded",
+        "sub": "Tier 2 · Agency engagement · The controlling record is an email. One personnel change at the city and the approval evaporates.",
+        "dot": "#0E7490"
+      },
+      {
+        "when": "Baseline",
+        "title": "Status of record",
+        "sub": "Approved w/ Conditions · source retained in the register",
+        "dot": "#94A3B8"
+      }
+    ],
+    "timelineTitle": "History — Houston approval — formalize",
+    "panels": [
+      {
+        "title": "Why this matters",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "The opening",
+            "sub": "The controlling record is an email. One personnel change at the city and the approval evaporates.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Difficulty",
+            "sub": "Tier 2 · Agency engagement — Package assembly and follow-through with existing evidence. No new data.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Value at stake",
+            "sub": "Defends TX metro (fictional demo value)",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          }
+        ]
+      },
+      {
+        "title": "Plan of record",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "Next action",
+            "sub": "Request signed letter to replace 2018 email approval",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Medium",
+            "bg": "#FDF1DF",
+            "fg": "#B45309"
+          },
+          {
+            "title": "Owner",
+            "sub": "Zac Cavitt",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Due",
+            "sub": "15 Aug 2026",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Current status",
+            "sub": "Approved w/ Conditions",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Approved w/ Conditions",
+            "bg": "#FDF1DF",
+            "fg": "#B45309"
+          }
+        ]
+      }
+    ]
+  },
+  "mi": {
+    "data": {
+      "title": "Michigan DOT record refresh",
+      "subtitle": "MDOT · Aqua-Swirl · Tier 2 · Agency engagement · owner Unassigned",
+      "tierLabel": "Tier 2 · Agency engagement",
+      "id": "mi",
+      "tier": "t2",
+      "sub": "MDOT · Aqua-Swirl",
+      "status": "research",
+      "value": "$300K",
+      "next": "Verify 2006 letter against current MDOT practice",
+      "owner": "Unassigned",
+      "due": "Sep 2026",
+      "state": "MI",
+      "why": "A 20-year-old letter is evidence of history, not of current acceptance. Verify before anyone quotes it."
+    },
+    "meta": [
+      {
+        "k": "Authority / scope",
+        "v": "MDOT · Aqua-Swirl",
+        "w": "600"
+      },
+      {
+        "k": "Difficulty",
+        "v": "Tier 2 · Agency engagement",
+        "w": "600"
+      },
+      {
+        "k": "Current status",
+        "v": "Research / Disputed",
+        "w": "600"
+      },
+      {
+        "k": "Value at stake",
+        "v": "$300K (demo)",
+        "w": "600"
+      },
+      {
+        "k": "Next action",
+        "v": "Verify 2006 letter against current MDOT practice",
+        "w": "400"
+      },
+      {
+        "k": "Owner",
+        "v": "Unassigned",
+        "w": "400"
+      },
+      {
+        "k": "Due",
+        "v": "Sep 2026",
+        "w": "400"
+      },
+      {
+        "k": "Why now",
+        "v": "A 20-year-old letter is evidence of history, not of current acceptance. Verify before anyone quotes it.",
+        "w": "400"
+      }
+    ],
+    "stages": [
+      {
+        "label": "Research",
+        "num": "01",
+        "bd": "#0E7490",
+        "fg": "#0F172A",
+        "numFg": "#0E7490",
+        "weight": "700"
+      },
+      {
+        "label": "Strategy Approved",
+        "num": "02",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Package Development",
+        "num": "03",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Internal Review",
+        "num": "04",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Submitted",
+        "num": "05",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Agency Review",
+        "num": "06",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Accepted",
+        "num": "07",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Maintenance",
+        "num": "08",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      }
+    ],
+    "stageTitle": "Initiative stage",
+    "timeline": [
+      {
+        "when": "24 Jul 2026",
+        "title": "Opportunity graded and boarded",
+        "sub": "Tier 2 · Agency engagement · A 20-year-old letter is evidence of history, not of current acceptance. Verify before anyone quotes it.",
+        "dot": "#0E7490"
+      },
+      {
+        "when": "Baseline",
+        "title": "Status of record",
+        "sub": "Research / Disputed · source retained in the register",
+        "dot": "#94A3B8"
+      }
+    ],
+    "timelineTitle": "History — Michigan DOT record refresh",
+    "panels": [
+      {
+        "title": "Why this matters",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "The opening",
+            "sub": "A 20-year-old letter is evidence of history, not of current acceptance. Verify before anyone quotes it.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Difficulty",
+            "sub": "Tier 2 · Agency engagement — Package assembly and follow-through with existing evidence. No new data.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Value at stake",
+            "sub": "$300K (fictional demo value)",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          }
+        ]
+      },
+      {
+        "title": "Plan of record",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "Next action",
+            "sub": "Verify 2006 letter against current MDOT practice",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Medium",
+            "bg": "#FDF1DF",
+            "fg": "#B45309"
+          },
+          {
+            "title": "Owner",
+            "sub": "Unassigned",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Due",
+            "sub": "Sep 2026",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Current status",
+            "sub": "Research / Disputed",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Research / Disputed",
+            "bg": "#E5F3F5",
+            "fg": "#0E7490"
+          }
+        ]
+      }
+    ]
+  },
+  "fldep": {
+    "data": {
+      "title": "Florida DEP re-approval",
+      "subtitle": "FDEP · Aqua-Swirl + Aqua-Filter · Tier 3 · Data package needed · owner S. Decker",
+      "tierLabel": "Tier 3 · Data package needed",
+      "id": "fldep",
+      "tier": "t3",
+      "sub": "FDEP · Aqua-Swirl + Aqua-Filter",
+      "status": "denied",
+      "value": "$900K",
+      "next": "Assemble re-application with current verification data",
+      "owner": "S. Decker",
+      "due": "Oct 2026",
+      "state": "FL",
+      "why": "2019 nutrient acceptances were rescinded. Re-entry needs a data package citing the current NJDEP/TAPE record — no new testing, but real assembly work."
+    },
+    "meta": [
+      {
+        "k": "Authority / scope",
+        "v": "FDEP · Aqua-Swirl + Aqua-Filter",
+        "w": "600"
+      },
+      {
+        "k": "Difficulty",
+        "v": "Tier 3 · Data package needed",
+        "w": "600"
+      },
+      {
+        "k": "Current status",
+        "v": "Rescinded / Unsupported",
+        "w": "600"
+      },
+      {
+        "k": "Value at stake",
+        "v": "$900K (demo)",
+        "w": "600"
+      },
+      {
+        "k": "Next action",
+        "v": "Assemble re-application with current verification data",
+        "w": "400"
+      },
+      {
+        "k": "Owner",
+        "v": "S. Decker",
+        "w": "400"
+      },
+      {
+        "k": "Due",
+        "v": "Oct 2026",
+        "w": "400"
+      },
+      {
+        "k": "Why now",
+        "v": "2019 nutrient acceptances were rescinded. Re-entry needs a data package citing the current NJDEP/TAPE record — no new testing, but real assembly work.",
+        "w": "400"
+      }
+    ],
+    "stages": [
+      {
+        "label": "Research",
+        "num": "01",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Strategy Approved",
+        "num": "02",
+        "bd": "#0E7490",
+        "fg": "#0F172A",
+        "numFg": "#0E7490",
+        "weight": "700"
+      },
+      {
+        "label": "Package Development",
+        "num": "03",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Internal Review",
+        "num": "04",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Submitted",
+        "num": "05",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Agency Review",
+        "num": "06",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Accepted",
+        "num": "07",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Maintenance",
+        "num": "08",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      }
+    ],
+    "stageTitle": "Initiative stage",
+    "timeline": [
+      {
+        "when": "24 Jul 2026",
+        "title": "Opportunity graded and boarded",
+        "sub": "Tier 3 · Data package needed · 2019 nutrient acceptances were rescinded. Re-entry needs a data package citing the current NJDEP/TAPE record — no new testing, but real assembly work.",
+        "dot": "#0E7490"
+      },
+      {
+        "when": "Baseline",
+        "title": "Status of record",
+        "sub": "Rescinded / Unsupported · source retained in the register",
+        "dot": "#94A3B8"
+      }
+    ],
+    "timelineTitle": "History — Florida DEP re-approval",
+    "panels": [
+      {
+        "title": "Why this matters",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "The opening",
+            "sub": "2019 nutrient acceptances were rescinded. Re-entry needs a data package citing the current NJDEP/TAPE record — no new testing, but real assembly work.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Difficulty",
+            "sub": "Tier 3 · Data package needed — Existing or in-flight data must be assembled, reformatted or supplemented.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Value at stake",
+            "sub": "$900K (fictional demo value)",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          }
+        ]
+      },
+      {
+        "title": "Plan of record",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "Next action",
+            "sub": "Assemble re-application with current verification data",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Medium",
+            "bg": "#FDF1DF",
+            "fg": "#B45309"
+          },
+          {
+            "title": "Owner",
+            "sub": "S. Decker",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Due",
+            "sub": "Oct 2026",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Current status",
+            "sub": "Rescinded / Unsupported",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Rescinded / Unsupported",
+            "bg": "#FBE9E9",
+            "fg": "#B91C1C"
+          }
+        ]
+      }
+    ]
+  },
+  "mde": {
+    "data": {
+      "title": "MDE category expansion — Aqua-Ponic",
+      "subtitle": "Maryland MDE · Aqua-Ponic · Tier 3 · Data package needed · owner S. Decker",
+      "tierLabel": "Tier 3 · Data package needed",
+      "id": "mde",
+      "tier": "t3",
+      "sub": "Maryland MDE · Aqua-Ponic",
+      "status": "conditions",
+      "value": "$700K",
+      "next": "Package the matured GULD record for MDE review",
+      "owner": "S. Decker",
+      "due": "Q4 2026",
+      "state": "MD",
+      "why": "MDE limited AP to redevelopment pending GULD maturity — the Sep 2025 GULD changes that conversation."
+    },
+    "meta": [
+      {
+        "k": "Authority / scope",
+        "v": "Maryland MDE · Aqua-Ponic",
+        "w": "600"
+      },
+      {
+        "k": "Difficulty",
+        "v": "Tier 3 · Data package needed",
+        "w": "600"
+      },
+      {
+        "k": "Current status",
+        "v": "Approved w/ Conditions",
+        "w": "600"
+      },
+      {
+        "k": "Value at stake",
+        "v": "$700K (demo)",
+        "w": "600"
+      },
+      {
+        "k": "Next action",
+        "v": "Package the matured GULD record for MDE review",
+        "w": "400"
+      },
+      {
+        "k": "Owner",
+        "v": "S. Decker",
+        "w": "400"
+      },
+      {
+        "k": "Due",
+        "v": "Q4 2026",
+        "w": "400"
+      },
+      {
+        "k": "Why now",
+        "v": "MDE limited AP to redevelopment pending GULD maturity — the Sep 2025 GULD changes that conversation.",
+        "w": "400"
+      }
+    ],
+    "stages": [
+      {
+        "label": "Research",
+        "num": "01",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Strategy Approved",
+        "num": "02",
+        "bd": "#0E7490",
+        "fg": "#0F172A",
+        "numFg": "#0E7490",
+        "weight": "700"
+      },
+      {
+        "label": "Package Development",
+        "num": "03",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Internal Review",
+        "num": "04",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Submitted",
+        "num": "05",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Agency Review",
+        "num": "06",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Accepted",
+        "num": "07",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Maintenance",
+        "num": "08",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      }
+    ],
+    "stageTitle": "Initiative stage",
+    "timeline": [
+      {
+        "when": "24 Jul 2026",
+        "title": "Opportunity graded and boarded",
+        "sub": "Tier 3 · Data package needed · MDE limited AP to redevelopment pending GULD maturity — the Sep 2025 GULD changes that conversation.",
+        "dot": "#0E7490"
+      },
+      {
+        "when": "Baseline",
+        "title": "Status of record",
+        "sub": "Approved w/ Conditions · source retained in the register",
+        "dot": "#94A3B8"
+      }
+    ],
+    "timelineTitle": "History — MDE category expansion — Aqua-Ponic",
+    "panels": [
+      {
+        "title": "Why this matters",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "The opening",
+            "sub": "MDE limited AP to redevelopment pending GULD maturity — the Sep 2025 GULD changes that conversation.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Difficulty",
+            "sub": "Tier 3 · Data package needed — Existing or in-flight data must be assembled, reformatted or supplemented.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Value at stake",
+            "sub": "$700K (fictional demo value)",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          }
+        ]
+      },
+      {
+        "title": "Plan of record",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "Next action",
+            "sub": "Package the matured GULD record for MDE review",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Medium",
+            "bg": "#FDF1DF",
+            "fg": "#B45309"
+          },
+          {
+            "title": "Owner",
+            "sub": "S. Decker",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Due",
+            "sub": "Q4 2026",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Current status",
+            "sub": "Approved w/ Conditions",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Approved w/ Conditions",
+            "bg": "#FDF1DF",
+            "fg": "#B45309"
+          }
+        ]
+      }
+    ]
+  },
+  "wamtfr": {
+    "data": {
+      "title": "AF higher-MTFR data package",
+      "subtitle": "WA Ecology · Aqua-Filter · Tier 3 · Data package needed · owner Stuart",
+      "tierLabel": "Tier 3 · Data package needed",
+      "id": "wamtfr",
+      "tier": "t3",
+      "sub": "WA Ecology · Aqua-Filter",
+      "status": "conditions",
+      "value": "Bigger units per site",
+      "next": "Assemble TAPE data package when in-flight testing completes",
+      "owner": "Stuart",
+      "due": "Q1 2027",
+      "state": "WA",
+      "why": "Higher certified MTFR means fewer, larger units per project — direct cost-per-cfs advantage."
+    },
+    "meta": [
+      {
+        "k": "Authority / scope",
+        "v": "WA Ecology · Aqua-Filter",
+        "w": "600"
+      },
+      {
+        "k": "Difficulty",
+        "v": "Tier 3 · Data package needed",
+        "w": "600"
+      },
+      {
+        "k": "Current status",
+        "v": "Approved w/ Conditions",
+        "w": "600"
+      },
+      {
+        "k": "Value at stake",
+        "v": "Bigger units per site (demo)",
+        "w": "600"
+      },
+      {
+        "k": "Next action",
+        "v": "Assemble TAPE data package when in-flight testing completes",
+        "w": "400"
+      },
+      {
+        "k": "Owner",
+        "v": "Stuart",
+        "w": "400"
+      },
+      {
+        "k": "Due",
+        "v": "Q1 2027",
+        "w": "400"
+      },
+      {
+        "k": "Why now",
+        "v": "Higher certified MTFR means fewer, larger units per project — direct cost-per-cfs advantage.",
+        "w": "400"
+      }
+    ],
+    "stages": [
+      {
+        "label": "Research",
+        "num": "01",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Strategy Approved",
+        "num": "02",
+        "bd": "#0E7490",
+        "fg": "#0F172A",
+        "numFg": "#0E7490",
+        "weight": "700"
+      },
+      {
+        "label": "Package Development",
+        "num": "03",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Internal Review",
+        "num": "04",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Submitted",
+        "num": "05",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Agency Review",
+        "num": "06",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Accepted",
+        "num": "07",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Maintenance",
+        "num": "08",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      }
+    ],
+    "stageTitle": "Initiative stage",
+    "timeline": [
+      {
+        "when": "24 Jul 2026",
+        "title": "Opportunity graded and boarded",
+        "sub": "Tier 3 · Data package needed · Higher certified MTFR means fewer, larger units per project — direct cost-per-cfs advantage.",
+        "dot": "#0E7490"
+      },
+      {
+        "when": "Baseline",
+        "title": "Status of record",
+        "sub": "Approved w/ Conditions · source retained in the register",
+        "dot": "#94A3B8"
+      }
+    ],
+    "timelineTitle": "History — AF higher-MTFR data package",
+    "panels": [
+      {
+        "title": "Why this matters",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "The opening",
+            "sub": "Higher certified MTFR means fewer, larger units per project — direct cost-per-cfs advantage.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Difficulty",
+            "sub": "Tier 3 · Data package needed — Existing or in-flight data must be assembled, reformatted or supplemented.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Value at stake",
+            "sub": "Bigger units per site (fictional demo value)",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          }
+        ]
+      },
+      {
+        "title": "Plan of record",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "Next action",
+            "sub": "Assemble TAPE data package when in-flight testing completes",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Medium",
+            "bg": "#FDF1DF",
+            "fg": "#B45309"
+          },
+          {
+            "title": "Owner",
+            "sub": "Stuart",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Due",
+            "sub": "Q1 2027",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Current status",
+            "sub": "Approved w/ Conditions",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Approved w/ Conditions",
+            "bg": "#FDF1DF",
+            "fg": "#B45309"
+          }
+        ]
+      }
+    ]
+  },
+  "vt": {
+    "data": {
+      "title": "Vermont Alt-STP listing — WON 29 Jul",
+      "subtitle": "VT DEC · Aqua-Filter (Tier 2) + XCelerator (pretreat) · Tier 3 · Data package needed · owner S. Decker",
+      "tierLabel": "Tier 3 · Data package needed",
+      "id": "vt",
+      "tier": "t3",
+      "sub": "VT DEC · Aqua-Filter (Tier 2) + XCelerator (pretreat)",
+      "status": "approved",
+      "value": "$320K",
+      "next": "Media data package to move from project-specific to tier listing",
+      "owner": "S. Decker",
+      "due": "Nov 2026",
+      "state": "VT",
+      "why": "Both letters listed on the DEC Alt-STP page 29 Jul 2026, confirmed by Terry Purcell. Projects still permit individually until VSMM rulemaking — keep the media data package moving toward a full tier listing."
+    },
+    "meta": [
+      {
+        "k": "Authority / scope",
+        "v": "VT DEC · Aqua-Filter (Tier 2) + XCelerator (pretreat)",
+        "w": "600"
+      },
+      {
+        "k": "Difficulty",
+        "v": "Tier 3 · Data package needed",
+        "w": "600"
+      },
+      {
+        "k": "Current status",
+        "v": "Approved / Listed",
+        "w": "600"
+      },
+      {
+        "k": "Value at stake",
+        "v": "$320K (demo)",
+        "w": "600"
+      },
+      {
+        "k": "Next action",
+        "v": "Media data package to move from project-specific to tier listing",
+        "w": "400"
+      },
+      {
+        "k": "Owner",
+        "v": "S. Decker",
+        "w": "400"
+      },
+      {
+        "k": "Due",
+        "v": "Nov 2026",
+        "w": "400"
+      },
+      {
+        "k": "Why now",
+        "v": "Both letters listed on the DEC Alt-STP page 29 Jul 2026, confirmed by Terry Purcell. Projects still permit individually until VSMM rulemaking — keep the media data package moving toward a full tier listing.",
+        "w": "400"
+      }
+    ],
+    "stages": [
+      {
+        "label": "Research",
+        "num": "01",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Strategy Approved",
+        "num": "02",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Package Development",
+        "num": "03",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Internal Review",
+        "num": "04",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Submitted",
+        "num": "05",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Agency Review",
+        "num": "06",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Accepted",
+        "num": "07",
+        "bd": "#0E7490",
+        "fg": "#0F172A",
+        "numFg": "#0E7490",
+        "weight": "700"
+      },
+      {
+        "label": "Maintenance",
+        "num": "08",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      }
+    ],
+    "stageTitle": "Initiative stage",
+    "timeline": [
+      {
+        "when": "24 Jul 2026",
+        "title": "Opportunity graded and boarded",
+        "sub": "Tier 3 · Data package needed · Both letters listed on the DEC Alt-STP page 29 Jul 2026, confirmed by Terry Purcell. Projects still permit individually until VSMM rulemaking — keep the media data package moving toward a full tier listing.",
+        "dot": "#0E7490"
+      },
+      {
+        "when": "Baseline",
+        "title": "Status of record",
+        "sub": "Approved / Listed · source retained in the register",
+        "dot": "#94A3B8"
+      }
+    ],
+    "timelineTitle": "History — Vermont Alt-STP listing — WON 29 Jul",
+    "panels": [
+      {
+        "title": "Why this matters",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "The opening",
+            "sub": "Both letters listed on the DEC Alt-STP page 29 Jul 2026, confirmed by Terry Purcell. Projects still permit individually until VSMM rulemaking — keep the media data package moving toward a full tier listing.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Difficulty",
+            "sub": "Tier 3 · Data package needed — Existing or in-flight data must be assembled, reformatted or supplemented.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Value at stake",
+            "sub": "$320K (fictional demo value)",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          }
+        ]
+      },
+      {
+        "title": "Plan of record",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "Next action",
+            "sub": "Media data package to move from project-specific to tier listing",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Medium",
+            "bg": "#FDF1DF",
+            "fg": "#B45309"
+          },
+          {
+            "title": "Owner",
+            "sub": "S. Decker",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Due",
+            "sub": "Nov 2026",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Current status",
+            "sub": "Approved / Listed",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Approved / Listed",
+            "bg": "#E7F3ED",
+            "fg": "#0F7B4F"
+          }
+        ]
+      }
+    ]
+  },
+  "njap": {
+    "data": {
+      "title": "NJDEP recertification — AP redesign",
+      "subtitle": "NJDEP · Aqua-Ponic (no wicks, >9 gpm/ft²) · Tier 4 · Lab testing required · owner Stuart",
+      "tierLabel": "Tier 4 · Lab testing required",
+      "id": "njap",
+      "tier": "t4",
+      "sub": "NJDEP · Aqua-Ponic (no wicks, >9 gpm/ft²)",
+      "status": "pending",
+      "value": "$1.0M opportunity cost",
+      "next": "Jensen fabricating lab-test unit; walnut-shell column SOP",
+      "owner": "Stuart",
+      "due": "Gate 2 · complete 17 Jul 26 → cert path",
+      "state": "NJ",
+      "why": "Redesign eliminates wicks and raises infiltration >9 gpm/ft² — then NJDEP lab certification."
+    },
+    "meta": [
+      {
+        "k": "Authority / scope",
+        "v": "NJDEP · Aqua-Ponic (no wicks, >9 gpm/ft²)",
+        "w": "600"
+      },
+      {
+        "k": "Difficulty",
+        "v": "Tier 4 · Lab testing required",
+        "w": "600"
+      },
+      {
+        "k": "Current status",
+        "v": "Pending / Submitted",
+        "w": "600"
+      },
+      {
+        "k": "Value at stake",
+        "v": "$1.0M opportunity cost (demo)",
+        "w": "600"
+      },
+      {
+        "k": "Next action",
+        "v": "Jensen fabricating lab-test unit; walnut-shell column SOP",
+        "w": "400"
+      },
+      {
+        "k": "Owner",
+        "v": "Stuart",
+        "w": "400"
+      },
+      {
+        "k": "Due",
+        "v": "Gate 2 · complete 17 Jul 26 → cert path",
+        "w": "400"
+      },
+      {
+        "k": "Why now",
+        "v": "Redesign eliminates wicks and raises infiltration >9 gpm/ft² — then NJDEP lab certification.",
+        "w": "400"
+      }
+    ],
+    "stages": [
+      {
+        "label": "Research",
+        "num": "01",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Strategy Approved",
+        "num": "02",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Package Development",
+        "num": "03",
+        "bd": "#0E7490",
+        "fg": "#0F172A",
+        "numFg": "#0E7490",
+        "weight": "700"
+      },
+      {
+        "label": "Internal Review",
+        "num": "04",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Submitted",
+        "num": "05",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Agency Review",
+        "num": "06",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Accepted",
+        "num": "07",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Maintenance",
+        "num": "08",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      }
+    ],
+    "stageTitle": "Initiative stage",
+    "timeline": [
+      {
+        "when": "24 Jul 2026",
+        "title": "Opportunity graded and boarded",
+        "sub": "Tier 4 · Lab testing required · Redesign eliminates wicks and raises infiltration >9 gpm/ft² — then NJDEP lab certification.",
+        "dot": "#0E7490"
+      },
+      {
+        "when": "Baseline",
+        "title": "Status of record",
+        "sub": "Pending / Submitted · source retained in the register",
+        "dot": "#94A3B8"
+      }
+    ],
+    "timelineTitle": "History — NJDEP recertification — AP redesign",
+    "panels": [
+      {
+        "title": "Why this matters",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "The opening",
+            "sub": "Redesign eliminates wicks and raises infiltration >9 gpm/ft² — then NJDEP lab certification.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Difficulty",
+            "sub": "Tier 4 · Lab testing required — New bench or protocol lab work before submission.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Value at stake",
+            "sub": "$1.0M opportunity cost (fictional demo value)",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          }
+        ]
+      },
+      {
+        "title": "Plan of record",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "Next action",
+            "sub": "Jensen fabricating lab-test unit; walnut-shell column SOP",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Medium",
+            "bg": "#FDF1DF",
+            "fg": "#B45309"
+          },
+          {
+            "title": "Owner",
+            "sub": "Stuart",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Due",
+            "sub": "Gate 2 · complete 17 Jul 26 → cert path",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Current status",
+            "sub": "Pending / Submitted",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Pending / Submitted",
+            "bg": "#EEF1F5",
+            "fg": "#475569"
+          }
+        ]
+      }
+    ]
+  },
+  "afre": {
+    "data": {
+      "title": "NJDEP certification — Aqua-Filter redesign",
+      "subtitle": "NJDEP · online configuration · Tier 4 · Lab testing required · owner Eric Rominger",
+      "tierLabel": "Tier 4 · Lab testing required",
+      "id": "afre",
+      "tier": "t4",
+      "sub": "NJDEP · online configuration",
+      "status": "pending",
+      "value": "$250K",
+      "next": "Prototype testing toward filter-protocol run",
+      "owner": "Eric Rominger",
+      "due": "Mar 2027",
+      "state": "NJ",
+      "why": "Current AF certifies offline only. An online configuration at competitive loading is the product-market fix."
+    },
+    "meta": [
+      {
+        "k": "Authority / scope",
+        "v": "NJDEP · online configuration",
+        "w": "600"
+      },
+      {
+        "k": "Difficulty",
+        "v": "Tier 4 · Lab testing required",
+        "w": "600"
+      },
+      {
+        "k": "Current status",
+        "v": "Pending / Submitted",
+        "w": "600"
+      },
+      {
+        "k": "Value at stake",
+        "v": "$250K (demo)",
+        "w": "600"
+      },
+      {
+        "k": "Next action",
+        "v": "Prototype testing toward filter-protocol run",
+        "w": "400"
+      },
+      {
+        "k": "Owner",
+        "v": "Eric Rominger",
+        "w": "400"
+      },
+      {
+        "k": "Due",
+        "v": "Mar 2027",
+        "w": "400"
+      },
+      {
+        "k": "Why now",
+        "v": "Current AF certifies offline only. An online configuration at competitive loading is the product-market fix.",
+        "w": "400"
+      }
+    ],
+    "stages": [
+      {
+        "label": "Research",
+        "num": "01",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Strategy Approved",
+        "num": "02",
+        "bd": "#0E7490",
+        "fg": "#0F172A",
+        "numFg": "#0E7490",
+        "weight": "700"
+      },
+      {
+        "label": "Package Development",
+        "num": "03",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Internal Review",
+        "num": "04",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Submitted",
+        "num": "05",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Agency Review",
+        "num": "06",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Accepted",
+        "num": "07",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Maintenance",
+        "num": "08",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      }
+    ],
+    "stageTitle": "Initiative stage",
+    "timeline": [
+      {
+        "when": "24 Jul 2026",
+        "title": "Opportunity graded and boarded",
+        "sub": "Tier 4 · Lab testing required · Current AF certifies offline only. An online configuration at competitive loading is the product-market fix.",
+        "dot": "#0E7490"
+      },
+      {
+        "when": "Baseline",
+        "title": "Status of record",
+        "sub": "Pending / Submitted · source retained in the register",
+        "dot": "#94A3B8"
+      }
+    ],
+    "timelineTitle": "History — NJDEP certification — Aqua-Filter redesign",
+    "panels": [
+      {
+        "title": "Why this matters",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "The opening",
+            "sub": "Current AF certifies offline only. An online configuration at competitive loading is the product-market fix.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Difficulty",
+            "sub": "Tier 4 · Lab testing required — New bench or protocol lab work before submission.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Value at stake",
+            "sub": "$250K (fictional demo value)",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          }
+        ]
+      },
+      {
+        "title": "Plan of record",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "Next action",
+            "sub": "Prototype testing toward filter-protocol run",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Medium",
+            "bg": "#FDF1DF",
+            "fg": "#B45309"
+          },
+          {
+            "title": "Owner",
+            "sub": "Eric Rominger",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Due",
+            "sub": "Mar 2027",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Current status",
+            "sub": "Pending / Submitted",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Pending / Submitted",
+            "bg": "#EEF1F5",
+            "fg": "#475569"
+          }
+        ]
+      }
+    ]
+  },
+  "etv": {
+    "data": {
+      "title": "ETV verification — Canada (Soleno JV)",
+      "subtitle": "ETV Canada · 50/50 with Soleno, Quebec · Tier 4 · Lab testing required · owner Eric Rominger",
+      "tierLabel": "Tier 4 · Lab testing required",
+      "id": "etv",
+      "tier": "t4",
+      "sub": "ETV Canada · 50/50 with Soleno, Quebec",
+      "status": "pending",
+      "value": "$300K",
+      "next": "Go/no-go on depth + expected performance at Gate 2",
+      "owner": "Eric Rominger",
+      "due": "01 Oct 2026",
+      "state": "—",
+      "why": "Partner-funded lab testing opens Canadian markets at half cost."
+    },
+    "meta": [
+      {
+        "k": "Authority / scope",
+        "v": "ETV Canada · 50/50 with Soleno, Quebec",
+        "w": "600"
+      },
+      {
+        "k": "Difficulty",
+        "v": "Tier 4 · Lab testing required",
+        "w": "600"
+      },
+      {
+        "k": "Current status",
+        "v": "Pending / Submitted",
+        "w": "600"
+      },
+      {
+        "k": "Value at stake",
+        "v": "$300K (demo)",
+        "w": "600"
+      },
+      {
+        "k": "Next action",
+        "v": "Go/no-go on depth + expected performance at Gate 2",
+        "w": "400"
+      },
+      {
+        "k": "Owner",
+        "v": "Eric Rominger",
+        "w": "400"
+      },
+      {
+        "k": "Due",
+        "v": "01 Oct 2026",
+        "w": "400"
+      },
+      {
+        "k": "Why now",
+        "v": "Partner-funded lab testing opens Canadian markets at half cost.",
+        "w": "400"
+      }
+    ],
+    "stages": [
+      {
+        "label": "Research",
+        "num": "01",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Strategy Approved",
+        "num": "02",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Package Development",
+        "num": "03",
+        "bd": "#0E7490",
+        "fg": "#0F172A",
+        "numFg": "#0E7490",
+        "weight": "700"
+      },
+      {
+        "label": "Internal Review",
+        "num": "04",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Submitted",
+        "num": "05",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Agency Review",
+        "num": "06",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Accepted",
+        "num": "07",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Maintenance",
+        "num": "08",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      }
+    ],
+    "stageTitle": "Initiative stage",
+    "timeline": [
+      {
+        "when": "24 Jul 2026",
+        "title": "Opportunity graded and boarded",
+        "sub": "Tier 4 · Lab testing required · Partner-funded lab testing opens Canadian markets at half cost.",
+        "dot": "#0E7490"
+      },
+      {
+        "when": "Baseline",
+        "title": "Status of record",
+        "sub": "Pending / Submitted · source retained in the register",
+        "dot": "#94A3B8"
+      }
+    ],
+    "timelineTitle": "History — ETV verification — Canada (Soleno JV)",
+    "panels": [
+      {
+        "title": "Why this matters",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "The opening",
+            "sub": "Partner-funded lab testing opens Canadian markets at half cost.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Difficulty",
+            "sub": "Tier 4 · Lab testing required — New bench or protocol lab work before submission.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Value at stake",
+            "sub": "$300K (fictional demo value)",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          }
+        ]
+      },
+      {
+        "title": "Plan of record",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "Next action",
+            "sub": "Go/no-go on depth + expected performance at Gate 2",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Medium",
+            "bg": "#FDF1DF",
+            "fg": "#B45309"
+          },
+          {
+            "title": "Owner",
+            "sub": "Eric Rominger",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Due",
+            "sub": "01 Oct 2026",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Current status",
+            "sub": "Pending / Submitted",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Pending / Submitted",
+            "bg": "#EEF1F5",
+            "fg": "#475569"
+          }
+        ]
+      }
+    ]
+  },
+  "waphos": {
+    "data": {
+      "title": "WA GULD Basic + Phosphorus — Next Gen AP",
+      "subtitle": "WA Ecology TAPE · Aqua-Ponic next gen · Tier 5 · Field program · multi-year · owner Stuart",
+      "tierLabel": "Tier 5 · Field program · multi-year",
+      "id": "waphos",
+      "tier": "t5",
+      "sub": "WA Ecology TAPE · Aqua-Ponic next gen",
+      "status": "pending",
+      "value": "$0.8–1.2M / yr",
+      "next": "Bellingham site sampling; certify by 31 Dec 2026",
+      "owner": "Stuart",
+      "due": "Field season 2026",
+      "state": "WA",
+      "why": "In Certify now: >60% TP at 3.5 gpm/ft² would put AP in the Jellyfish/StormFilter class — the designation that unlocks MDE, MN and CWS conversations."
+    },
+    "meta": [
+      {
+        "k": "Authority / scope",
+        "v": "WA Ecology TAPE · Aqua-Ponic next gen",
+        "w": "600"
+      },
+      {
+        "k": "Difficulty",
+        "v": "Tier 5 · Field program · multi-year",
+        "w": "600"
+      },
+      {
+        "k": "Current status",
+        "v": "Pending / Submitted",
+        "w": "600"
+      },
+      {
+        "k": "Value at stake",
+        "v": "$0.8–1.2M / yr (demo)",
+        "w": "600"
+      },
+      {
+        "k": "Next action",
+        "v": "Bellingham site sampling; certify by 31 Dec 2026",
+        "w": "400"
+      },
+      {
+        "k": "Owner",
+        "v": "Stuart",
+        "w": "400"
+      },
+      {
+        "k": "Due",
+        "v": "Field season 2026",
+        "w": "400"
+      },
+      {
+        "k": "Why now",
+        "v": "In Certify now: >60% TP at 3.5 gpm/ft² would put AP in the Jellyfish/StormFilter class — the designation that unlocks MDE, MN and CWS conversations.",
+        "w": "400"
+      }
+    ],
+    "stages": [
+      {
+        "label": "Research",
+        "num": "01",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Strategy Approved",
+        "num": "02",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Package Development",
+        "num": "03",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Internal Review",
+        "num": "04",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Submitted",
+        "num": "05",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Agency Review",
+        "num": "06",
+        "bd": "#0E7490",
+        "fg": "#0F172A",
+        "numFg": "#0E7490",
+        "weight": "700"
+      },
+      {
+        "label": "Accepted",
+        "num": "07",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Maintenance",
+        "num": "08",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      }
+    ],
+    "stageTitle": "Initiative stage",
+    "timeline": [
+      {
+        "when": "24 Jul 2026",
+        "title": "Opportunity graded and boarded",
+        "sub": "Tier 5 · Field program · multi-year · In Certify now: >60% TP at 3.5 gpm/ft² would put AP in the Jellyfish/StormFilter class — the designation that unlocks MDE, MN and CWS conversations.",
+        "dot": "#0E7490"
+      },
+      {
+        "when": "Baseline",
+        "title": "Status of record",
+        "sub": "Pending / Submitted · source retained in the register",
+        "dot": "#94A3B8"
+      }
+    ],
+    "timelineTitle": "History — WA GULD Basic + Phosphorus — Next Gen AP",
+    "panels": [
+      {
+        "title": "Why this matters",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "The opening",
+            "sub": "In Certify now: >60% TP at 3.5 gpm/ft² would put AP in the Jellyfish/StormFilter class — the designation that unlocks MDE, MN and CWS conversations.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Difficulty",
+            "sub": "Tier 5 · Field program · multi-year — Field verification or monitoring campaigns. Budget and seasons.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Value at stake",
+            "sub": "$0.8–1.2M / yr (fictional demo value)",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          }
+        ]
+      },
+      {
+        "title": "Plan of record",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "Next action",
+            "sub": "Bellingham site sampling; certify by 31 Dec 2026",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Medium",
+            "bg": "#FDF1DF",
+            "fg": "#B45309"
+          },
+          {
+            "title": "Owner",
+            "sub": "Stuart",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Due",
+            "sub": "Field season 2026",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Current status",
+            "sub": "Pending / Submitted",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Pending / Submitted",
+            "bg": "#EEF1F5",
+            "fg": "#475569"
+          }
+        ]
+      }
+    ]
+  },
+  "omtest": {
+    "data": {
+      "title": "WADOE O&M field testing — AF + AP",
+      "subtitle": "WA Ecology · GULD maintenance obligations · Tier 5 · Field program · multi-year · owner Eric Rominger",
+      "tierLabel": "Tier 5 · Field program · multi-year",
+      "id": "omtest",
+      "tier": "t5",
+      "sub": "WA Ecology · GULD maintenance obligations",
+      "status": "risk",
+      "value": "Defends both GULDs",
+      "next": "REOPEN: find new AF host site — prior host denied access (9 Jun)",
+      "owner": "Eric Rominger",
+      "due": "AF by 12/1/27 · AP by 1/1/28",
+      "state": "WA",
+      "why": "2-yr maintenance field testing is required to KEEP the GULDs. The AF program was gate-killed when the host site fell through — mine the 6,848-project install base for PNW replacements."
+    },
+    "meta": [
+      {
+        "k": "Authority / scope",
+        "v": "WA Ecology · GULD maintenance obligations",
+        "w": "600"
+      },
+      {
+        "k": "Difficulty",
+        "v": "Tier 5 · Field program · multi-year",
+        "w": "600"
+      },
+      {
+        "k": "Current status",
+        "v": "At Risk",
+        "w": "600"
+      },
+      {
+        "k": "Value at stake",
+        "v": "Defends both GULDs (demo)",
+        "w": "600"
+      },
+      {
+        "k": "Next action",
+        "v": "REOPEN: find new AF host site — prior host denied access (9 Jun)",
+        "w": "400"
+      },
+      {
+        "k": "Owner",
+        "v": "Eric Rominger",
+        "w": "400"
+      },
+      {
+        "k": "Due",
+        "v": "AF by 12/1/27 · AP by 1/1/28",
+        "w": "400"
+      },
+      {
+        "k": "Why now",
+        "v": "2-yr maintenance field testing is required to KEEP the GULDs. The AF program was gate-killed when the host site fell through — mine the 6,848-project install base for PNW replacements.",
+        "w": "400"
+      }
+    ],
+    "stages": [
+      {
+        "label": "Research",
+        "num": "01",
+        "bd": "#7FC9C3",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Strategy Approved",
+        "num": "02",
+        "bd": "#0E7490",
+        "fg": "#0F172A",
+        "numFg": "#0E7490",
+        "weight": "700"
+      },
+      {
+        "label": "Package Development",
+        "num": "03",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Internal Review",
+        "num": "04",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Submitted",
+        "num": "05",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Agency Review",
+        "num": "06",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Accepted",
+        "num": "07",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Maintenance",
+        "num": "08",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      }
+    ],
+    "stageTitle": "Initiative stage",
+    "timeline": [
+      {
+        "when": "24 Jul 2026",
+        "title": "Opportunity graded and boarded",
+        "sub": "Tier 5 · Field program · multi-year · 2-yr maintenance field testing is required to KEEP the GULDs. The AF program was gate-killed when the host site fell through — mine the 6,848-project install base for PNW replacements.",
+        "dot": "#0E7490"
+      },
+      {
+        "when": "Baseline",
+        "title": "Status of record",
+        "sub": "At Risk · source retained in the register",
+        "dot": "#94A3B8"
+      }
+    ],
+    "timelineTitle": "History — WADOE O&M field testing — AF + AP",
+    "panels": [
+      {
+        "title": "Why this matters",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "The opening",
+            "sub": "2-yr maintenance field testing is required to KEEP the GULDs. The AF program was gate-killed when the host site fell through — mine the 6,848-project install base for PNW replacements.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Difficulty",
+            "sub": "Tier 5 · Field program · multi-year — Field verification or monitoring campaigns. Budget and seasons.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Value at stake",
+            "sub": "Defends both GULDs (fictional demo value)",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          }
+        ]
+      },
+      {
+        "title": "Plan of record",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "Next action",
+            "sub": "REOPEN: find new AF host site — prior host denied access (9 Jun)",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Medium",
+            "bg": "#FDF1DF",
+            "fg": "#B45309"
+          },
+          {
+            "title": "Owner",
+            "sub": "Eric Rominger",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Due",
+            "sub": "AF by 12/1/27 · AP by 1/1/28",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Current status",
+            "sub": "At Risk",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "At Risk",
+            "bg": "#FDECE4",
+            "fg": "#C2410C"
+          }
+        ]
+      }
+    ]
+  },
+  "nest": {
+    "data": {
+      "title": "North Carolina NEST cohort entry",
+      "subtitle": "NC DEQ · next-gen HDS · Tier 5 · Field program · multi-year · owner S. Decker",
+      "tierLabel": "Tier 5 · Field program · multi-year",
+      "id": "nest",
+      "tier": "t5",
+      "sub": "NC DEQ · next-gen HDS",
+      "status": "research",
+      "value": "$1.6M",
+      "next": "Entry decision — needs two monitored sites + 15 months",
+      "owner": "S. Decker",
+      "due": "Decision 15 Sep 2026",
+      "state": "NC",
+      "why": "NEST is the Carolinas’ emerging verification track. Entry is expensive; skipping cedes the region’s spec pool."
+    },
+    "meta": [
+      {
+        "k": "Authority / scope",
+        "v": "NC DEQ · next-gen HDS",
+        "w": "600"
+      },
+      {
+        "k": "Difficulty",
+        "v": "Tier 5 · Field program · multi-year",
+        "w": "600"
+      },
+      {
+        "k": "Current status",
+        "v": "Research / Disputed",
+        "w": "600"
+      },
+      {
+        "k": "Value at stake",
+        "v": "$1.6M (demo)",
+        "w": "600"
+      },
+      {
+        "k": "Next action",
+        "v": "Entry decision — needs two monitored sites + 15 months",
+        "w": "400"
+      },
+      {
+        "k": "Owner",
+        "v": "S. Decker",
+        "w": "400"
+      },
+      {
+        "k": "Due",
+        "v": "Decision 15 Sep 2026",
+        "w": "400"
+      },
+      {
+        "k": "Why now",
+        "v": "NEST is the Carolinas’ emerging verification track. Entry is expensive; skipping cedes the region’s spec pool.",
+        "w": "400"
+      }
+    ],
+    "stages": [
+      {
+        "label": "Research",
+        "num": "01",
+        "bd": "#0E7490",
+        "fg": "#0F172A",
+        "numFg": "#0E7490",
+        "weight": "700"
+      },
+      {
+        "label": "Strategy Approved",
+        "num": "02",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Package Development",
+        "num": "03",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Internal Review",
+        "num": "04",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Submitted",
+        "num": "05",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Agency Review",
+        "num": "06",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Accepted",
+        "num": "07",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      },
+      {
+        "label": "Maintenance",
+        "num": "08",
+        "bd": "#E2E8F0",
+        "fg": "#64748B",
+        "numFg": "#94A3B8",
+        "weight": "500"
+      }
+    ],
+    "stageTitle": "Initiative stage",
+    "timeline": [
+      {
+        "when": "24 Jul 2026",
+        "title": "Opportunity graded and boarded",
+        "sub": "Tier 5 · Field program · multi-year · NEST is the Carolinas’ emerging verification track. Entry is expensive; skipping cedes the region’s spec pool.",
+        "dot": "#0E7490"
+      },
+      {
+        "when": "Baseline",
+        "title": "Status of record",
+        "sub": "Research / Disputed · source retained in the register",
+        "dot": "#94A3B8"
+      }
+    ],
+    "timelineTitle": "History — North Carolina NEST cohort entry",
+    "panels": [
+      {
+        "title": "Why this matters",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "The opening",
+            "sub": "NEST is the Carolinas’ emerging verification track. Entry is expensive; skipping cedes the region’s spec pool.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Difficulty",
+            "sub": "Tier 5 · Field program · multi-year — Field verification or monitoring campaigns. Budget and seasons.",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Value at stake",
+            "sub": "$1.6M (fictional demo value)",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          }
+        ]
+      },
+      {
+        "title": "Plan of record",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "Next action",
+            "sub": "Entry decision — needs two monitored sites + 15 months",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Medium",
+            "bg": "#FDF1DF",
+            "fg": "#B45309"
+          },
+          {
+            "title": "Owner",
+            "sub": "S. Decker",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Due",
+            "sub": "Decision 15 Sep 2026",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": null,
+            "bg": null,
+            "fg": null
+          },
+          {
+            "title": "Current status",
+            "sub": "Research / Disputed",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "badge": "Research / Disputed",
+            "bg": "#E5F3F5",
+            "fg": "#0E7490"
+          }
+        ]
+      }
+    ]
+  }
+}

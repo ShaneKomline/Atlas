@@ -1,0 +1,27 @@
+{
+  "verif": [
+    "Verification",
+    "#E3EDF4",
+    "#21526E"
+  ],
+  "trash": [
+    "Trash capture",
+    "#E7F3ED",
+    "#0F7B4F"
+  ],
+  "list": [
+    "State list / manual",
+    "#EAF2F7",
+    "#3E6E8E"
+  ],
+  "dotqpl": [
+    "DOT QPL",
+    "#EEECF6",
+    "#5F5691"
+  ],
+  "local": [
+    "County / municipal",
+    "#F7F0E3",
+    "#8A6D2F"
+  ]
+}

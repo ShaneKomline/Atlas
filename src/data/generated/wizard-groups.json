@@ -1,0 +1,493 @@
+{
+  "1": [
+    {
+      "title": "Project identification",
+      "fields": [
+        {
+          "label": "Project name",
+          "req": "*",
+          "ai": "",
+          "span": "span 2",
+          "isSelect": false,
+          "isText": true,
+          "options": [],
+          "value": "",
+          "ph": "",
+          "onChange": {
+            "handler": "input"
+          },
+          "hint": "",
+          "hintFg": "#94A3B8",
+          "bd": "#DCE3EA",
+          "bg": "#FFFFFF"
+        },
+        {
+          "label": "Project number",
+          "req": "*",
+          "ai": "",
+          "span": "span 1",
+          "isSelect": false,
+          "isText": true,
+          "options": [],
+          "value": "",
+          "ph": "",
+          "onChange": {
+            "handler": "input"
+          },
+          "hint": "",
+          "hintFg": "#94A3B8",
+          "bd": "#DCE3EA",
+          "bg": "#FFFFFF"
+        },
+        {
+          "label": "City",
+          "req": "*",
+          "ai": "",
+          "span": "span 1",
+          "isSelect": false,
+          "isText": true,
+          "options": [],
+          "value": "",
+          "ph": "",
+          "onChange": {
+            "handler": "input"
+          },
+          "hint": "",
+          "hintFg": "#94A3B8",
+          "bd": "#DCE3EA",
+          "bg": "#FFFFFF"
+        },
+        {
+          "label": "State",
+          "req": "*",
+          "ai": "",
+          "span": "span 1",
+          "isSelect": true,
+          "isText": false,
+          "options": [
+            "Texas",
+            "Ohio",
+            "Tennessee",
+            "New Jersey",
+            "Washington",
+            "Virginia",
+            "Maryland",
+            "Indiana",
+            "Other"
+          ],
+          "value": "",
+          "ph": "",
+          "onChange": {
+            "handler": "input"
+          },
+          "hint": "",
+          "hintFg": "#94A3B8",
+          "bd": "#DCE3EA",
+          "bg": "#FFFFFF"
+        },
+        {
+          "label": "Reviewing agency",
+          "req": "",
+          "ai": "",
+          "span": "span 2",
+          "isSelect": false,
+          "isText": true,
+          "options": [],
+          "value": "",
+          "ph": "",
+          "onChange": {
+            "handler": "input"
+          },
+          "hint": "District governs acceptance on DOT work",
+          "hintFg": "#94A3B8",
+          "bd": "#DCE3EA",
+          "bg": "#FFFFFF"
+        },
+        {
+          "label": "Project stage",
+          "req": "",
+          "ai": "",
+          "span": "span 1",
+          "isSelect": true,
+          "isText": false,
+          "options": [
+            "Concept",
+            "Design / specification",
+            "Bidding",
+            "Construction"
+          ],
+          "value": "",
+          "ph": "",
+          "onChange": {
+            "handler": "input"
+          },
+          "hint": "",
+          "hintFg": "#94A3B8",
+          "bd": "#DCE3EA",
+          "bg": "#FFFFFF"
+        }
+      ]
+    },
+    {
+      "title": "Commercial",
+      "fields": [
+        {
+          "label": "Estimated value",
+          "req": "",
+          "ai": "",
+          "span": "span 1",
+          "isSelect": false,
+          "isText": true,
+          "options": [],
+          "value": "",
+          "ph": "",
+          "onChange": {
+            "handler": "input"
+          },
+          "hint": "Fictional demo value",
+          "hintFg": "#94A3B8",
+          "bd": "#DCE3EA",
+          "bg": "#FFFFFF"
+        },
+        {
+          "label": "Named / specified system",
+          "req": "",
+          "ai": "",
+          "span": "span 2",
+          "isSelect": true,
+          "isText": false,
+          "options": [
+            "Competitor named (basis of design)",
+            "AquaShield named",
+            "Performance spec — no system named"
+          ],
+          "value": "",
+          "ph": "",
+          "onChange": {
+            "handler": "input"
+          },
+          "hint": "Competitor basis → approved-equal path",
+          "hintFg": "#B45309",
+          "bd": "#E7C89A",
+          "bg": "#FFFFFF"
+        }
+      ]
+    }
+  ],
+  "2": [
+    {
+      "title": "Application & authority",
+      "fields": [
+        {
+          "label": "Development type",
+          "req": "*",
+          "ai": "",
+          "span": "span 1",
+          "isSelect": true,
+          "isText": false,
+          "options": [
+            "New development",
+            "Redevelopment",
+            "Retrofit",
+            "Pretreatment"
+          ],
+          "value": "",
+          "ph": "",
+          "onChange": {
+            "handler": "input"
+          },
+          "hint": "",
+          "hintFg": "#94A3B8",
+          "bd": "#DCE3EA",
+          "bg": "#FFFFFF"
+        },
+        {
+          "label": "Required protocol",
+          "req": "",
+          "ai": "",
+          "span": "span 1",
+          "isSelect": true,
+          "isText": false,
+          "options": [
+            "Agency specific",
+            "NJCAT / NJDEP",
+            "TAPE (WA)",
+            "None stated"
+          ],
+          "value": "",
+          "ph": "",
+          "onChange": {
+            "handler": "input"
+          },
+          "hint": "",
+          "hintFg": "#94A3B8",
+          "bd": "#DCE3EA",
+          "bg": "#FFFFFF"
+        },
+        {
+          "label": "Approved equal allowed",
+          "req": "",
+          "ai": "",
+          "span": "span 1",
+          "isSelect": true,
+          "isText": false,
+          "options": [
+            "Yes — written concurrence",
+            "Yes — engineer discretion",
+            "No",
+            "Unknown"
+          ],
+          "value": "",
+          "ph": "",
+          "onChange": {
+            "handler": "input"
+          },
+          "hint": "",
+          "hintFg": "#94A3B8",
+          "bd": "#DCE3EA",
+          "bg": "#FFFFFF"
+        }
+      ]
+    },
+    {
+      "title": "Required pollutant removal",
+      "fields": [
+        {
+          "label": "TSS requirement",
+          "req": "*",
+          "ai": "",
+          "span": "span 1",
+          "isSelect": false,
+          "isText": true,
+          "options": [],
+          "value": "",
+          "ph": "",
+          "onChange": {
+            "handler": "input"
+          },
+          "hint": "AS designation is 50% pretreatment — supplemental data needed for 80%",
+          "hintFg": "#B45309",
+          "bd": "#E7C89A",
+          "bg": "#FFFFFF"
+        },
+        {
+          "label": "Phosphorus requirement",
+          "req": "",
+          "ai": "",
+          "span": "span 1",
+          "isSelect": false,
+          "isText": true,
+          "options": [],
+          "value": "",
+          "ph": "Not required",
+          "onChange": {
+            "handler": "input"
+          },
+          "hint": "",
+          "hintFg": "#94A3B8",
+          "bd": "#DCE3EA",
+          "bg": "#FFFFFF"
+        },
+        {
+          "label": "Metals requirement",
+          "req": "",
+          "ai": "",
+          "span": "span 1",
+          "isSelect": false,
+          "isText": true,
+          "options": [],
+          "value": "",
+          "ph": "Not required",
+          "onChange": {
+            "handler": "input"
+          },
+          "hint": "",
+          "hintFg": "#94A3B8",
+          "bd": "#DCE3EA",
+          "bg": "#FFFFFF"
+        },
+        {
+          "label": "Trash / floatables",
+          "req": "",
+          "ai": "",
+          "span": "span 1",
+          "isSelect": false,
+          "isText": true,
+          "options": [],
+          "value": "",
+          "ph": "",
+          "onChange": {
+            "handler": "input"
+          },
+          "hint": "Trash claim is CA full-capture only — not a Texas record",
+          "hintFg": "#B45309",
+          "bd": "#E7C89A",
+          "bg": "#FFFFFF"
+        }
+      ]
+    }
+  ],
+  "3": [
+    {
+      "title": "Catchment & flow",
+      "fields": [
+        {
+          "label": "Drainage area",
+          "req": "",
+          "ai": "",
+          "span": "span 1",
+          "isSelect": false,
+          "isText": true,
+          "options": [],
+          "value": "",
+          "ph": "6.4 ac",
+          "onChange": {
+            "handler": "input"
+          },
+          "hint": "",
+          "hintFg": "#94A3B8",
+          "bd": "#DCE3EA",
+          "bg": "#FFFFFF"
+        },
+        {
+          "label": "Impervious %",
+          "req": "",
+          "ai": "",
+          "span": "span 1",
+          "isSelect": false,
+          "isText": true,
+          "options": [],
+          "value": "",
+          "ph": "78%",
+          "onChange": {
+            "handler": "input"
+          },
+          "hint": "",
+          "hintFg": "#94A3B8",
+          "bd": "#DCE3EA",
+          "bg": "#FFFFFF"
+        },
+        {
+          "label": "Water quality flow",
+          "req": "*",
+          "ai": "",
+          "span": "span 1",
+          "isSelect": false,
+          "isText": true,
+          "options": [],
+          "value": "",
+          "ph": "",
+          "onChange": {
+            "handler": "input"
+          },
+          "hint": "Drives configuration selection",
+          "hintFg": "#94A3B8",
+          "bd": "#DCE3EA",
+          "bg": "#FFFFFF"
+        },
+        {
+          "label": "Rainfall method",
+          "req": "",
+          "ai": "",
+          "span": "span 1",
+          "isSelect": true,
+          "isText": false,
+          "options": [
+            "Rational Method",
+            "SCS / NRCS"
+          ],
+          "value": "",
+          "ph": "",
+          "onChange": {
+            "handler": "input"
+          },
+          "hint": "",
+          "hintFg": "#94A3B8",
+          "bd": "#DCE3EA",
+          "bg": "#FFFFFF"
+        }
+      ]
+    },
+    {
+      "title": "Site constraints",
+      "fields": [
+        {
+          "label": "Available hydraulic head",
+          "req": "",
+          "ai": "",
+          "span": "span 1",
+          "isSelect": false,
+          "isText": true,
+          "options": [],
+          "value": "",
+          "ph": "",
+          "onChange": {
+            "handler": "input"
+          },
+          "hint": "Below the AF 2.1 ft minimum → excludes the filter line",
+          "hintFg": "#B45309",
+          "bd": "#E7C89A",
+          "bg": "#FFFFFF"
+        },
+        {
+          "label": "Online / offline",
+          "req": "",
+          "ai": "",
+          "span": "span 1",
+          "isSelect": true,
+          "isText": false,
+          "options": [
+            "Online",
+            "Offline with diversion"
+          ],
+          "value": "",
+          "ph": "",
+          "onChange": {
+            "handler": "input"
+          },
+          "hint": "",
+          "hintFg": "#94A3B8",
+          "bd": "#DCE3EA",
+          "bg": "#FFFFFF"
+        },
+        {
+          "label": "Footprint limit",
+          "req": "",
+          "ai": "",
+          "span": "span 1",
+          "isSelect": false,
+          "isText": true,
+          "options": [],
+          "value": "",
+          "ph": "18 ft × 14 ft",
+          "onChange": {
+            "handler": "input"
+          },
+          "hint": "",
+          "hintFg": "#94A3B8",
+          "bd": "#DCE3EA",
+          "bg": "#FFFFFF"
+        },
+        {
+          "label": "Maintenance access",
+          "req": "",
+          "ai": "",
+          "span": "span 1",
+          "isSelect": false,
+          "isText": true,
+          "options": [],
+          "value": "",
+          "ph": "Vactor truck",
+          "onChange": {
+            "handler": "input"
+          },
+          "hint": "",
+          "hintFg": "#94A3B8",
+          "bd": "#DCE3EA",
+          "bg": "#FFFFFF"
+        }
+      ]
+    }
+  ],
+  "4": []
+}

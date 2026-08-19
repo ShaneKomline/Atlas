@@ -1,0 +1,47 @@
+{
+  "name": "aquashield-atlas",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AquaShield Atlas \u2014 regulatory & lab market-access platform",
+  "scripts": {
+    "build": "next build",
+    "db:seed:rd": "node scripts/generate-rd-delivery-sql.mjs",
+    "db:seed:sql": "node scripts/generate-seed-sql.mjs",
+    "db:verify": "bash scripts/verify-db.sh",
+    "dev": "next dev",
+    "extract": "node scripts/extract-design-data.mjs",
+    "lint": "eslint .",
+    "postinstall": "node scripts/copy-us-atlas.mjs",
+    "start": "next start",
+    "test": "tsx --test src/**/__tests__/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.118.0",
+    "@supabase/ssr": "^0.12.4",
+    "@supabase/supabase-js": "^2.112.3",
+    "d3-geo": "3.1.1",
+    "next": "16.3.1",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "topojson-client": "3.1.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.3",
+    "@types/d3-geo": "^3.1.0",
+    "@types/geojson": "^7946.0.16",
+    "@types/node": "^24.10.1",
+    "@types/react": "^19.2.8",
+    "@types/react-dom": "^19.2.3",
+    "@types/topojson-client": "^3.1.5",
+    "@types/topojson-specification": "^1.0.5",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "16.3.1",
+    "playwright": "^1.62.1",
+    "tailwindcss": "^4.3.3",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "us-atlas": "3.0.1"
+  }
+}

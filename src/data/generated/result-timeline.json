@@ -1,0 +1,41 @@
+{
+  "timeline": [
+    {
+      "when": "22 Jul 2026",
+      "title": "Intake submitted · documents extracted",
+      "sub": "Regional BDM · AI staged 6 values; Shane Decker confirmed each one",
+      "dot": "#1F6FB2"
+    },
+    {
+      "when": "23 Jul 2026",
+      "title": "Regulatory screen completed",
+      "sub": "Controlled register + district correspondence · no automatic WA reciprocity at Texas reviews",
+      "dot": "#0E7490"
+    },
+    {
+      "when": "23 Jul 2026",
+      "title": "Preliminary sizing generated",
+      "sub": "Rule TX-WQF-2.3 · cfs basis from certified tables · not an engineering calculation",
+      "dot": "#B45309"
+    },
+    {
+      "when": "24 Jul 2026",
+      "title": "Open question raised",
+      "sub": "Will the district accept the 50% pretreatment designation with supplemental data against the 80% spec? Owner: S. Decker",
+      "dot": "#C2410C"
+    },
+    {
+      "when": "Pending",
+      "title": "Engineering review",
+      "sub": "Engineering desk — sizing basis sign-off required before any commitment",
+      "dot": "#CBD5E1"
+    },
+    {
+      "when": "Pending",
+      "title": "Regulatory concurrence",
+      "sub": "Written district approved-equal concurrence required",
+      "dot": "#CBD5E1"
+    }
+  ],
+  "title": "Decision timeline — P-2416"
+}

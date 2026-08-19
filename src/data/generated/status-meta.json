@@ -1,0 +1,107 @@
+{
+  "approved": [
+    "Approved / Listed",
+    "#E7F3ED",
+    "#0F7B4F"
+  ],
+  "conditions": [
+    "Approved w/ Conditions",
+    "#FDF1DF",
+    "#B45309"
+  ],
+  "pathway": [
+    "Case-by-case / Approved Equal",
+    "#E8F1F9",
+    "#1F6FB2"
+  ],
+  "pending": [
+    "Pending / Submitted",
+    "#EEF1F5",
+    "#475569"
+  ],
+  "expired": [
+    "Expired / Removed",
+    "#FDECE4",
+    "#C2410C"
+  ],
+  "denied": [
+    "Rescinded / Unsupported",
+    "#FBE9E9",
+    "#B91C1C"
+  ],
+  "reciprocity": [
+    "Reciprocity Candidate",
+    "#F1EBFB",
+    "#6D28D9"
+  ],
+  "research": [
+    "Research / Disputed",
+    "#E5F3F5",
+    "#0E7490"
+  ],
+  "listed": [
+    "Offer as Listed",
+    "#E7F3ED",
+    "#0F7B4F"
+  ],
+  "offercond": [
+    "Offer with Conditions",
+    "#FDF1DF",
+    "#B45309"
+  ],
+  "equal": [
+    "Approved Equal / Concurrence Req.",
+    "#E8F1F9",
+    "#1F6FB2"
+  ],
+  "techrev": [
+    "Technical Review Required",
+    "#F1EBFB",
+    "#6D28D9"
+  ],
+  "nosupport": [
+    "Not Currently Supportable",
+    "#FBE9E9",
+    "#B91C1C"
+  ],
+  "insuff": [
+    "Insufficient Information",
+    "#EEF1F5",
+    "#475569"
+  ],
+  "high": [
+    "High",
+    "#FBE9E9",
+    "#B91C1C"
+  ],
+  "med": [
+    "Medium",
+    "#FDF1DF",
+    "#B45309"
+  ],
+  "low": [
+    "Low",
+    "#EEF1F5",
+    "#475569"
+  ],
+  "ok": [
+    "On Track",
+    "#E7F3ED",
+    "#0F7B4F"
+  ],
+  "risk": [
+    "At Risk",
+    "#FDECE4",
+    "#C2410C"
+  ],
+  "done": [
+    "Complete",
+    "#E7F3ED",
+    "#0F7B4F"
+  ],
+  "killed": [
+    "Closed / Killed",
+    "#EEF1F5",
+    "#475569"
+  ]
+}

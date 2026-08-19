@@ -1,0 +1,184 @@
+{
+  "command": {
+    "title": "Command Center",
+    "sub": "One operating picture across regulatory approvals and Lab & R&D. Every number clicks through to the work behind it. Commercial values are demonstration data.",
+    "actions": [
+      {
+        "label": "New Project Decision",
+        "kind": "primary",
+        "onClick": {
+          "nav": "wizard",
+          "step": 1
+        }
+      }
+    ]
+  },
+  "market": {
+    "title": "Market Access Map",
+    "sub": "Posture is recorded per authority × product × designation — never a statewide yes or no. Click a state for its records, competitor standing and linked source documents.",
+    "nLabel": "Sources",
+    "nBg": "#F1F7FB",
+    "nBd": "#CFE0EE",
+    "nFg": "#134E70",
+    "notice": "Compiled from the controlled approvals register (rebuilt 24 Jul 2026 from the 7-23-24 approvals workbook + live public checks). Public registry links open the agency’s own page or PDF. Fictional values are labeled.",
+    "actions": [
+      {
+        "label": "Open opportunity board",
+        "onClick": {
+          "nav": "opps"
+        }
+      },
+      {
+        "label": "New Project Decision",
+        "kind": "primary",
+        "onClick": {
+          "nav": "wizard",
+          "step": 1
+        }
+      }
+    ]
+  },
+  "registries": {
+    "title": "Registry Directory",
+    "sub": "Every official approval list we operate against — verification programs, state lists and manuals, DOT QPLs, counties and municipalities, trash-capture tables — with Komline standing, competitor presence, documents and a link to the agency’s own page.",
+    "nLabel": "Guardrail",
+    "nBg": "#F1F7FB",
+    "nBd": "#CFE0EE",
+    "nFg": "#134E70",
+    "notice": "The agency’s live page is always the controlling source — Atlas links to it, never replaces it. Watcher diffs stage changes; only a named reviewer moves an official status.",
+    "actions": [
+      {
+        "label": "Export directory",
+        "onClick": {
+          "toast": "Directory exported — standings, links and check dates (demo)"
+        }
+      }
+    ]
+  },
+  "opps": {
+    "title": "Regulatory Opportunity Board",
+    "sub": "Every live approval opportunity, graded by difficulty — from paperwork-only wins to multi-year field programs. Click any card for its full workspace.",
+    "actions": [
+      {
+        "label": "Export board",
+        "onClick": {
+          "toast": "Board export queued (demo)"
+        }
+      }
+    ]
+  },
+  "initiative": {
+    "title": "Ohio DOT — SS 995 QPL reinstatement",
+    "sub": "Ohio DOT · Aqua-Swirl PCS (Jensen mfr of record) · Tier 1 · Low-hanging fruit · owner S. Decker",
+    "back": [
+      "Opportunity board",
+      "opps"
+    ],
+    "nLabel": "Controlled record",
+    "notice": "Official status changes require a controlling source document, an effective date, a named reviewer and a written reason. Prior values are kept in the audit history.",
+    "actions": [
+      {
+        "label": "Edit official status",
+        "onClick": {
+          "modal": true
+        }
+      },
+      {
+        "label": "Advance stage",
+        "kind": "primary",
+        "onClick": {
+          "set": {
+            "stage": "Internal Review"
+          }
+        }
+      }
+    ]
+  },
+  "decisions": {
+    "title": "Project Decisions",
+    "sub": "Every project screening in flight with its preliminary conclusion and named reviewer. Nothing here is quotable until the reviewer signs.",
+    "actions": [
+      {
+        "label": "New Project Decision",
+        "kind": "primary",
+        "onClick": {
+          "nav": "wizard",
+          "step": 1
+        }
+      }
+    ]
+  },
+  "wizard": {
+    "title": "New Project Decision",
+    "sub": "Enter a project once — drop documents, paste a project link, or import from ConstructConnect; AI drafts the intake. Every value becomes a versioned input with a named source.",
+    "back": [
+      "Project Decisions",
+      "decisions"
+    ],
+    "nLabel": "Guardrail",
+    "nBg": "#F1F7FB",
+    "nBd": "#CFE0EE",
+    "nFg": "#134E70",
+    "notice": "AI extraction stages values; only a person commits them. Nothing on this screen is an approval, a quotation or an engineering determination."
+  },
+  "result": {
+    "title": "SH 121 Frontage Road Drainage — decision",
+    "sub": "Project P-2416 (fictional demo) · Collin County, Texas · five separate conclusions, never one blended \"approved\".",
+    "back": [
+      "Project Decisions",
+      "decisions"
+    ],
+    "nLabel": "Preliminary",
+    "notice": "Preliminary internal recommendation. Final regulatory and engineering review required. Sizing values are illustrative output of a versioned rule, not an engineering calculation.",
+    "actions": [
+      {
+        "label": "Save Decision",
+        "onClick": {
+          "toast": "Decision v1.2 saved · audit event written (demo)"
+        }
+      }
+    ]
+  },
+  "answers": {
+    "title": "Sales Quick Answers",
+    "sub": "Plain-English market cards compiled from the controlled register: what to offer, what to claim, what never to say — with capacities in cfs, the way engineers ask."
+  },
+  "lab": {
+    "title": "Lab & R&D Pipeline",
+    "sub": "The real stage-gate portfolio: existing-product programs that protect certifications, and new-product development that opens markets. Source: monthly R&D report, June 2026.",
+    "actions": [
+      {
+        "label": "Gate decision log",
+        "onClick": {
+          "toast": "Log is on this page — bottom panel."
+        }
+      }
+    ]
+  },
+  "prog": {
+    "title": "Next Gen Aqua-Ponic",
+    "sub": "The current AP does not meet TP-removal standards across the country.",
+    "back": [
+      "R&D Pipeline",
+      "lab"
+    ]
+  },
+  "products": {
+    "title": "Products & Evidence",
+    "sub": "Six product families and the evidence chain behind every claim. Guardrails ride along with the data."
+  },
+  "meetings": {
+    "title": "Meeting Intelligence",
+    "sub": "Recorded meetings auto-transcribe and get AI summaries; extracted facts stage here until a person confirms them.",
+    "nLabel": "Guardrail",
+    "notice": "A verbal agency statement never changes an official status. Records stay disputed until written confirmation arrives; every confirmed item writes an audit event citing its capture."
+  },
+  "data": {
+    "title": "Data & Documents",
+    "sub": "The controlled register, its correction log against the legacy spreadsheets, and every connected system."
+  },
+  "reports": {
+    "title": "Reports & Admin",
+    "sub": "90-day scorecard, saved reports, roles and the audit trail."
+  }
+}

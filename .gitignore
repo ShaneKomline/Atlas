@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+build/
+next-env.d.ts
+*.tsbuildinfo
+.env
+.env.local
+.DS_Store
+
+# Vendored from the us-atlas package by scripts/copy-us-atlas.mjs on postinstall.
+public/geo/

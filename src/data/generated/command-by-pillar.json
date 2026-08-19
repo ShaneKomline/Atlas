@@ -1,0 +1,2260 @@
+{
+  "all": {
+    "kpis": [
+      {
+        "label": "Opportunities on the board",
+        "value": "20",
+        "tag": "5 paperwork-only",
+        "accent": "#0E7490",
+        "onClick": {
+          "nav": "opps"
+        }
+      },
+      {
+        "label": "Project decisions awaiting review",
+        "value": "5",
+        "tag": "2 high value",
+        "accent": "#1F6FB2",
+        "onClick": {
+          "nav": "decisions"
+        }
+      },
+      {
+        "label": "Disputed / informal records",
+        "value": "3",
+        "tag": "MC-21 top",
+        "accent": "#B91C1C",
+        "onClick": {
+          "nav": "market"
+        }
+      },
+      {
+        "label": "R&D programs active",
+        "value": "11",
+        "tag": "4 gates queued",
+        "accent": "#6D28D9",
+        "onClick": {
+          "nav": "lab"
+        }
+      },
+      {
+        "label": "Markets on the NJDEP chain",
+        "value": "5",
+        "tag": "DC · PA · TN · KY · IN",
+        "accent": "#0F7B4F",
+        "onClick": {
+          "nav": "products"
+        }
+      },
+      {
+        "label": "Spec share (Power BI)",
+        "value": "2.88%",
+        "tag": "↑85.7% YoY",
+        "accent": "#B45309",
+        "onClick": {
+          "nav": "command"
+        }
+      }
+    ],
+    "panels": [
+      {
+        "title": "Market & commercial pulse — Power BI mirror",
+        "sub": "Jason Bailey’s Commercial dashboard, snapshot 25 Jul 2026. The regulatory lever is the story: 2.88% spec share against a 20-opportunity board.",
+        "span": "span 2",
+        "foot": "Manual snapshot mirror (22 report pages). Dataset API connection planned so Atlas and Power BI read the same numbers. Spec counts real; treat as internal.",
+        "actionLabel": "Open in Power BI ↗",
+        "onAction": {
+          "href": "https://app.powerbi.com/groups/me/apps/aac94516-238e-4e32-8534-e0dbdf402bf7/reports/a0bf7fd1-7ca9-471b-a185-4cbb3df714d5/ReportSection3ecca45b50907ec0600c",
+          "external": true
+        },
+        "hasTable": true,
+        "cols": [
+          {
+            "label": "Measure",
+            "align": "left"
+          },
+          {
+            "label": "Value",
+            "align": "right"
+          },
+          {
+            "label": "Detail",
+            "align": "left"
+          },
+          {
+            "label": "Regulatory / lab angle",
+            "align": "left"
+          }
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "AquaShield spec share",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "2.88%",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "right",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "65 of 2,329 industry specs FY YTD · ↑85.7% YoY",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Approvals are the share lever",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "opps"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "Category rank",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "HDS 5/13",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "right",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "Filtration 5/7 · Biofiltration 6/11 · Contech + ADS lead",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "List presence tracks share nearly 1:1",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "products"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "Salesforce pipeline",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "$23.8M",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "right",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "1,098 opps · 866 open · 65.9% win rate of closed",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Blocked-by-approval flags route from decisions",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "opps"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "Backlog concentration",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "$3.49M",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "right",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "62 projects · 87 units · Jensen ≈95%",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Single-fabricator risk — ODOT fix hardens it",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "initiative",
+              "ini": "odot"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "Install base",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "6,848",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "right",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "8,059 units · $176.3M lifetime · photo-located",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Site roster for GULD O&M field testing",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "prog",
+              "prog": "nextap"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          }
+        ],
+        "hasList": false,
+        "items": []
+      },
+      {
+        "title": "Do next — highest leverage",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "Get the Jensen manufacturer-of-record letter signed (ODOT · $3.4M)",
+            "sub": "Tier 1 · S. Decker · unblocks the QPL reinstatement",
+            "badge": "High",
+            "bg": "#FBE9E9",
+            "fg": "#B91C1C",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "check": "",
+            "boxBd": "#CBD5E1",
+            "boxBg": "#FFFFFF",
+            "onToggle": {
+              "set": {
+                "done": {
+                  "n1": true
+                }
+              }
+            }
+          },
+          {
+            "title": "Send the Wisconsin DSPS renewal — $125 fee",
+            "sub": "Tier 1 · S. Decker · cheapest win on the board",
+            "badge": "High",
+            "bg": "#FBE9E9",
+            "fg": "#B91C1C",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "check": "",
+            "boxBd": "#CBD5E1",
+            "boxBg": "#FFFFFF",
+            "onToggle": {
+              "set": {
+                "done": {
+                  "n2": true
+                }
+              }
+            }
+          },
+          {
+            "title": "Follow up TCEQ on the MC-21 confirmation (29 open quotes)",
+            "sub": "Tier 2 · S. Decker · do-not-represent guardrail active",
+            "badge": "High",
+            "bg": "#FBE9E9",
+            "fg": "#B91C1C",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "check": "",
+            "boxBd": "#CBD5E1",
+            "boxBg": "#FFFFFF",
+            "onToggle": {
+              "set": {
+                "done": {
+                  "n3": true
+                }
+              }
+            }
+          },
+          {
+            "title": "File DC DOEE Appendix S packages (AF · XP · AP)",
+            "sub": "Tier 1 · S. Decker · documents ready",
+            "badge": "Medium",
+            "bg": "#FDF1DF",
+            "fg": "#B45309",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "check": "",
+            "boxBd": "#CBD5E1",
+            "boxBg": "#FFFFFF",
+            "onToggle": {
+              "set": {
+                "done": {
+                  "n4": true
+                }
+              }
+            }
+          },
+          {
+            "title": "Reopen AF O&M field testing — find a PNW host site",
+            "sub": "Lab · E. Rominger · GULD obligation, prior site denied access",
+            "badge": "High",
+            "bg": "#FBE9E9",
+            "fg": "#B91C1C",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "check": "",
+            "boxBd": "#CBD5E1",
+            "boxBg": "#FFFFFF",
+            "onToggle": {
+              "set": {
+                "done": {
+                  "n5": true
+                }
+              }
+            }
+          }
+        ]
+      },
+      {
+        "title": "Regulatory — board by difficulty",
+        "span": "auto",
+        "actionLabel": "Opportunity board →",
+        "onAction": {
+          "nav": "opps"
+        },
+        "hasTable": true,
+        "cols": [
+          {
+            "label": "Tier",
+            "align": "left"
+          },
+          {
+            "label": "Opportunities",
+            "align": "left"
+          },
+          {
+            "label": "Headline",
+            "align": "right"
+          }
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "badge": "Tier 1",
+                "bg": "#E7F3ED",
+                "fg": "#0F7B4F",
+                "align": "left",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "Paperwork-only wins",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "5",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "right",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": {
+              "nav": "opps"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "badge": "Tier 2",
+                "bg": "#E8F1F9",
+                "fg": "#1F6FB2",
+                "align": "left",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "Agency engagement",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "5",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "right",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": {
+              "nav": "opps"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "badge": "Tier 3",
+                "bg": "#FDF1DF",
+                "fg": "#B45309",
+                "align": "left",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "Data package needed",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "4",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "right",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": {
+              "nav": "opps"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "badge": "Tier 4",
+                "bg": "#FDECE4",
+                "fg": "#C2410C",
+                "align": "left",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "Lab testing required",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "3",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "right",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": {
+              "nav": "opps"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "badge": "Tier 5",
+                "bg": "#FBE9E9",
+                "fg": "#B91C1C",
+                "align": "left",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "Field program · multi-year",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "3",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "right",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": {
+              "nav": "opps"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          }
+        ],
+        "hasList": false,
+        "items": []
+      },
+      {
+        "title": "Lab & R&D — gates in view",
+        "span": "auto",
+        "actionLabel": "Pipeline →",
+        "onAction": {
+          "nav": "lab"
+        },
+        "hasTable": true,
+        "cols": [
+          {
+            "label": "Program",
+            "align": "left"
+          },
+          {
+            "label": "Stage",
+            "align": "left"
+          },
+          {
+            "label": "Next gate",
+            "align": "left"
+          }
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "Next Gen AP",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Certify",
+                "bg": "#E7F3ED",
+                "fg": "#0F7B4F",
+                "align": "left",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "Field results → cert 12/26",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "prog",
+              "prog": "nextap"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "Next Gen HDS",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Prototype",
+                "bg": "#EEF1F5",
+                "fg": "#475569",
+                "align": "left",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "Sinusoidal plate design",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "prog",
+              "prog": "hds"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "TP Media Blends",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Prototype",
+                "bg": "#EEF1F5",
+                "fg": "#475569",
+                "align": "left",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "2\" bench column tests",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "prog",
+              "prog": "tpmedia"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "AF O&M Testing",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "At Risk",
+                "bg": "#FDECE4",
+                "fg": "#C2410C",
+                "align": "left",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "Site access killed — reopen",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "prog",
+              "prog": "afom"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          }
+        ],
+        "hasList": false,
+        "items": []
+      }
+    ]
+  },
+  "reg": {
+    "kpis": [
+      {
+        "label": "Tier-1 wins ready now",
+        "value": "5",
+        "tag": "paperwork only",
+        "accent": "#0F7B4F",
+        "onClick": {
+          "nav": "opps"
+        }
+      },
+      {
+        "label": "Disputed records holding revenue",
+        "value": "2",
+        "tag": "TCEQ · Houston",
+        "accent": "#B91C1C",
+        "onClick": {
+          "nav": "market"
+        }
+      },
+      {
+        "label": "Expired / removed listings",
+        "value": "3",
+        "tag": "OH · WI · FL",
+        "accent": "#C2410C",
+        "onClick": {
+          "nav": "opps"
+        }
+      },
+      {
+        "label": "Agency responses awaited",
+        "value": "3",
+        "tag": "TCEQ · OR · NY",
+        "accent": "#6D28D9",
+        "onClick": {
+          "nav": "opps"
+        }
+      },
+      {
+        "label": "Official registries watched",
+        "value": "38",
+        "tag": "4 diffs · 1 win (VT)",
+        "accent": "#1F6FB2",
+        "onClick": {
+          "nav": "registries"
+        }
+      },
+      {
+        "label": "Compliance deadlines tracked",
+        "value": "5",
+        "tag": "first: Dec 2027",
+        "accent": "#B45309",
+        "onClick": {
+          "nav": "data"
+        }
+      }
+    ],
+    "panels": [
+      {
+        "title": "Market & commercial pulse — Power BI mirror",
+        "sub": "Jason Bailey’s Commercial dashboard, snapshot 25 Jul 2026. The regulatory lever is the story: 2.88% spec share against a 20-opportunity board.",
+        "span": "span 2",
+        "foot": "Manual snapshot mirror (22 report pages). Dataset API connection planned so Atlas and Power BI read the same numbers. Spec counts real; treat as internal.",
+        "actionLabel": "Open in Power BI ↗",
+        "onAction": {
+          "href": "https://app.powerbi.com/groups/me/apps/aac94516-238e-4e32-8534-e0dbdf402bf7/reports/a0bf7fd1-7ca9-471b-a185-4cbb3df714d5/ReportSection3ecca45b50907ec0600c",
+          "external": true
+        },
+        "hasTable": true,
+        "cols": [
+          {
+            "label": "Measure",
+            "align": "left"
+          },
+          {
+            "label": "Value",
+            "align": "right"
+          },
+          {
+            "label": "Detail",
+            "align": "left"
+          },
+          {
+            "label": "Regulatory / lab angle",
+            "align": "left"
+          }
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "AquaShield spec share",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "2.88%",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "right",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "65 of 2,329 industry specs FY YTD · ↑85.7% YoY",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Approvals are the share lever",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "opps"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "Category rank",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "HDS 5/13",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "right",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "Filtration 5/7 · Biofiltration 6/11 · Contech + ADS lead",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "List presence tracks share nearly 1:1",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "products"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "Salesforce pipeline",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "$23.8M",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "right",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "1,098 opps · 866 open · 65.9% win rate of closed",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Blocked-by-approval flags route from decisions",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "opps"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "Backlog concentration",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "$3.49M",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "right",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "62 projects · 87 units · Jensen ≈95%",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Single-fabricator risk — ODOT fix hardens it",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "initiative",
+              "ini": "odot"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "Install base",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "6,848",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "right",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "8,059 units · $176.3M lifetime · photo-located",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Site roster for GULD O&M field testing",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "prog",
+              "prog": "nextap"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          }
+        ],
+        "hasList": false,
+        "items": []
+      },
+      {
+        "title": "Do next — highest leverage",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "Get the Jensen manufacturer-of-record letter signed (ODOT · $3.4M)",
+            "sub": "Tier 1 · S. Decker · unblocks the QPL reinstatement",
+            "badge": "High",
+            "bg": "#FBE9E9",
+            "fg": "#B91C1C",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "check": "",
+            "boxBd": "#CBD5E1",
+            "boxBg": "#FFFFFF",
+            "onToggle": {
+              "set": {
+                "done": {
+                  "n1": true
+                }
+              }
+            }
+          },
+          {
+            "title": "Send the Wisconsin DSPS renewal — $125 fee",
+            "sub": "Tier 1 · S. Decker · cheapest win on the board",
+            "badge": "High",
+            "bg": "#FBE9E9",
+            "fg": "#B91C1C",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "check": "",
+            "boxBd": "#CBD5E1",
+            "boxBg": "#FFFFFF",
+            "onToggle": {
+              "set": {
+                "done": {
+                  "n2": true
+                }
+              }
+            }
+          },
+          {
+            "title": "Follow up TCEQ on the MC-21 confirmation (29 open quotes)",
+            "sub": "Tier 2 · S. Decker · do-not-represent guardrail active",
+            "badge": "High",
+            "bg": "#FBE9E9",
+            "fg": "#B91C1C",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "check": "",
+            "boxBd": "#CBD5E1",
+            "boxBg": "#FFFFFF",
+            "onToggle": {
+              "set": {
+                "done": {
+                  "n3": true
+                }
+              }
+            }
+          },
+          {
+            "title": "File DC DOEE Appendix S packages (AF · XP · AP)",
+            "sub": "Tier 1 · S. Decker · documents ready",
+            "badge": "Medium",
+            "bg": "#FDF1DF",
+            "fg": "#B45309",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "check": "",
+            "boxBd": "#CBD5E1",
+            "boxBg": "#FFFFFF",
+            "onToggle": {
+              "set": {
+                "done": {
+                  "n4": true
+                }
+              }
+            }
+          },
+          {
+            "title": "Reopen AF O&M field testing — find a PNW host site",
+            "sub": "Lab · E. Rominger · GULD obligation, prior site denied access",
+            "badge": "High",
+            "bg": "#FBE9E9",
+            "fg": "#B91C1C",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "check": "",
+            "boxBd": "#CBD5E1",
+            "boxBg": "#FFFFFF",
+            "onToggle": {
+              "set": {
+                "done": {
+                  "n5": true
+                }
+              }
+            }
+          }
+        ]
+      },
+      {
+        "title": "Regulatory — board by difficulty",
+        "span": "auto",
+        "actionLabel": "Opportunity board →",
+        "onAction": {
+          "nav": "opps"
+        },
+        "hasTable": true,
+        "cols": [
+          {
+            "label": "Tier",
+            "align": "left"
+          },
+          {
+            "label": "Opportunities",
+            "align": "left"
+          },
+          {
+            "label": "Headline",
+            "align": "right"
+          }
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "badge": "Tier 1",
+                "bg": "#E7F3ED",
+                "fg": "#0F7B4F",
+                "align": "left",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "Paperwork-only wins",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "5",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "right",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": {
+              "nav": "opps"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "badge": "Tier 2",
+                "bg": "#E8F1F9",
+                "fg": "#1F6FB2",
+                "align": "left",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "Agency engagement",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "5",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "right",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": {
+              "nav": "opps"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "badge": "Tier 3",
+                "bg": "#FDF1DF",
+                "fg": "#B45309",
+                "align": "left",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "Data package needed",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "4",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "right",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": {
+              "nav": "opps"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "badge": "Tier 4",
+                "bg": "#FDECE4",
+                "fg": "#C2410C",
+                "align": "left",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "Lab testing required",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "3",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "right",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": {
+              "nav": "opps"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "badge": "Tier 5",
+                "bg": "#FBE9E9",
+                "fg": "#B91C1C",
+                "align": "left",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "Field program · multi-year",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "3",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "right",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": {
+              "nav": "opps"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          }
+        ],
+        "hasList": false,
+        "items": []
+      },
+      {
+        "title": "Lab & R&D — gates in view",
+        "span": "auto",
+        "actionLabel": "Pipeline →",
+        "onAction": {
+          "nav": "lab"
+        },
+        "hasTable": true,
+        "cols": [
+          {
+            "label": "Program",
+            "align": "left"
+          },
+          {
+            "label": "Stage",
+            "align": "left"
+          },
+          {
+            "label": "Next gate",
+            "align": "left"
+          }
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "Next Gen AP",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Certify",
+                "bg": "#E7F3ED",
+                "fg": "#0F7B4F",
+                "align": "left",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "Field results → cert 12/26",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "prog",
+              "prog": "nextap"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "Next Gen HDS",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Prototype",
+                "bg": "#EEF1F5",
+                "fg": "#475569",
+                "align": "left",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "Sinusoidal plate design",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "prog",
+              "prog": "hds"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "TP Media Blends",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Prototype",
+                "bg": "#EEF1F5",
+                "fg": "#475569",
+                "align": "left",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "2\" bench column tests",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "prog",
+              "prog": "tpmedia"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "AF O&M Testing",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "At Risk",
+                "bg": "#FDECE4",
+                "fg": "#C2410C",
+                "align": "left",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "Site access killed — reopen",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "prog",
+              "prog": "afom"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          }
+        ],
+        "hasList": false,
+        "items": []
+      }
+    ]
+  },
+  "lab": {
+    "kpis": [
+      {
+        "label": "Active programs",
+        "value": "11",
+        "tag": "6 new-dev · 5 existing",
+        "accent": "#0E7490",
+        "onClick": {
+          "nav": "lab"
+        }
+      },
+      {
+        "label": "Gates pending decision",
+        "value": "4",
+        "tag": "next: AP Redesign G2",
+        "accent": "#6D28D9",
+        "onClick": {
+          "nav": "lab"
+        }
+      },
+      {
+        "label": "Programs in Certify",
+        "value": "1",
+        "tag": "Next Gen AP — field",
+        "accent": "#0F7B4F",
+        "onClick": {
+          "nav": "prog",
+          "prog": "nextap"
+        }
+      },
+      {
+        "label": "GULD O&M obligations",
+        "value": "2",
+        "tag": "AF site access KILLED",
+        "accent": "#B91C1C",
+        "onClick": {
+          "nav": "prog",
+          "prog": "afom"
+        }
+      },
+      {
+        "label": "Portfolio value at stake",
+        "value": "$8.3M",
+        "tag": "annual, w/ GULDs",
+        "accent": "#1F6FB2",
+        "onClick": {
+          "nav": "lab"
+        }
+      },
+      {
+        "label": "Killed / closed this year",
+        "value": "3",
+        "tag": "clean gate discipline",
+        "accent": "#475569",
+        "onClick": {
+          "nav": "lab"
+        }
+      }
+    ],
+    "panels": [
+      {
+        "title": "Market & commercial pulse — Power BI mirror",
+        "sub": "Jason Bailey’s Commercial dashboard, snapshot 25 Jul 2026. The regulatory lever is the story: 2.88% spec share against a 20-opportunity board.",
+        "span": "span 2",
+        "foot": "Manual snapshot mirror (22 report pages). Dataset API connection planned so Atlas and Power BI read the same numbers. Spec counts real; treat as internal.",
+        "actionLabel": "Open in Power BI ↗",
+        "onAction": {
+          "href": "https://app.powerbi.com/groups/me/apps/aac94516-238e-4e32-8534-e0dbdf402bf7/reports/a0bf7fd1-7ca9-471b-a185-4cbb3df714d5/ReportSection3ecca45b50907ec0600c",
+          "external": true
+        },
+        "hasTable": true,
+        "cols": [
+          {
+            "label": "Measure",
+            "align": "left"
+          },
+          {
+            "label": "Value",
+            "align": "right"
+          },
+          {
+            "label": "Detail",
+            "align": "left"
+          },
+          {
+            "label": "Regulatory / lab angle",
+            "align": "left"
+          }
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "AquaShield spec share",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "2.88%",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "right",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "65 of 2,329 industry specs FY YTD · ↑85.7% YoY",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Approvals are the share lever",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "opps"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "Category rank",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "HDS 5/13",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "right",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "Filtration 5/7 · Biofiltration 6/11 · Contech + ADS lead",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "List presence tracks share nearly 1:1",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "products"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "Salesforce pipeline",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "$23.8M",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "right",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "1,098 opps · 866 open · 65.9% win rate of closed",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Blocked-by-approval flags route from decisions",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "opps"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "Backlog concentration",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "$3.49M",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "right",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "62 projects · 87 units · Jensen ≈95%",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Single-fabricator risk — ODOT fix hardens it",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "initiative",
+              "ini": "odot"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "Install base",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "6,848",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "right",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "8,059 units · $176.3M lifetime · photo-located",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "Site roster for GULD O&M field testing",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "prog",
+              "prog": "nextap"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          }
+        ],
+        "hasList": false,
+        "items": []
+      },
+      {
+        "title": "Do next — highest leverage",
+        "span": "span 2",
+        "hasTable": false,
+        "cols": [],
+        "rows": [],
+        "hasList": true,
+        "items": [
+          {
+            "title": "Get the Jensen manufacturer-of-record letter signed (ODOT · $3.4M)",
+            "sub": "Tier 1 · S. Decker · unblocks the QPL reinstatement",
+            "badge": "High",
+            "bg": "#FBE9E9",
+            "fg": "#B91C1C",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "check": "",
+            "boxBd": "#CBD5E1",
+            "boxBg": "#FFFFFF",
+            "onToggle": {
+              "set": {
+                "done": {
+                  "n1": true
+                }
+              }
+            }
+          },
+          {
+            "title": "Send the Wisconsin DSPS renewal — $125 fee",
+            "sub": "Tier 1 · S. Decker · cheapest win on the board",
+            "badge": "High",
+            "bg": "#FBE9E9",
+            "fg": "#B91C1C",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "check": "",
+            "boxBd": "#CBD5E1",
+            "boxBg": "#FFFFFF",
+            "onToggle": {
+              "set": {
+                "done": {
+                  "n2": true
+                }
+              }
+            }
+          },
+          {
+            "title": "Follow up TCEQ on the MC-21 confirmation (29 open quotes)",
+            "sub": "Tier 2 · S. Decker · do-not-represent guardrail active",
+            "badge": "High",
+            "bg": "#FBE9E9",
+            "fg": "#B91C1C",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "check": "",
+            "boxBd": "#CBD5E1",
+            "boxBg": "#FFFFFF",
+            "onToggle": {
+              "set": {
+                "done": {
+                  "n3": true
+                }
+              }
+            }
+          },
+          {
+            "title": "File DC DOEE Appendix S packages (AF · XP · AP)",
+            "sub": "Tier 1 · S. Decker · documents ready",
+            "badge": "Medium",
+            "bg": "#FDF1DF",
+            "fg": "#B45309",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "check": "",
+            "boxBd": "#CBD5E1",
+            "boxBg": "#FFFFFF",
+            "onToggle": {
+              "set": {
+                "done": {
+                  "n4": true
+                }
+              }
+            }
+          },
+          {
+            "title": "Reopen AF O&M field testing — find a PNW host site",
+            "sub": "Lab · E. Rominger · GULD obligation, prior site denied access",
+            "badge": "High",
+            "bg": "#FBE9E9",
+            "fg": "#B91C1C",
+            "titleColor": "#0F172A",
+            "strike": "none",
+            "check": "",
+            "boxBd": "#CBD5E1",
+            "boxBg": "#FFFFFF",
+            "onToggle": {
+              "set": {
+                "done": {
+                  "n5": true
+                }
+              }
+            }
+          }
+        ]
+      },
+      {
+        "title": "Regulatory — board by difficulty",
+        "span": "auto",
+        "actionLabel": "Opportunity board →",
+        "onAction": {
+          "nav": "opps"
+        },
+        "hasTable": true,
+        "cols": [
+          {
+            "label": "Tier",
+            "align": "left"
+          },
+          {
+            "label": "Opportunities",
+            "align": "left"
+          },
+          {
+            "label": "Headline",
+            "align": "right"
+          }
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "badge": "Tier 1",
+                "bg": "#E7F3ED",
+                "fg": "#0F7B4F",
+                "align": "left",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "Paperwork-only wins",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "5",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "right",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": {
+              "nav": "opps"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "badge": "Tier 2",
+                "bg": "#E8F1F9",
+                "fg": "#1F6FB2",
+                "align": "left",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "Agency engagement",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "5",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "right",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": {
+              "nav": "opps"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "badge": "Tier 3",
+                "bg": "#FDF1DF",
+                "fg": "#B45309",
+                "align": "left",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "Data package needed",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "4",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "right",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": {
+              "nav": "opps"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "badge": "Tier 4",
+                "bg": "#FDECE4",
+                "fg": "#C2410C",
+                "align": "left",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "Lab testing required",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "3",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "right",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": {
+              "nav": "opps"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "badge": "Tier 5",
+                "bg": "#FBE9E9",
+                "fg": "#B91C1C",
+                "align": "left",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "Field program · multi-year",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "plain": true,
+                "text": "3",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "right",
+                "wrap": "nowrap"
+              }
+            ],
+            "onClick": {
+              "nav": "opps"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          }
+        ],
+        "hasList": false,
+        "items": []
+      },
+      {
+        "title": "Lab & R&D — gates in view",
+        "span": "auto",
+        "actionLabel": "Pipeline →",
+        "onAction": {
+          "nav": "lab"
+        },
+        "hasTable": true,
+        "cols": [
+          {
+            "label": "Program",
+            "align": "left"
+          },
+          {
+            "label": "Stage",
+            "align": "left"
+          },
+          {
+            "label": "Next gate",
+            "align": "left"
+          }
+        ],
+        "rows": [
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "Next Gen AP",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Certify",
+                "bg": "#E7F3ED",
+                "fg": "#0F7B4F",
+                "align": "left",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "Field results → cert 12/26",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "prog",
+              "prog": "nextap"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "Next Gen HDS",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Prototype",
+                "bg": "#EEF1F5",
+                "fg": "#475569",
+                "align": "left",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "Sinusoidal plate design",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "prog",
+              "prog": "hds"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "TP Media Blends",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "Prototype",
+                "bg": "#EEF1F5",
+                "fg": "#475569",
+                "align": "left",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "2\" bench column tests",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "prog",
+              "prog": "tpmedia"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          },
+          {
+            "cells": [
+              {
+                "plain": true,
+                "text": "AF O&M Testing",
+                "color": "#0F172A",
+                "weight": "600",
+                "align": "left",
+                "wrap": "normal"
+              },
+              {
+                "badge": "At Risk",
+                "bg": "#FDECE4",
+                "fg": "#C2410C",
+                "align": "left",
+                "wrap": "nowrap"
+              },
+              {
+                "plain": true,
+                "text": "Site access killed — reopen",
+                "color": "#1E293B",
+                "weight": "400",
+                "align": "left",
+                "wrap": "normal"
+              }
+            ],
+            "onClick": {
+              "nav": "prog",
+              "prog": "afom"
+            },
+            "cursor": "pointer",
+            "bg": "transparent"
+          }
+        ],
+        "hasList": false,
+        "items": []
+      }
+    ]
+  }
+}
